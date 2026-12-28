@@ -1,6 +1,6 @@
-ruff         [*] 24 fixable with `--fix` (12 unsafe fixes available with `--fix --unsafe-fixes`).
+ruff         [*] 24 fixable with `--fix` (11 unsafe fixes available with `--fix --unsafe-fixes`).
 mypy         71 type findings (details in mypy.txt)
-bandit       		Low: 13 		Medium: 2 		High: 0 
+bandit       		Low: 13 		Medium: 0 		High: 0 
 semgrep      4 findings {'WARNING': 4}
 pip-audit    1 known vulnerabilities (details in pip-audit.txt)
 gitleaks     0 leaks

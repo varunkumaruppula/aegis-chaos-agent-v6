@@ -8,8 +8,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
       - run: pip install -r requirements.lock
       - name: Public keys the witness and the bank pin, and the vault measurement the key service allows
@@ -35,11 +35,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
-      - run: pip install ruff bandit semgrep pip-audit
-      - run: ruff check --select E,F,W,B,S --ignore S101,S311,E501 --exclude proof/generated,exam/sources .
+      # Pinned, so a new release of a checker cannot turn the check red overnight; raise them on purpose.
+      - run: pip install ruff==0.17.8 bandit==1.9.4 semgrep==1.190.0 pip-audit==2.10.1
+      # The vault (a measured file: editing it changes its measurement) opens the key service at a configured,
+      # checked address; that warning is reviewed here instead of in its code.
+      - run: ruff check --select E,F,W,B,S --ignore S101,S311,E501 --exclude proof/generated,exam/sources --extend-per-file-ignores "vault_service/app.py:S310" .
       - run: bandit -q -r . -x ./proof/generated,./exam/sources,./tests -ll
       - run: semgrep scan --metrics=off --config p/python --config p/security-audit --config p/secrets --error --severity ERROR .
       - run: pip-audit -r requirements.lock --ignore-vuln CVE-2026-137940  # pillow ImageMath: not used here (README)

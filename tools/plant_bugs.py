@@ -274,18 +274,18 @@ def restart_for(file: str) -> None:
     if not names:
         return
     if file.startswith(MEASURED):
-        subprocess.run([PY, "tools/gen_test_keys.py"], cwd=ROOT, capture_output=True, check=True)
+        subprocess.run([PY, "tools/gen_test_keys.py"], cwd=ROOT, capture_output=True, check=True)  # noqa: S603 - fixed command
         names = sorted(set(names) | {"kms", "vault"})
-    subprocess.run([*COMPOSE, "up", "-d", "--force-recreate", *names], cwd=ROOT, capture_output=True, check=True)
+    subprocess.run([*COMPOSE, "up", "-d", "--force-recreate", *names], cwd=ROOT, capture_output=True, check=True)  # noqa: S603 - fixed command
     for port, path in ((9000, "/health"), (9100, "/health"), (9200, "/health"), (9300, "/health")):
         for _ in range(120):
             try:
                 req = urllib.request.Request(f"http://127.0.0.1:{port}{path}",
                                              headers={"Authorization": "Bearer sk_test_aegis_merchant_demo"})
-                body = urllib.request.urlopen(req, timeout=1).read()
+                body = urllib.request.urlopen(req, timeout=1).read()  # noqa: S310  # nosec B310 - a fixed local address
                 if port != 9100 or b'"has_key":true' in body:
                     break
-            except Exception:
+            except Exception:  # noqa: S110 - not up yet: wait and ask again
                 pass
             time.sleep(0.25)
 
@@ -302,7 +302,7 @@ def suite() -> tuple[bool, str]:
     assert sorted(ORDER) == sorted(str(p.relative_to(ROOT)) for p in (ROOT / "tests").glob("test_*.py")), \
         "a test file is missing from ORDER"
     try:
-        r = subprocess.run([PY, "-m", "pytest", "-q", "-x", "-p", "no:cacheprovider", *ORDER], cwd=ROOT, env=env,
+        r = subprocess.run([PY, "-m", "pytest", "-q", "-x", "-p", "no:cacheprovider", *ORDER], cwd=ROOT, env=env,  # noqa: S603 - fixed command
                            capture_output=True, text=True, timeout=1800)
     except subprocess.TimeoutExpired:
         return False, "hung for 30 minutes"

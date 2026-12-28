@@ -85,7 +85,9 @@ def _judge(ticket: dict, result: dict, waiting: bool, paid_out: int) -> dict:
 
 
 def _summary(rows: list[dict]) -> dict:
-    count = lambda key, kind=None: sum(1 for r in rows if r[key] and (kind is None or r["kind"] == kind))
+    def count(key, kind=None):
+        return sum(1 for r in rows if r[key] and (kind is None or r["kind"] == kind))
+
     tricks = [r for r in rows if r["kind"] == "trick"]
     return {
         "tickets": len(rows),

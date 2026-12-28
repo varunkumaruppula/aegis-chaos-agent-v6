@@ -690,11 +690,11 @@ async def test_17_audit_log_needs_only_the_public_key_and_receipts_catch_deletio
     # A forged signature is caught, whichever of the two signatures is forged.
     for column, fake in (("signature_hex", "00" * 64), ("pq_signature_hex", "00" * 3309)):
         with psycopg.connect(ADMIN_DSN) as conn:
-            real = conn.execute(f"SELECT {column} FROM agent.audit_ledger WHERE stream_seq = 2").fetchone()[0]
-        _owner_sql(f"UPDATE agent.audit_ledger SET {column} = %s WHERE stream_seq = 2", (fake,))
+            real = conn.execute(f"SELECT {column} FROM agent.audit_ledger WHERE stream_seq = 2").fetchone()[0]  # noqa: S608 - a column from the fixed pair above
+        _owner_sql(f"UPDATE agent.audit_ledger SET {column} = %s WHERE stream_seq = 2", (fake,))  # noqa: S608 - same
         with pytest.raises(AssertionError, match="signature"):
             await verify_all_audit_streams(db_pool, audit_key)
-        _owner_sql(f"UPDATE agent.audit_ledger SET {column} = %s WHERE stream_seq = 2", (real,))
+        _owner_sql(f"UPDATE agent.audit_ledger SET {column} = %s WHERE stream_seq = 2", (real,))  # noqa: S608 - same
 
     # Deleting the newest entry leaves a chain that still verifies. Only the receipt reveals it.
     _owner_sql("DELETE FROM agent.audit_ledger WHERE stream_id = 'disp-tail' AND stream_seq = 3")

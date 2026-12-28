@@ -80,7 +80,7 @@ def test_58_plain_english_rules():
 # 59. IDEA 7: THE STRIPE ADAPTER (UNIT-TESTED ONLY: NO STRIPE ACCOUNT)
 def test_59_stripe_adapter():
     req = refund_request(charge_or_payment_intent="pi_123", amount_cents=4_200, idempotency_key="k1",
-                         dispute_id="d1", invoice_id="i1", secret_key="sk_test_x")
+                         dispute_id="d1", invoice_id="i1", secret_key="sk_test_x")  # noqa: S106 - a made-up test key
     assert req["headers"]["Idempotency-Key"] == "k1" and req["form"]["payment_intent"] == "pi_123"
     assert STATUS["canceled"] == STATUS["failed"] == "failed" and STATUS["requires_action"] == "pending"
     body = json.dumps({"id": "evt_1", "type": "refund.updated", "created": 1800000000, "data": {"object": {
@@ -171,13 +171,13 @@ def test_62_signed_model_files(tmp_path: Path, monkeypatch):
     trusted = checked("qwen2.5-0.5b-instruct-q8")
     trusted.still_same()
     serve = [sys.executable, str(ROOT / "tools" / "serve_model.py"), "qwen2.5-0.5b-instruct-q8", "--check-only"]
-    assert subprocess.run(serve, env={**os.environ, **env}, capture_output=True, check=False).returncode == 0
+    assert subprocess.run(serve, env={**os.environ, **env}, capture_output=True, check=False).returncode == 0  # noqa: S603 - our own script
     weights.write_bytes(b"\x02" * 8192)  # swapped after the check: caught before the model is used
     with pytest.raises(ModelNotTrusted, match="changed on disk"):
         trusted.still_same()
     with pytest.raises(ModelNotTrusted):
         checked("qwen2.5-0.5b-instruct-q8")
-    refused = subprocess.run(serve, env={**os.environ, **env}, capture_output=True, text=True, check=False)
+    refused = subprocess.run(serve, env={**os.environ, **env}, capture_output=True, text=True, check=False)  # noqa: S603 - our own script
     assert refused.returncode == 3 and "NOT SERVING" in refused.stderr
     from exam.inprocess import Local
     with pytest.raises(ModelNotTrusted):  # the experiments' loader refuses it too, before llama.cpp opens it

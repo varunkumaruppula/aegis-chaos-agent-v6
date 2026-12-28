@@ -3,15 +3,15 @@
   "Trivy": {
     "Version": "0.77.0"
   },
-  "ReportID": "01a2b6d4-f559-74a0-9fd9-918b648b4242",
-  "CreatedAt": "2026-12-27T04:28:59.481305837-05:00",
-  "ArtifactID": "sha256:a8c90d1613764af9e16b8c9cd4359745fb6fb46855adc52812ea3fe611ebb744",
+  "ReportID": "01a2ba3d-8ff8-7e46-b8d8-a2781cb2d45b",
+  "CreatedAt": "2026-12-27T20:22:06.456939192-05:00",
+  "ArtifactID": "sha256:0d84fa6c2dd4f4adf457360a9be06a5ca780471ae3b591083480633d1bacb890",
   "ArtifactName": ".",
   "ArtifactType": "repository",
   "Metadata": {
     "Branch": "v6",
-    "Commit": "d8e390459a960bc36e899b5d5b7a58d7239caddc",
-    "CommitMsg": "Scorecard: the longer attacker",
+    "Commit": "7caf4dc4f8d4087687755b61f7ee3593e27e8dfb",
+    "CommitMsg": "Ignore a Python environment made inside the project",
     "Author": "claude \u003ca@b\u003e",
     "Committer": "claude \u003ca@b\u003e"
   },
@@ -369,7 +369,7 @@
             "Name": "GitHub Security Advisory pip",
             "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
           },
-          "Fingerprint": "sha256:8687b54ea45e6c55a72a8ab3185979af02a50e97f2ad6e49444b760d5d3db447",
+          "Fingerprint": "sha256:a73e956fa3fba53447692359d925e91201209548ecbc4028183943f8376d4a5d",
           "Title": "pillow: pillow: Denial of Service via integer overflow in ImageMath division",
           "Description": "Pillow before 13.1.0 contains an integer overflow in the ImageMath integer divide and modulo operators (DIV_I and MOD_I in src/_imagingmath.c), which guard only against a zero divisor, so dividing INT32_MIN by -1 raises a hardware divide exception. Attackers can supply a crafted TIFF that decodes to a mode I image containing INT32_MIN, crashing applications that run an ImageMath divide or modulo with a -1 operand on it.",
           "Severity": "MEDIUM",

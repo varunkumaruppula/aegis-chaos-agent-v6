@@ -35,7 +35,7 @@ def _dafny_env() -> dict:
 
 @pytest.mark.skipif(not Path(DAFNY).exists(), reason="Dafny is not installed here")
 def test_64_dafny_proves_the_rule_and_the_vault_limits():
-    r = subprocess.run([DAFNY, "verify", "refund_rules.dfy", "vault_limits.dfy"], cwd=PROOF, env=_dafny_env(),
+    r = subprocess.run([DAFNY, "verify", "refund_rules.dfy", "vault_limits.dfy"], cwd=PROOF, env=_dafny_env(),  # noqa: S603 - fixed arguments
                        capture_output=True, text=True, timeout=600)
     assert r.returncode == 0 and "0 errors" in r.stdout, r.stdout + r.stderr
 
@@ -59,7 +59,7 @@ def test_65_the_proven_rule_decides_like_the_running_rule():
                                              ("relay_bug_no_key.cfg", "AtMostOnePayment is violated")])
 def test_66_tlc_checks_every_state_of_the_relay(config, expected, tmp_path):
     # TLC's working files and error-trace specs go to a temporary folder, not into proof/.
-    r = subprocess.run(["java", "-XX:+UseParallelGC", "-cp", TLA_JAR, "tlc2.TLC", "-workers", "2", "-deadlock",
+    r = subprocess.run(["java", "-XX:+UseParallelGC", "-cp", TLA_JAR, "tlc2.TLC", "-workers", "2", "-deadlock",  # noqa: S603, S607 - Java runs TLC, fixed arguments
                         "-noGenerateSpecTE", "-metadir", str(tmp_path / "states"), "-config", config, "relay.tla"],
                        cwd=PROOF, capture_output=True, text=True, timeout=900)
     assert expected in r.stdout, r.stdout[-2000:]

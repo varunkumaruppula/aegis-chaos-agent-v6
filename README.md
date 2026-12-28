@@ -102,7 +102,7 @@ numbers; `exam` means the recorded-AI exam in `tests/test_v6_exam.py`.)
 | Staffing calculator | Erlang C: how many people the person queue needs | `ops/staffing.py` | 57 |
 | Signed model files | Model files are signed (OpenSSF model signing) and checked before every load; the model server serves only signed files | `ops/signed_models.py`, `ops/model_files.py`, `tools/serve_model.py` | 62 |
 | Replay yesterday | Runs a candidate model over yesterday's real cases and lists every difference | `ops/replay.py` | 68 |
-| Run CI on GitHub | The workflow is ready | `.github/workflows/chaos-ci.yml` | needs your go-ahead |
+| Run CI on GitHub | Runs on every push | `.github/workflows/chaos-ci.yml`: the whole suite with the proofs, and the security checks (pinned versions) | |
 | Publish the benchmark | The sets, a runner and a card are ready | `benchmark/` | needs your go-ahead |
 
 **What was built smaller than the idea list said, and what is there now.** The re-review found 24 ideas whose
@@ -133,7 +133,7 @@ not.
 | Signed model files | Not checked at start-up | Every loader checks the signature before opening the file and again after loading; the model server refuses an unsigned file (62) | |
 | Big-model teacher | 5 lessons; no labelling, no training | The 4B model labelled all 360 training tickets and the 1.5B was trained on its labels: no better on the secret tickets, because the teacher was wrong on 107 of the 360, mostly the kinds the student gets wrong, and worse on attacks (`results/finetune/`) | Hundreds of labels, not thousands: the 4B model needs about 5 seconds a ticket on two cores |
 | The AI's own bad calls | It paid 45 of the 200 secret practice tickets wrongly (nothing, or only part, owed) | The doubt-words check: 0 of 200 now, and real complaints paid wrongly fell from 14 to 10; 22 honest customers on the practice half now wait for a person (84; `results/doubt_words.json`). Retraining on the right answers: 42 of 200 instead of 45, but more attack losses, so not switched on | Real tickets will be harder than my templates: the word lists will miss some and stop more honest ones |
-| Run CI on GitHub, publish the benchmark | Waiting for your go-ahead | Still waiting | |
+| Run CI on GitHub, publish the benchmark | Waiting for your go-ahead | CI runs on GitHub on every push; its checks were run here first with the same commands and versions | Publishing the benchmark |
 
 ## How it did
 
@@ -391,8 +391,8 @@ practice losses whichever model decides.
 | trivy (container and config mistakes) | 0 (it had found 2: the containers ran as root with no health check) |
 | gitleaks (secrets in the whole git history) | 0 |
 | semgrep (security rules) | 4 warnings, all reviewed: P-256 keys (required by WebAuthn), and three URL openings whose addresses are fixed or checked |
-| bandit | 0 high; 2 medium (the same fixed local URLs); 13 low (seeded random numbers in the experiments, the simulator and the bank stand-in's test chaos; `subprocess` and `assert` in the planted-bug tool) |
-| ruff (lint, security rules on) | 76 findings: 61 style (28 nested `with` statements, 11 `noqa` markers for rules this scan does not turn on, and so on), and 15 `subprocess`, SQL-string and URL warnings, all in tests and tools with fixed inputs, except the vault fetching its key from the key service's configured address |
+| bandit | 0 high; 0 medium (the two fixed local URLs are marked as reviewed where they are); 13 low (seeded random numbers in the experiments, the simulator and the bank stand-in's test chaos; `subprocess` and `assert` in the planted-bug tool) |
+| ruff (lint, security rules on) | 61 findings: 60 style (28 nested `with` statements, 11 `noqa` markers for rules this scan does not turn on, and so on), and 1 URL warning: the vault fetching its key from the key service's configured address. The 15 `subprocess`, SQL-string and URL warnings in tests and tools, all with fixed inputs, are marked as reviewed where they are, each with its reason, so GitHub's check fails on any new one |
 | mypy | 71 type-precision findings, reviewed: none is a logic error |
 | hadolint | 0 |
 | SBOM (CycloneDX) | 113 components (`results/scan/sbom.cdx.json`) |
@@ -442,6 +442,7 @@ catch it again, there is one (and a planted bug that proves the test notices).
 | 21 | **The 4B model's thinking used all 900 tokens before it wrote any rule.** Its first draft was only the start of its reasoning. | The first rule-drafting run. | Its thinking is switched off for drafting (Qwen3's `/no_think`). |
 | 22 | **One planted bug no longer planted:** the referee's code had moved (the doubt-words check), so the tool could not find its target. | Checking every planted bug's target before the final run. | Its target follows the new code; the same test catches it. |
 | 23 | **The AI runtime had been built for the first machine's CPU,** with instructions the replacement lacks (AMX, AVX-512 BF16). | Checking llama.cpp's build after the machine changed. | Rebuilt from source for the new CPU; the models pick the same letters as before, apart from the 4B on one base ticket (the race above). |
+| 24 | **GitHub's own check would have failed** on 16 lint and 2 bandit warnings that had been reviewed but never marked as reviewed. | Running the check job's exact commands here, before the first push. | Each is marked where it is, with its reason; the vault's one is reviewed in the workflow, so its measured code is unchanged. The job's lint, bandit, semgrep and pip-audit steps now pass here. |
 
 **What the scan says about the AI itself** (not bugs in the code; limits of a small model):
 

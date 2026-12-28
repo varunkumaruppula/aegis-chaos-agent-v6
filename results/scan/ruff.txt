@@ -43,36 +43,21 @@ tests/conftest.py:30:46: RUF100 [*] Unused `noqa` directive (unused: `E402`)
 tests/conftest.py:136:5: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
 tests/conftest.py:316:5: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
 tests/test_chaos.py:527:9: SIM105 Use `contextlib.suppress(PolicyViolationError)` instead of `try`-`except`-`pass`
-tests/test_chaos.py:693:33: S608 Possible SQL injection vector through string-based query construction
-tests/test_chaos.py:694:20: S608 Possible SQL injection vector through string-based query construction
-tests/test_chaos.py:697:20: S608 Possible SQL injection vector through string-based query construction
-tests/test_exam.py:88:5: E731 Do not assign a `lambda` expression, use a `def`
 tests/test_v6_agent.py:146:5: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
 tests/test_v6_agent.py:149:5: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
 tests/test_v6_exam.py:117:9: RUF059 Unpacked variable `body` is never used
 tests/test_v6_money.py:126:8: RUF059 Unpacked variable `key1` is never used
 tests/test_v6_money.py:181:24: UP017 [*] Use `datetime.UTC` alias
 tests/test_v6_money.py:336:30: RUF005 Consider iterable unpacking instead of concatenation
-tests/test_v6_ops.py:83:60: S106 Possible hardcoded password assigned to argument: "secret_key"
 tests/test_v6_ops.py:136:14: RUF005 Consider iterable unpacking instead of concatenation
-tests/test_v6_ops.py:174:12: S603 `subprocess` call: check for execution of untrusted input
-tests/test_v6_ops.py:180:15: S603 `subprocess` call: check for execution of untrusted input
 tests/test_v6_ops.py:272:92: UP017 [*] Use `datetime.UTC` alias
-tests/test_v6_proofs.py:38:9: S603 `subprocess` call: check for execution of untrusted input
 tests/test_v6_proofs.py:47:25: RUF100 [*] Unused `noqa` directive (non-enabled: `PLC0415`)
-tests/test_v6_proofs.py:62:9: S603 `subprocess` call: check for execution of untrusted input
-tests/test_v6_proofs.py:62:24: S607 Starting a process with a partial executable path
 tools/healthcheck.py:8:79: RUF100 [*] Unused `noqa` directive (unused: `S310`)
-tools/plant_bugs.py:277:9: S603 `subprocess` call: check for execution of untrusted input
-tools/plant_bugs.py:279:5: S603 `subprocess` call: check for execution of untrusted input
-tools/plant_bugs.py:285:24: S310 Audit URL open for permitted schemes. Allowing use of `file:` or custom schemes is often unexpected.
-tools/plant_bugs.py:288:13: S110 `try`-`except`-`pass` detected, consider logging the exception
-tools/plant_bugs.py:305:13: S603 `subprocess` call: check for execution of untrusted input
 trust/merkle.py:49:16: RUF005 Consider iterable unpacking instead of concatenation
 trust/merkle.py:50:12: RUF005 Consider iterable unpacking instead of concatenation
 trust/merkle.py:80:16: RUF005 Consider iterable unpacking instead of concatenation
 trust/merkle.py:81:12: RUF005 Consider iterable unpacking instead of concatenation
 vault_service/app.py:59:15: S310 Audit URL open for permitted schemes. Allowing use of `file:` or custom schemes is often unexpected.
 vault_service/app.py:213:5: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
-Found 76 errors.
-[*] 24 fixable with `--fix` (12 unsafe fixes available with `--fix --unsafe-fixes`).
+Found 61 errors.
+[*] 24 fixable with `--fix` (11 unsafe fixes available with `--fix --unsafe-fixes`).
