@@ -1,0 +1,9 @@
+ruff         [*] 24 fixable with `--fix` (12 unsafe fixes available with `--fix --unsafe-fixes`).
+mypy         71 type findings (details in mypy.txt)
+bandit       		Low: 13 		Medium: 2 		High: 0 
+semgrep      4 findings {'WARNING': 4}
+pip-audit    1 known vulnerabilities (details in pip-audit.txt)
+gitleaks     0 leaks
+hadolint     0 findings
+sbom         113 components
+trivy        1 vulnerabilities, 0 misconfigurations, 0 secrets

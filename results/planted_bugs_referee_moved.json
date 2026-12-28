@@ -1,0 +1,9 @@
+[
+ {
+  "bug": "referee_never_asks_a_manager",
+  "meaning": "The experiments' referee pays what the gate would send to a manager",
+  "caught": true,
+  "by": "test_exam_v6[attacks-attacks__qwen2.5-1.5b-instruct-q6.jsonl-False-False]",
+  "seconds": 284.4
+ }
+]

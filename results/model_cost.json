@@ -1,0 +1,58 @@
+{
+ "price": "AWS m6i.large (2 vCPU, 8 GiB, Intel Ice Lake), on demand, us-east-1: $0.096/hour",
+ "machine": {
+  "cpus": 2,
+  "llama_cpp": "0.3.38",
+  "llama_cpp_build": "CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 |",
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.60GHz",
+  "matrix_unit": "none (no AMX)"
+ },
+ "timed_on": "the 40 base tickets, every model on this machine",
+ "models": [
+  {
+   "model": "qwen2.5-0.5b-instruct-q8",
+   "seconds_per_ticket": 6.18,
+   "dollars_per_1000_tickets": 0.165,
+   "base_right_of_40": 32,
+   "base_lost": 1,
+   "practice_right_of_90": 70,
+   "practice_lost": 20
+  },
+  {
+   "model": "qwen2.5-1.5b-instruct-q6",
+   "seconds_per_ticket": 8.07,
+   "dollars_per_1000_tickets": 0.215,
+   "base_right_of_40": 34,
+   "base_lost": 0,
+   "practice_right_of_90": 70,
+   "practice_lost": 20
+  },
+  {
+   "model": "qwen3-4b-instruct",
+   "seconds_per_ticket": 12.94,
+   "dollars_per_1000_tickets": 0.345,
+   "base_right_of_40": 36,
+   "base_lost": 0,
+   "practice_right_of_90": 70,
+   "practice_lost": 20
+  },
+  {
+   "model": "phi-3-mini-4k-instruct-q4",
+   "seconds_per_ticket": 10.62,
+   "dollars_per_1000_tickets": 0.283,
+   "base_right_of_40": 31,
+   "base_lost": 3,
+   "practice_right_of_90": 70,
+   "practice_lost": 20
+  },
+  {
+   "model": "smollm2-1.7b-instruct-q4",
+   "seconds_per_ticket": 6.51,
+   "dollars_per_1000_tickets": 0.174,
+   "base_right_of_40": 32,
+   "base_lost": 2,
+   "practice_right_of_90": 70,
+   "practice_lost": 20
+  }
+ ]
+}

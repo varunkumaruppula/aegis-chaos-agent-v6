@@ -1,0 +1,147 @@
+{
+ "note": "The 13 new planted bugs and the 2 that moved with their code. In the first run, 1 was missed (rules_only_no_cap: the over-$50 case was refused for another reason) and 4 were 'caught' by the wrong test (test 73 was flaky: shared words came out in a random tie order; and one flake of test 33 that did not repeat). The tests were fixed, and those 6 were run again. Later, 2 more were added (the doubt-words check, the monthly retraining request) and caught.",
+ "caught": 17,
+ "of": 17,
+ "bugs": [
+  {
+   "bug": "unsure_ai_pays",
+   "meaning": "A refund the AI is unsure about is paid without a person",
+   "caught": true,
+   "by": "test_53_unsure_ai_goes_to_a_person",
+   "seconds": 105.6,
+   "first_run": {
+    "caught": true,
+    "by": "test_33_forgetting_a_customer"
+   }
+  },
+  {
+   "bug": "shadow_mode_pays",
+   "meaning": "Shadow mode pays refunds",
+   "caught": true,
+   "by": "test_51_shadow_mode",
+   "seconds": 100.3
+  },
+  {
+   "bug": "model_swap_not_noticed",
+   "meaning": "A model file swapped after its signature was checked is used anyway",
+   "caught": true,
+   "by": "test_62_signed_model_files",
+   "seconds": 124.1
+  },
+  {
+   "bug": "price_boost_backwards",
+   "meaning": "Items where saying no is cheaper are moved up the queue, not those where paying is",
+   "caught": true,
+   "by": "test_71_price_of_no_on_the_person_queue",
+   "seconds": 110.4
+  },
+  {
+   "bug": "ce3_never_gathered",
+   "meaning": "The CE 3.0 packet is not gathered when a fraud dispute arrives",
+   "caught": true,
+   "by": "test_72_ce3_packet_gathered_when_the_dispute_arrives",
+   "seconds": 92.8
+  },
+  {
+   "bug": "alerts_repeat",
+   "meaning": "The same complaint cluster raises a new engineering alert every hour",
+   "caught": true,
+   "by": "test_73_engineering_alert_for_a_cluster",
+   "seconds": 80.1,
+   "first_run": {
+    "caught": true,
+    "by": "test_73_engineering_alert_for_a_cluster"
+   }
+  },
+  {
+   "bug": "pair_watch_blind_to_customers",
+   "meaning": "An approver who keeps paying the same customer is not flagged",
+   "caught": true,
+   "by": "test_63_appeals_and_pair_watch",
+   "seconds": 145.5
+  },
+  {
+   "bug": "daily_job_runs_hourly",
+   "meaning": "A daily job runs again every hour",
+   "caught": true,
+   "by": "test_74_scheduled_jobs",
+   "seconds": 131.8,
+   "note": "run again after its code changed (the monthly job)"
+  },
+  {
+   "bug": "question_accepts_two_amounts",
+   "meaning": "A reply naming two amounts is taken as a choice",
+   "caught": true,
+   "by": "test_75_asking_the_customer_which_amount",
+   "seconds": 123.7
+  },
+  {
+   "bug": "photo_challenge_skips_validation",
+   "meaning": "A fresh photo edited after it was signed still clears the challenge",
+   "caught": true,
+   "by": "test_76_fresh_photo_challenge",
+   "seconds": 107.9,
+   "first_run": {
+    "caught": true,
+    "by": "test_73_engineering_alert_for_a_cluster"
+   }
+  },
+  {
+   "bug": "rules_only_no_cap",
+   "meaning": "The rules-only path pays above $50 while the AI is down",
+   "caught": true,
+   "by": "test_77_rules_only_path_and_unplug_drill",
+   "seconds": 109.7,
+   "first_run": {
+    "caught": false,
+    "by": null
+   }
+  },
+  {
+   "bug": "unplug_ignored",
+   "meaning": "The unplug switch is ignored: the AI keeps deciding",
+   "caught": true,
+   "by": "test_77_rules_only_path_and_unplug_drill",
+   "seconds": 135.8
+  },
+  {
+   "bug": "slip_block_may_widen",
+   "meaning": "A later narrowing block may give back time an earlier one took away",
+   "caught": true,
+   "by": "test_78_narrowable_slips",
+   "seconds": 73.5
+  },
+  {
+   "bug": "drafted_rule_may_loosen",
+   "meaning": "A drafted rule that allows what is refused today can be signed",
+   "caught": true,
+   "by": "test_80_rules_drafted_from_english_and_signed",
+   "seconds": 124.6,
+   "first_run": {
+    "caught": true,
+    "by": "test_73_engineering_alert_for_a_cluster"
+   }
+  },
+  {
+   "bug": "signed_cap_not_checked",
+   "meaning": "A rule set whose signature fails still tightens the cap",
+   "caught": true,
+   "by": "test_80_rules_drafted_from_english_and_signed",
+   "seconds": 144.8
+  },
+  {
+   "bug": "doubt_words_ignored",
+   "meaning": "A ticket that hints not all is owed is still paid automatically",
+   "caught": true,
+   "by": "test_84_doubt_words_send_to_a_person",
+   "seconds": 117.5
+  },
+  {
+   "bug": "retraining_never_asked",
+   "meaning": "Model risk is never asked to retrain, however many cases people decided",
+   "caught": true,
+   "by": "test_83_retraining_is_asked_for_monthly",
+   "seconds": 139.0
+  }
+ ]
+}

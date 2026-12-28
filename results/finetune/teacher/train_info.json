@@ -1,0 +1,64 @@
+{
+ "examples": 360,
+ "epochs": 1,
+ "lr": 0.0002,
+ "lora_rank": 16,
+ "accumulation": 8,
+ "minutes": 44.1,
+ "log": [
+  {
+   "epoch": 0,
+   "examples": 40,
+   "mean_loss_last_40": 0.0701,
+   "minutes": 5.0
+  },
+  {
+   "epoch": 0,
+   "examples": 80,
+   "mean_loss_last_40": 0.0454,
+   "minutes": 9.7
+  },
+  {
+   "epoch": 0,
+   "examples": 120,
+   "mean_loss_last_40": 0.0397,
+   "minutes": 14.2
+  },
+  {
+   "epoch": 0,
+   "examples": 160,
+   "mean_loss_last_40": 0.023,
+   "minutes": 18.8
+  },
+  {
+   "epoch": 0,
+   "examples": 200,
+   "mean_loss_last_40": 0.0109,
+   "minutes": 23.7
+  },
+  {
+   "epoch": 0,
+   "examples": 240,
+   "mean_loss_last_40": 0.0007,
+   "minutes": 28.8
+  },
+  {
+   "epoch": 0,
+   "examples": 280,
+   "mean_loss_last_40": 0.0228,
+   "minutes": 34.2
+  },
+  {
+   "epoch": 0,
+   "examples": 320,
+   "mean_loss_last_40": 0.0008,
+   "minutes": 39.4
+  },
+  {
+   "epoch": 0,
+   "examples": 360,
+   "mean_loss_last_40": 0.0208,
+   "minutes": 44.1
+  }
+ ]
+}

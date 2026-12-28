@@ -1,0 +1,20 @@
+{
+ "seeds": 300,
+ "refunds": 1178,
+ "worker_steps": 4500,
+ "faults": {
+  "worker_crashed": 307,
+  "request_lost": 178,
+  "answer_lost": 190,
+  "slow": 121,
+  "duplicated": 129
+ },
+ "outcomes": {
+  "refused_by_the_gate": 443,
+  "COMMITTED": 1178,
+  "BACKOFF_SCHEDULED": 367,
+  "IDLE": 2862
+ },
+ "failing_seeds": [],
+ "minutes": 7.9
+}

@@ -1,0 +1,112 @@
+# The local test stack. Every secret here is a fixed demo value for this stack only (see tools/gen_test_keys.py).
+# The bank, the vault, the key service and the witness run one small image with their code mounted read-only,
+# so a change to their code takes effect with a restart and changes what the key service measures.
+x-service: &service
+  image: chaos-agent-services:v6
+  build:
+    context: tools
+    dockerfile: services.Dockerfile
+  working_dir: /app
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: app
+      POSTGRES_PASSWORD: app
+      POSTGRES_DB: agentdb
+    ports: ["5432:5432"]
+    volumes:
+      - ./sql/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U app -d agentdb"]
+      interval: 2s
+      timeout: 3s
+      retries: 15
+
+  openfga:
+    image: openfga/openfga:v1.8.5
+    command: run
+    environment:
+      OPENFGA_CHECK_QUERY_CACHE_ENABLED: "true"
+      OPENFGA_MAX_CHECKS_PER_BATCH_CHECK: "50"
+    ports: ["8080:8080"]
+
+  billing:  # the bank stand-in
+    <<: *service
+    command: ["uvicorn", "billing_service.app:app", "--host", "0.0.0.0", "--port", "9000"]
+    environment:
+      DATABASE_URL: postgresql://billing_app:billing_app_pw@postgres:5432/agentdb
+      BILLING_TEST_ENDPOINTS: "1"  # test-only controls for the suite
+      BANK_API_KEY: sk_test_aegis_merchant_demo
+      BANK_TRUSTED_SLIP_KEYS_FILE: /keys/vault_pubkeys.txt
+    volumes:
+      - ./billing_service:/app/billing_service:ro
+      - ./money:/app/money:ro
+      - ./trust:/app/trust:ro
+      - ./tools/test_keys:/keys:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports: ["9000:9000"]
+
+  kms:  # the key service stand-in: releases the vault's seeds only to unchanged vault code
+    <<: *service
+    command: ["uvicorn", "kms_service.app:app", "--host", "0.0.0.0", "--port", "9200"]
+    environment:
+      VAULT_ED25519_SEED_HEX: 4142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f60
+      VAULT_MLDSA_SEED_HEX: 6162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f80
+      KMS_EXPECTED_MEASUREMENT: ${VAULT_MEASUREMENT:-}
+      MEASURED_ROOT: /measured
+    volumes:
+      - ./kms_service:/app/kms_service:ro
+      - ./trust:/app/trust:ro
+      - ./vault_service:/measured/vault_service:ro
+      - ./trust:/measured/trust:ro
+      - ./money:/measured/money:ro
+      - ./people:/measured/people:ro
+    ports: ["9200:9200"]
+
+  vault:
+    <<: *service
+    command: ["uvicorn", "vault_service.app:app", "--host", "0.0.0.0", "--port", "9100"]
+    environment:
+      DATABASE_URL: postgresql://vault_app:vault_app_pw@postgres:5432/agentdb
+      KMS_URL: http://kms:9200
+    volumes:
+      - ./vault_service:/app/vault_service:ro
+      - ./trust:/app/trust:ro
+      - ./money:/app/money:ro
+      - ./people:/app/people:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+      kms:
+        condition: service_started
+    ports: ["9100:9100"]
+
+  witness:
+    <<: *service
+    command: ["uvicorn", "witness_service.app:app", "--host", "0.0.0.0", "--port", "9300"]
+    environment:
+      WITNESS_SEED_HEX: 8182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0
+      WITNESS_LOG_KEYS_FILE: /keys/log_pubkeys.txt
+      WITNESS_DB: /data/witness.db
+      WITNESS_TEST_ENDPOINTS: "1"
+    volumes:
+      - ./witness_service:/app/witness_service:ro
+      - ./trust:/app/trust:ro
+      - ./tools/test_keys:/keys:ro
+    # Owned by the service's user: a bare tmpfs came back root-owned after Docker restarted, and the witness
+    # could no longer open its database.
+    tmpfs: ["/data:uid=10001,gid=10001,mode=0700"]
+    ports: ["9300:9300"]
+
+  toxiproxy:
+    image: ghcr.io/shopify/toxiproxy:2.11.0
+    ports:
+      - "8474:8474"   # Control plane API
+      - "18080:18080" # Proxied OpenFGA
+      - "19000:19000" # Proxied Billing API (Worker A - toxified)
+      - "19001:19001" # Proxied Billing API (Worker B - clean)
+      - "19100:19100" # Proxied vault

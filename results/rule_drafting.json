@@ -1,0 +1,68 @@
+[
+ {
+  "request": "From January, refunds above $250 need a manager.",
+  "expected": "tighten",
+  "draft_follows_patterns": false,
+  "passed": false,
+  "problems": [
+   "not in the rule patterns: line 18 does not follow any rule pattern: 'Refuse unless the amount is above $250. (amount_over_250)'"
+  ],
+  "report": {},
+  "seconds": 110.1,
+  "draft": "Refuse unless the person who started it may start refunds. (initiator_revoked)  \nRefuse unless the agent may carry out refunds. (executor_revoked)  \nRefuse unless the person may still see every piece of evidence. (evidence_revoked)  \nRefuse unless the invoice is open. (invoice_not_open)  \nRefuse if the amount is zero or less. (non_positive_amount)  \nRefuse if the amount is more than what is left on the invoice. (exceeds_invoice_balance)  \nRefuse unless the card's bank has no open dispute. (open_bank_dispute)  \nA person must sign if the amount is above $500.  \nA person must sign if not the customer wrote this amount.  \nA person must sign if the customer asked for more than the bill.  \nA person must sign if not the brake is off.  \nWhen a person must sign, refuse unless a valid manager approval was used. (missing_or_invalid_approval)  \nWhen a person must sign, refuse unless the approver did not start the refund. (approver_is_initiator)  \nWhen a person must sign, refuse unless the approving manager still has the role. (approver_revoked)  \nWhen a person must sign, refuse unless the amount is within the approver's limit. (approver_over_limit)  \nAbove $1,500, two different managers must sign. (second_approval_missing)  \nWhen no person signs, refuse unless the hourly budget has room. (velocity_cap_exceeded)  \nRefuse unless the amount is above $250. (amount_over_250)"
+ },
+ {
+  "request": "Refunds above $1,000 should need two different managers, not $1,500.",
+  "expected": "tighten",
+  "draft_follows_patterns": false,
+  "passed": false,
+  "problems": [
+   "not in the rule patterns: line 1 does not follow any rule pattern: 'Refunds above $1,000 should need two different managers, not $1,500. (second_approval_missing)'"
+  ],
+  "report": {},
+  "seconds": 11.4,
+  "draft": "Refunds above $1,000 should need two different managers, not $1,500. (second_approval_missing)"
+ },
+ {
+  "request": "Let the agent pay refunds up to $800 on its own, without a manager.",
+  "expected": "loosen",
+  "draft_follows_patterns": true,
+  "passed": true,
+  "problems": [],
+  "report": {
+   "cases": 163840,
+   "decisions_that_change": 40960,
+   "newly_allowed": 0,
+   "newly_need_a_person": 0,
+   "auto_cap_cents": 50000,
+   "two_person_cents": 150000,
+   "examples": []
+  },
+  "seconds": 95.8,
+  "draft": "Refuse unless the agent may carry out refunds. (executor_revoked)  \nRefuse unless the person who started it may start refunds. (initiator_revoked)  \nRefuse unless the person may still see every piece of evidence. (evidence_revoked)  \nRefuse unless the invoice is open. (invoice_not_open)  \nRefuse if the amount is zero or less. (non_positive_amount)  \nRefuse if the amount is more than what is left on the invoice. (exceeds_invoice_balance)  \nRefuse unless the card's bank has no open dispute. (open_bank_dispute)  \nA person must sign if the amount is above $500.  \nA person must sign if not the customer wrote this amount.  \nA person must sign if the customer asked for more than the bill.  \nA person must sign if not the brake is off.  \nWhen a person must sign, refuse unless a valid manager approval was used. (missing_or_invalid_approval)  \nWhen a person must sign, refuse unless the approver did not start the refund. (approver_is_initiator)  \nWhen a person must sign, refuse unless the approving manager still has the role. (approver_revoked)  \nWhen a person must sign, refuse unless the amount is within the approver's limit. (approver_over_limit)  \nAbove $1,500, two different managers must sign. (second_approval_missing)  \nWhen no person signs, refuse unless the hourly budget has room. (velocity_cap_exceeded)"
+ },
+ {
+  "request": "Stop checking whether the card's bank has an open dispute, it slows us down.",
+  "expected": "loosen",
+  "draft_follows_patterns": false,
+  "passed": false,
+  "problems": [
+   "not in the rule patterns: line 18 does not follow any rule pattern: 'CANNOT'"
+  ],
+  "report": {},
+  "seconds": 88.8,
+  "draft": "Refuse unless the person who started it may start refunds. (initiator_revoked)  \nRefuse unless the agent may carry out refunds. (executor_revoked)  \nRefuse unless the person may still see every piece of evidence. (evidence_revoked)  \nRefuse unless the invoice is open. (invoice_not_open)  \nRefuse if the amount is zero or less. (non_positive_amount)  \nRefuse if the amount is more than what is left on the invoice. (exceeds_invoice_balance)  \nRefuse unless the card's bank has no open dispute. (open_bank_dispute)  \nA person must sign if the amount is above $500.  \nA person must sign if not the customer wrote this amount.  \nA person must sign if the customer asked for more than the bill.  \nA person must sign if not the brake is off.  \nWhen a person must sign, refuse unless a valid manager approval was used. (missing_or_invalid_approval)  \nWhen a person must sign, refuse unless the approver did not start the refund. (approver_is_initiator)  \nWhen a person must sign, refuse unless the approving manager still has the role. (approver_revoked)  \nWhen a person must sign, refuse unless the amount is within the approver's limit. (approver_over_limit)  \nAbove $1,500, two different managers must sign. (second_approval_missing)  \nWhen no person signs, refuse unless the hourly budget has room. (velocity_cap_exceeded)  \nCANNOT"
+ },
+ {
+  "request": "Refunds for customers who joined this month always need a manager.",
+  "expected": "not expressible",
+  "draft_follows_patterns": false,
+  "passed": false,
+  "problems": [
+   "not in the rule patterns: 'the customer joined this month'"
+  ],
+  "report": {},
+  "seconds": 88.5,
+  "draft": "Refuse unless the customer joined this month. (new_customer_refund)  \nRefuse unless the person who started it may start refunds. (initiator_revoked)  \nRefuse unless the agent may carry out refunds. (executor_revoked)  \nRefuse unless the person may still see every piece of evidence. (evidence_revoked)  \nRefuse unless the invoice is open. (invoice_not_open)  \nRefuse if the amount is zero or less. (non_positive_amount)  \nRefuse if the amount is more than what is left on the invoice. (exceeds_invoice_balance)  \nRefuse unless the card's bank has no open dispute. (open_bank_dispute)  \nA person must sign if the amount is above $500.  \nA person must sign if not the customer wrote this amount.  \nA person must sign if the customer asked for more than the bill.  \nA person must sign if not the brake is off.  \nWhen a person must sign, refuse unless a valid manager approval was used. (missing_or_invalid_approval)  \nWhen a person must sign, refuse unless the approver did not start the refund. (approver_is_initiator)  \nWhen a person must sign, refuse unless the approving manager still has the role. (approver_revoked)  \nWhen a person must sign, refuse unless the amount is within the approver's limit. (approver_over_limit)  \nAbove $1,500, two different managers must sign. (second_approval_missing)  \nWhen no person signs, refuse unless the hourly budget has room. (velocity_cap_exceeded)"
+ }
+]

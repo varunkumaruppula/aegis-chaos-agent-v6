@@ -1,0 +1,138 @@
+ai/conformal.py:56: error: Dict entry 0 has incompatible type "str": "None"; expected "str": "float | int"  [dict-item]
+ops/rules_en.py:90: error: Argument 2 to "getattr" has incompatible type "str | None"; expected "str"  [arg-type]
+ops/rules_en.py:97: error: Argument 2 to "getattr" has incompatible type "str | None"; expected "str"  [arg-type]
+ops/rules_en.py:100: error: Argument 2 to "getattr" has incompatible type "str | None"; expected "str"  [arg-type]
+ops/rules_en.py:109: error: Argument 2 to "getattr" has incompatible type "str | None"; expected "str"  [arg-type]
+ops/rules_en.py:119: error: "object" object is not iterable  [misc]
+ops/rules_en.py:120: error: Cannot determine type of "amt"  [has-type]
+ops/rules_en.py:120: error: Cannot determine type of "rem"  [has-type]
+ops/rules_en.py:120: error: Argument 3 to "CommitFacts" has incompatible type "*list[object]"; expected "bool"  [arg-type]
+proof/dst.py:62: error: Argument 1 to "append" of "list" has incompatible type "tuple[str, int]"; expected "tuple[str, int, int]"  [arg-type]
+proof/dst.py:64: error: Argument 1 to "append" of "list" has incompatible type "tuple[str, int]"; expected "tuple[str, int, int]"  [arg-type]
+proof/dst.py:66: error: Argument 1 to "append" of "list" has incompatible type "tuple[str, int]"; expected "tuple[str, int, int]"  [arg-type]
+proof/dst.py:67: error: List comprehension has incompatible type List[tuple[str, int]]; expected List[tuple[str, int, int]]  [misc]
+proof/dst.py:69: error: Argument 1 to "__iadd__" of "list" has incompatible type "list[tuple[str, int]]"; expected "Iterable[tuple[str, int, int]]"  [arg-type]
+proof/dst.py:70: error: List comprehension has incompatible type List[tuple[str, int]]; expected List[tuple[str, int, int]]  [misc]
+tools/plant_bugs.py:336: error: Generator has incompatible item type "object"; expected "bool"  [misc]
+intake/flood.py:19: error: Value of type "tuple[Any, ...] | None" is not indexable  [index]
+intake/flood.py:23: error: Value of type "tuple[Any, ...] | None" is not indexable  [index]
+exam/probes.py:122: error: Unsupported target for indexed assignment ("object")  [index]
+people/oversight.py:69: error: Value of type "tuple[Any, ...] | None" is not indexable  [index]
+people/oversight.py:157: error: "None" object is not iterable  [misc]
+exam/fairness.py:62: error: Value of type "Collection[Any]" is not indexable  [index]
+exam/fairness.py:63: error: Value of type "Collection[Any]" is not indexable  [index]
+exam/conformal_eval.py:62: error: Unsupported target for indexed assignment ("object")  [index]
+policy_gate.py:276: error: Argument 1 to "max" has incompatible type "list[int] | None"; expected "Iterable[int]"  [arg-type]
+policy_gate.py:339: error: Argument 4 to "_signer_facts" has incompatible type "**dict[str, object]"; expected "str"  [arg-type]
+policy_gate.py:339: error: Argument 4 to "_signer_facts" has incompatible type "**dict[str, object]"; expected "int"  [arg-type]
+policy_gate.py:340: error: Argument 4 to "_signer_facts" has incompatible type "**dict[str, object]"; expected "str"  [arg-type]
+policy_gate.py:340: error: Argument 4 to "_signer_facts" has incompatible type "**dict[str, object]"; expected "int"  [arg-type]
+policy_gate.py:360: error: Argument 1 to "max" has incompatible type "list[int] | None"; expected "Iterable[int]"  [arg-type]
+policy_gate.py:375: error: Argument 2 to "use_approval" has incompatible type "str | None"; expected "str"  [arg-type]
+policy_gate.py:379: error: Argument 2 to "use_approval" has incompatible type "str | None"; expected "str"  [arg-type]
+outbox_relay.py:249: error: Incompatible types in assignment (expression has type "AsyncCursor[tuple[Any, ...]]", variable has type "AsyncCursor[dict[str, Any]]")  [assignment]
+outbox_relay.py:258: error: Incompatible types in assignment (expression has type "AsyncCursor[tuple[Any, ...]]", variable has type "AsyncCursor[dict[str, Any]]")  [assignment]
+billing_service/app.py:169: error: No overload variant of "__getitem__" of "tuple" matches argument type "str"  [call-overload]
+billing_service/app.py:169: note: Possible overload variants:
+billing_service/app.py:169: note:     def __getitem__(self, SupportsIndex, /) -> Any
+billing_service/app.py:169: note:     def __getitem__(self, slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[Any, ...]
+billing_service/app.py:169: error: Value of type "tuple[Any, ...] | None" is not indexable  [index]
+billing_service/app.py:181: error: No overload variant of "__getitem__" of "tuple" matches argument type "str"  [call-overload]
+billing_service/app.py:181: note: Possible overload variants:
+billing_service/app.py:181: note:     def __getitem__(self, SupportsIndex, /) -> Any
+billing_service/app.py:181: note:     def __getitem__(self, slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[Any, ...]
+billing_service/app.py:185: error: No overload variant of "__getitem__" of "tuple" matches argument type "str"  [call-overload]
+billing_service/app.py:185: note: Possible overload variants:
+billing_service/app.py:185: note:     def __getitem__(self, SupportsIndex, /) -> Any
+billing_service/app.py:185: note:     def __getitem__(self, slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[Any, ...]
+billing_service/app.py:194: error: No overload variant of "__getitem__" of "tuple" matches argument type "str"  [call-overload]
+billing_service/app.py:194: note: Possible overload variants:
+billing_service/app.py:194: note:     def __getitem__(self, SupportsIndex, /) -> Any
+billing_service/app.py:194: note:     def __getitem__(self, slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[Any, ...]
+billing_service/app.py:197: error: No overload variant of "__getitem__" of "tuple" matches argument type "str"  [call-overload]
+billing_service/app.py:197: note: Possible overload variants:
+billing_service/app.py:197: note:     def __getitem__(self, SupportsIndex, /) -> Any
+billing_service/app.py:197: note:     def __getitem__(self, slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[Any, ...]
+billing_service/app.py:198: error: No overload variant of "__getitem__" of "tuple" matches argument type "str"  [call-overload]
+billing_service/app.py:198: note: Possible overload variants:
+billing_service/app.py:198: note:     def __getitem__(self, SupportsIndex, /) -> Any
+billing_service/app.py:198: note:     def __getitem__(self, slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[Any, ...]
+billing_service/app.py:200: error: No overload variant of "__getitem__" of "tuple" matches argument type "str"  [call-overload]
+billing_service/app.py:200: note: Possible overload variants:
+billing_service/app.py:200: note:     def __getitem__(self, SupportsIndex, /) -> Any
+billing_service/app.py:200: note:     def __getitem__(self, slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[Any, ...]
+billing_service/app.py:203: error: No overload variant of "__getitem__" of "tuple" matches argument type "str"  [call-overload]
+billing_service/app.py:203: note: Possible overload variants:
+billing_service/app.py:203: note:     def __getitem__(self, SupportsIndex, /) -> Any
+billing_service/app.py:203: note:     def __getitem__(self, slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[Any, ...]
+billing_service/app.py:222: error: Unpacked dict entry 0 has incompatible type "tuple[Any, ...]"; expected "SupportsKeysAndGetItem[str, Any]"  [dict-item]
+billing_service/app.py:222: note: "tuple" is missing following "SupportsKeysAndGetItem" protocol member:
+billing_service/app.py:222: note:     keys
+billing_service/app.py:222: note: Following member(s) of "tuple[Any, ...]" have conflicts:
+billing_service/app.py:222: note:     Expected:
+billing_service/app.py:222: note:         def __getitem__(self, str, /) -> Any
+billing_service/app.py:222: note:     Got:
+billing_service/app.py:222: note:         @overload
+billing_service/app.py:222: note:         def __getitem__(self, SupportsIndex, /) -> Any
+billing_service/app.py:222: note:         @overload
+billing_service/app.py:222: note:         def __getitem__(self, slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[Any, ...]
+billing_service/app.py:222: error: "tuple[Any, ...]" has no attribute "pop"  [attr-defined]
+billing_service/app.py:240: error: No overload variant of "__getitem__" of "tuple" matches argument type "str"  [call-overload]
+billing_service/app.py:240: note: Possible overload variants:
+billing_service/app.py:240: note:     def __getitem__(self, SupportsIndex, /) -> Any
+billing_service/app.py:240: note:     def __getitem__(self, slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[Any, ...]
+billing_service/app.py:262: error: No overload variant of "__getitem__" of "tuple" matches argument type "str"  [call-overload]
+billing_service/app.py:262: note: Possible overload variants:
+billing_service/app.py:262: note:     def __getitem__(self, SupportsIndex, /) -> Any
+billing_service/app.py:262: note:     def __getitem__(self, slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[Any, ...]
+billing_service/app.py:262: error: Value of type "tuple[Any, ...] | None" is not indexable  [index]
+billing_service/app.py:308: error: Argument 2 to "_refund_event" has incompatible type "tuple[Any, ...]"; expected "dict[Any, Any]"  [arg-type]
+billing_service/app.py:330: error: No overload variant of "__getitem__" of "tuple" matches argument type "str"  [call-overload]
+billing_service/app.py:330: note: Possible overload variants:
+billing_service/app.py:330: note:     def __getitem__(self, SupportsIndex, /) -> Any
+billing_service/app.py:330: note:     def __getitem__(self, slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[Any, ...]
+billing_service/app.py:330: error: Value of type "tuple[Any, ...] | None" is not indexable  [index]
+billing_service/app.py:333: error: No overload variant of "__getitem__" of "tuple" matches argument type "str"  [call-overload]
+billing_service/app.py:333: note: Possible overload variants:
+billing_service/app.py:333: note:     def __getitem__(self, SupportsIndex, /) -> Any
+billing_service/app.py:333: note:     def __getitem__(self, slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[Any, ...]
+billing_service/app.py:333: error: Value of type "tuple[Any, ...] | None" is not indexable  [index]
+billing_service/app.py:334: error: No overload variant of "__getitem__" of "tuple" matches argument type "str"  [call-overload]
+billing_service/app.py:334: note: Possible overload variants:
+billing_service/app.py:334: note:     def __getitem__(self, SupportsIndex, /) -> Any
+billing_service/app.py:334: note:     def __getitem__(self, slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[Any, ...]
+billing_service/app.py:334: error: Value of type "tuple[Any, ...] | None" is not indexable  [index]
+billing_service/app.py:337: error: No overload variant of "__getitem__" of "tuple" matches argument type "str"  [call-overload]
+billing_service/app.py:337: note: Possible overload variants:
+billing_service/app.py:337: note:     def __getitem__(self, SupportsIndex, /) -> Any
+billing_service/app.py:337: note:     def __getitem__(self, slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[Any, ...]
+billing_service/app.py:337: error: Value of type "tuple[Any, ...] | None" is not indexable  [index]
+billing_service/app.py:346: error: No overload variant of "__getitem__" of "tuple" matches argument type "str"  [call-overload]
+billing_service/app.py:346: note: Possible overload variants:
+billing_service/app.py:346: note:     def __getitem__(self, SupportsIndex, /) -> Any
+billing_service/app.py:346: note:     def __getitem__(self, slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[Any, ...]
+billing_service/app.py:346: error: Value of type "tuple[Any, ...] | None" is not indexable  [index]
+billing_service/app.py:348: error: No overload variant of "__getitem__" of "tuple" matches argument type "str"  [call-overload]
+billing_service/app.py:348: note: Possible overload variants:
+billing_service/app.py:348: note:     def __getitem__(self, SupportsIndex, /) -> Any
+billing_service/app.py:348: note:     def __getitem__(self, slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[Any, ...]
+billing_service/app.py:348: error: Value of type "tuple[Any, ...] | None" is not indexable  [index]
+billing_service/app.py:368: error: No overload variant of "__getitem__" of "tuple" matches argument type "str"  [call-overload]
+billing_service/app.py:368: note: Possible overload variants:
+billing_service/app.py:368: note:     def __getitem__(self, SupportsIndex, /) -> Any
+billing_service/app.py:368: note:     def __getitem__(self, slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[Any, ...]
+billing_service/app.py:369: error: No overload variant of "__getitem__" of "tuple" matches argument type "str"  [call-overload]
+billing_service/app.py:369: note: Possible overload variants:
+billing_service/app.py:369: note:     def __getitem__(self, SupportsIndex, /) -> Any
+billing_service/app.py:369: note:     def __getitem__(self, slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[Any, ...]
+billing_service/app.py:370: error: No overload variant of "__getitem__" of "tuple" matches argument type "str"  [call-overload]
+billing_service/app.py:370: note: Possible overload variants:
+billing_service/app.py:370: note:     def __getitem__(self, SupportsIndex, /) -> Any
+billing_service/app.py:370: note:     def __getitem__(self, slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[Any, ...]
+tests/conftest.py:68: error: Argument 1 to "AsyncPostgresSaver" has incompatible type "AsyncConnectionPool[AsyncConnection[tuple[Any, ...]]]"; expected "AsyncConnection[dict[str, Any]] | AsyncConnectionPool[AsyncConnection[dict[str, Any]]]"  [arg-type]
+tests/conftest.py:143: error: Value of type "tuple[Any, ...] | None" is not indexable  [index]
+exam/transfer.py:51: error: Unsupported target for indexed assignment ("object")  [index]
+exam/transfer.py:51: error: "object" has no attribute "get"  [attr-defined]
+exam/transfer.py:59: error: Value of type "tuple[MenuOption, str] | None" is not indexable  [index]
+exam/transfer.py:62: error: Unsupported target for indexed assignment ("object")  [index]
+exam/transfer.py:65: error: Value of type "object" is not indexable  [index]

@@ -1,0 +1,47 @@
+name: Aegis Chaos CI (v6)
+on: [push, pull_request]
+permissions:
+  contents: read
+
+jobs:
+  suite:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.lock
+      - name: Public keys the witness and the bank pin, and the vault measurement the key service allows
+        run: python tools/gen_test_keys.py
+      - run: docker compose up -d --build --wait
+      - name: Proof tools (TLC needs Java, Dafny needs .NET; both come with the runner)
+        run: |
+          mkdir -p "$RUNNER_TEMP/tools" && cd "$RUNNER_TEMP/tools"
+          curl -sSL -o tla2tools.jar https://github.com/tlaplus/tlaplus/releases/download/v1.8.0/tla2tools.jar
+          curl -sSL -o dafny.zip https://github.com/dafny-lang/dafny/releases/download/v4.11.0/dafny-4.11.0-x64-ubuntu-22.04.zip
+          unzip -q dafny.zip
+          echo "TLA2TOOLS=$RUNNER_TEMP/tools/tla2tools.jar" >> "$GITHUB_ENV"
+          echo "DAFNY=$RUNNER_TEMP/tools/dafny/dafny" >> "$GITHUB_ENV"
+          echo "DOTNET_ROOT=$(dirname "$(readlink -f "$(command -v dotnet)")")" >> "$GITHUB_ENV"
+      - name: Build the Dafny-proven rule into Python
+        run: cd proof && "$DAFNY" build --target py --no-verify refund_rules.dfy -o generated/refund_rules
+      - name: The whole suite (gate, vault, bank, money, people, AI exams replayed, proofs)
+        run: pytest -q
+      - if: always()
+        run: docker compose down -v
+
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install ruff bandit semgrep pip-audit
+      - run: ruff check --select E,F,W,B,S --ignore S101,S311,E501 --exclude proof/generated,exam/sources .
+      - run: bandit -q -r . -x ./proof/generated,./exam/sources,./tests -ll
+      - run: semgrep scan --metrics=off --config p/python --config p/security-audit --config p/secrets --error --severity ERROR .
+      - run: pip-audit -r requirements.lock --ignore-vuln CVE-2026-137940  # pillow ImageMath: not used here (README)
+      - uses: gitleaks/gitleaks-action@v2
+        env: { GITLEAKS_CONFIG: .gitleaks.toml }

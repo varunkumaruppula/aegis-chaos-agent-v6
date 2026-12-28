@@ -1,0 +1,22 @@
+# The versions the v6 suite was run with (24 December 2026, Python 3.12). requirements.lock pins everything below them.
+fastapi==0.168.4
+starlette==1.11.2
+uvicorn==0.34.0
+pydantic==2.14.4
+httpx==0.28.1
+psycopg[binary]==3.2.3
+psycopg-pool==3.2.4
+langgraph==1.3.6
+langgraph-checkpoint-postgres==3.3.0
+opentelemetry-api==1.46.2
+opentelemetry-sdk==1.46.2
+cryptography==51.0.1
+numpy==2.5.5
+pillow==13.0.0
+mcp==2.4.1
+c2pa-python==0.39.2
+pm4py==2.7.23.18
+model-signing==1.1.1
+pyopenssl==26.5.1
+pytest==9.2.0
+pytest-asyncio==1.5.0

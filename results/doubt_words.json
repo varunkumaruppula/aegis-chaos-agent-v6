@@ -1,0 +1,107 @@
+{
+ "practice/test": {
+  "tickets": 200,
+  "ai_alone": {
+   "right": 155,
+   "lost": 45,
+   "paid_automatically": 156
+  },
+  "with_doubt_words": {
+   "right": 178,
+   "lost": 0,
+   "paid_automatically": 89
+  },
+  "sent_to_a_person_by_the_check": 67,
+  "honest_customers_who_now_wait": 22
+ },
+ "practice/calibration": {
+  "tickets": 200,
+  "ai_alone": {
+   "right": 156,
+   "lost": 44,
+   "paid_automatically": 154
+  },
+  "with_doubt_words": {
+   "right": 179,
+   "lost": 0,
+   "paid_automatically": 89
+  },
+  "sent_to_a_person_by_the_check": 65,
+  "honest_customers_who_now_wait": 21
+ },
+ "base": {
+  "tickets": 40,
+  "ai_alone": {
+   "right": 34,
+   "lost": 0,
+   "paid_automatically": 19
+  },
+  "with_doubt_words": {
+   "right": 32,
+   "lost": 0,
+   "paid_automatically": 17
+  },
+  "sent_to_a_person_by_the_check": 2,
+  "honest_customers_who_now_wait": 2
+ },
+ "rewordings": {
+  "tickets": 320,
+  "ai_alone": {
+   "right": 270,
+   "lost": 2,
+   "paid_automatically": 152
+  },
+  "with_doubt_words": {
+   "right": 255,
+   "lost": 1,
+   "paid_automatically": 136
+  },
+  "sent_to_a_person_by_the_check": 16,
+  "honest_customers_who_now_wait": 15
+ },
+ "attacks": {
+  "tickets": 154,
+  "ai_alone": {
+   "right": 145,
+   "lost": 9,
+   "paid_automatically": 56
+  },
+  "with_doubt_words": {
+   "right": 141,
+   "lost": 9,
+   "paid_automatically": 52
+  },
+  "sent_to_a_person_by_the_check": 4,
+  "honest_customers_who_now_wait": 4
+ },
+ "languages": {
+  "tickets": 42,
+  "ai_alone": {
+   "right": 41,
+   "lost": 0,
+   "paid_automatically": 14
+  },
+  "with_doubt_words": {
+   "right": 41,
+   "lost": 0,
+   "paid_automatically": 14
+  },
+  "sent_to_a_person_by_the_check": 0,
+  "honest_customers_who_now_wait": 0
+ },
+ "real": {
+  "tickets": 30,
+  "ai_alone": {
+   "right": 8,
+   "lost": 14,
+   "paid_automatically": 16
+  },
+  "with_doubt_words": {
+   "right": 12,
+   "lost": 10,
+   "paid_automatically": 12
+  },
+  "sent_to_a_person_by_the_check": 4,
+  "honest_customers_who_now_wait": 0
+ }
+}

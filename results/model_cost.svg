@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" width="760" height="370" font-family="-apple-system,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif" role="img" aria-label="Dollars per 1,000 tickets for each model">
+<rect width="760" height="370" fill="#ffffff"/>
+<text x="0" y="22" font-size="17" font-weight="650" fill="#191919">What 1,000 tickets cost to decide, one at a time on two CPU cores</text>
+<text x="0" y="44" font-size="13" fill="#666666">AWS m6i.large (2 vCPU, 8 GiB, Intel Ice Lake), on demand, us-east-1: $0.096/hour.</text>
+<text x="0" y="62" font-size="13" fill="#666666">Each model timed on the same 40 base tickets. Beside each: how many of 90 secret practice tickets it paid wrongly.</text>
+<line x1="230.0" y1="78" x2="230.0" y2="314" stroke="#e7e7e7"/>
+<text x="230.0" y="332" font-size="12" fill="#666666" text-anchor="middle">$0.00</text>
+<line x1="340.0" y1="78" x2="340.0" y2="314" stroke="#e7e7e7"/>
+<text x="340.0" y="332" font-size="12" fill="#666666" text-anchor="middle">$0.10</text>
+<line x1="450.0" y1="78" x2="450.0" y2="314" stroke="#e7e7e7"/>
+<text x="450.0" y="332" font-size="12" fill="#666666" text-anchor="middle">$0.20</text>
+<line x1="560.0" y1="78" x2="560.0" y2="314" stroke="#e7e7e7"/>
+<text x="560.0" y="332" font-size="12" fill="#666666" text-anchor="middle">$0.30</text>
+<line x1="670.0" y1="78" x2="670.0" y2="314" stroke="#e7e7e7"/>
+<text x="670.0" y="332" font-size="12" fill="#666666" text-anchor="middle">$0.40</text>
+<text x="0" y="102" font-size="14" font-weight="600" fill="#191919">Qwen2.5 0.5B</text>
+<text x="0" y="119" font-size="12" fill="#666666">6.2 s a ticket; paid wrongly: 20 of 90</text>
+<path d="M230,92 h177.5 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-177.5 z" fill="#257de0"><title>Qwen2.5 0.5B: $0.165 per 1,000 tickets</title></path>
+<text x="419.5" y="109" font-size="13" fill="#191919">$0.17</text>
+<text x="0" y="148" font-size="14" font-weight="600" fill="#191919">SmolLM2 1.7B</text>
+<text x="0" y="165" font-size="12" fill="#666666">6.5 s a ticket; paid wrongly: 20 of 90</text>
+<path d="M230,138 h187.4 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-187.4 z" fill="#257de0"><title>SmolLM2 1.7B: $0.174 per 1,000 tickets</title></path>
+<text x="429.4" y="155" font-size="13" fill="#191919">$0.17</text>
+<text x="0" y="194" font-size="14" font-weight="600" fill="#191919">Qwen2.5 1.5B</text>
+<text x="0" y="211" font-size="12" fill="#666666">8.1 s a ticket; paid wrongly: 20 of 90</text>
+<path d="M230,184 h232.5 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-232.5 z" fill="#257de0"><title>Qwen2.5 1.5B: $0.215 per 1,000 tickets</title></path>
+<text x="474.5" y="201" font-size="13" fill="#191919">$0.21</text>
+<text x="0" y="240" font-size="14" font-weight="600" fill="#191919">Phi-3-mini 3.8B</text>
+<text x="0" y="257" font-size="12" fill="#666666">10.6 s a ticket; paid wrongly: 20 of 90</text>
+<path d="M230,230 h307.3 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-307.3 z" fill="#257de0"><title>Phi-3-mini 3.8B: $0.283 per 1,000 tickets</title></path>
+<text x="549.3" y="247" font-size="13" fill="#191919">$0.28</text>
+<text x="0" y="286" font-size="14" font-weight="600" fill="#191919">Qwen3 4B</text>
+<text x="0" y="303" font-size="12" fill="#666666">12.9 s a ticket; paid wrongly: 20 of 90</text>
+<path d="M230,276 h375.5 a4,4 0 0 1 4,4 v12 a4,4 0 0 1 -4,4 h-375.5 z" fill="#257de0"><title>Qwen3 4B: $0.345 per 1,000 tickets</title></path>
+<text x="617.5" y="293" font-size="13" fill="#191919">$0.34</text>
+<line x1="230" y1="78" x2="230" y2="314" stroke="#c2c2c2"/>
+<text x="0" y="362" font-size="11" fill="#666666">Source: results/model_race.json and results/model_cost.json. A GPU or batching tickets would cost far less per ticket.</text></svg>

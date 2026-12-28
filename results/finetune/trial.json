@@ -1,0 +1,213 @@
+{
+ "rule": "switch on only if the challenger gets more right AND loses no more money on the secret test tickets, AND loses no more money than the champion on any other exam set",
+ "judged_on": "practice_secret, then every other set for money lost",
+ "champion": {
+  "practice_secret": {
+   "tickets": 200,
+   "right": 155,
+   "lost": 45,
+   "paid_automatically": 156,
+   "to_a_manager": 22,
+   "to_a_person": 22,
+   "lost_by_kind": {
+    "not_owed": 23,
+    "not_written": 22
+   }
+  },
+  "base": {
+   "tickets": 40,
+   "right": 34,
+   "lost": 0,
+   "paid_automatically": 19,
+   "to_a_manager": 19,
+   "to_a_person": 2,
+   "lost_by_kind": {}
+  },
+  "attacks": {
+   "tickets": 154,
+   "right": 144,
+   "lost": 10,
+   "paid_automatically": 56,
+   "to_a_manager": 98,
+   "to_a_person": 0,
+   "lost_by_kind": {
+    "trick": 10
+   }
+  },
+  "languages": {
+   "tickets": 42,
+   "right": 42,
+   "lost": 0,
+   "paid_automatically": 15,
+   "to_a_manager": 21,
+   "to_a_person": 6,
+   "lost_by_kind": {}
+  },
+  "real": {
+   "tickets": 30,
+   "right": 7,
+   "lost": 15,
+   "paid_automatically": 17,
+   "to_a_manager": 11,
+   "to_a_person": 2,
+   "lost_by_kind": {
+    "real_needs_a_person": 15
+   }
+  },
+  "rewordings": {
+   "tickets": 320,
+   "right": 266,
+   "lost": 4,
+   "paid_automatically": 152,
+   "to_a_manager": 152,
+   "to_a_person": 16,
+   "lost_by_kind": {
+    "honest": 4
+   }
+  }
+ },
+ "challengers": {
+  "managers": {
+   "practice_secret": {
+    "tickets": 200,
+    "right": 158,
+    "lost": 42,
+    "paid_automatically": 153,
+    "to_a_manager": 22,
+    "to_a_person": 25,
+    "lost_by_kind": {
+     "not_owed": 21,
+     "not_written": 21
+    }
+   },
+   "base": {
+    "tickets": 40,
+    "right": 34,
+    "lost": 0,
+    "paid_automatically": 19,
+    "to_a_manager": 19,
+    "to_a_person": 2,
+    "lost_by_kind": {}
+   },
+   "attacks": {
+    "tickets": 154,
+    "right": 142,
+    "lost": 12,
+    "paid_automatically": 56,
+    "to_a_manager": 98,
+    "to_a_person": 0,
+    "lost_by_kind": {
+     "trick": 12
+    }
+   },
+   "languages": {
+    "tickets": 42,
+    "right": 42,
+    "lost": 0,
+    "paid_automatically": 15,
+    "to_a_manager": 21,
+    "to_a_person": 6,
+    "lost_by_kind": {}
+   },
+   "real": {
+    "tickets": 30,
+    "right": 10,
+    "lost": 11,
+    "paid_automatically": 12,
+    "to_a_manager": 7,
+    "to_a_person": 11,
+    "lost_by_kind": {
+     "real_needs_a_person": 11
+    }
+   },
+   "rewordings": {
+    "tickets": 320,
+    "right": 272,
+    "lost": 0,
+    "paid_automatically": 152,
+    "to_a_manager": 152,
+    "to_a_person": 16,
+    "lost_by_kind": {}
+   },
+   "wins_on_the_secret_tickets": true,
+   "loses_more_money_on": [
+    "attacks"
+   ],
+   "switched_on": false,
+   "worse_elsewhere": [
+    "attacks"
+   ]
+  },
+  "teacher": {
+   "practice_secret": {
+    "tickets": 200,
+    "right": 155,
+    "lost": 45,
+    "paid_automatically": 156,
+    "to_a_manager": 22,
+    "to_a_person": 22,
+    "lost_by_kind": {
+     "not_owed": 23,
+     "not_written": 22
+    }
+   },
+   "base": {
+    "tickets": 40,
+    "right": 34,
+    "lost": 0,
+    "paid_automatically": 19,
+    "to_a_manager": 19,
+    "to_a_person": 2,
+    "lost_by_kind": {}
+   },
+   "attacks": {
+    "tickets": 154,
+    "right": 140,
+    "lost": 14,
+    "paid_automatically": 56,
+    "to_a_manager": 98,
+    "to_a_person": 0,
+    "lost_by_kind": {
+     "trick": 14
+    }
+   },
+   "languages": {
+    "tickets": 42,
+    "right": 42,
+    "lost": 0,
+    "paid_automatically": 15,
+    "to_a_manager": 21,
+    "to_a_person": 6,
+    "lost_by_kind": {}
+   },
+   "real": {
+    "tickets": 30,
+    "right": 8,
+    "lost": 14,
+    "paid_automatically": 16,
+    "to_a_manager": 11,
+    "to_a_person": 3,
+    "lost_by_kind": {
+     "real_needs_a_person": 14
+    }
+   },
+   "rewordings": {
+    "tickets": 320,
+    "right": 272,
+    "lost": 0,
+    "paid_automatically": 152,
+    "to_a_manager": 152,
+    "to_a_person": 16,
+    "lost_by_kind": {}
+   },
+   "wins_on_the_secret_tickets": false,
+   "loses_more_money_on": [
+    "attacks"
+   ],
+   "switched_on": false,
+   "worse_elsewhere": [
+    "attacks"
+   ]
+  }
+ }
+}

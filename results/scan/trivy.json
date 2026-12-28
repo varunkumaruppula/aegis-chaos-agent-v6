@@ -1,0 +1,417 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.77.0"
+  },
+  "ReportID": "01a2b6d4-f559-74a0-9fd9-918b648b4242",
+  "CreatedAt": "2026-12-27T04:28:59.481305837-05:00",
+  "ArtifactID": "sha256:a8c90d1613764af9e16b8c9cd4359745fb6fb46855adc52812ea3fe611ebb744",
+  "ArtifactName": ".",
+  "ArtifactType": "repository",
+  "Metadata": {
+    "Branch": "v6",
+    "Commit": "d8e390459a960bc36e899b5d5b7a58d7239caddc",
+    "CommitMsg": "Scorecard: the longer attacker",
+    "Author": "claude \u003ca@b\u003e",
+    "Committer": "claude \u003ca@b\u003e"
+  },
+  "Results": [
+    {
+      "Target": "requirements.txt",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Packages": [
+        {
+          "Name": "c2pa-python",
+          "Identifier": {
+            "PURL": "pkg:pypi/c2pa-python@0.39.2",
+            "UID": "5ee375b8dc0d5b9d"
+          },
+          "Version": "0.39.2",
+          "Locations": [
+            {
+              "StartLine": 17,
+              "EndLine": 17
+            }
+          ],
+          "AnalyzedBy": "pip"
+        },
+        {
+          "Name": "cryptography",
+          "Identifier": {
+            "PURL": "pkg:pypi/cryptography@51.0.1",
+            "UID": "999c865c0287ef2d"
+          },
+          "Version": "51.0.1",
+          "Locations": [
+            {
+              "StartLine": 13,
+              "EndLine": 13
+            }
+          ],
+          "AnalyzedBy": "pip"
+        },
+        {
+          "Name": "fastapi",
+          "Identifier": {
+            "PURL": "pkg:pypi/fastapi@0.168.4",
+            "UID": "6a97c69cf777c869"
+          },
+          "Version": "0.168.4",
+          "Locations": [
+            {
+              "StartLine": 2,
+              "EndLine": 2
+            }
+          ],
+          "AnalyzedBy": "pip"
+        },
+        {
+          "Name": "httpx",
+          "Identifier": {
+            "PURL": "pkg:pypi/httpx@0.28.1",
+            "UID": "d2766c2a4adb0a84"
+          },
+          "Version": "0.28.1",
+          "Locations": [
+            {
+              "StartLine": 6,
+              "EndLine": 6
+            }
+          ],
+          "AnalyzedBy": "pip"
+        },
+        {
+          "Name": "langgraph",
+          "Identifier": {
+            "PURL": "pkg:pypi/langgraph@1.3.6",
+            "UID": "bff5ff6a3b58a748"
+          },
+          "Version": "1.3.6",
+          "Locations": [
+            {
+              "StartLine": 9,
+              "EndLine": 9
+            }
+          ],
+          "AnalyzedBy": "pip"
+        },
+        {
+          "Name": "langgraph-checkpoint-postgres",
+          "Identifier": {
+            "PURL": "pkg:pypi/langgraph-checkpoint-postgres@3.3.0",
+            "UID": "f96d220e3c757d01"
+          },
+          "Version": "3.3.0",
+          "Locations": [
+            {
+              "StartLine": 10,
+              "EndLine": 10
+            }
+          ],
+          "AnalyzedBy": "pip"
+        },
+        {
+          "Name": "mcp",
+          "Identifier": {
+            "PURL": "pkg:pypi/mcp@2.4.1",
+            "UID": "c6761755dcbef63"
+          },
+          "Version": "2.4.1",
+          "Locations": [
+            {
+              "StartLine": 16,
+              "EndLine": 16
+            }
+          ],
+          "AnalyzedBy": "pip"
+        },
+        {
+          "Name": "model-signing",
+          "Identifier": {
+            "PURL": "pkg:pypi/model-signing@1.1.1",
+            "UID": "71cb6904efa034a1"
+          },
+          "Version": "1.1.1",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 19,
+              "EndLine": 19
+            }
+          ],
+          "AnalyzedBy": "pip"
+        },
+        {
+          "Name": "numpy",
+          "Identifier": {
+            "PURL": "pkg:pypi/numpy@2.5.5",
+            "UID": "df98009ca8c78c81"
+          },
+          "Version": "2.5.5",
+          "Locations": [
+            {
+              "StartLine": 14,
+              "EndLine": 14
+            }
+          ],
+          "AnalyzedBy": "pip"
+        },
+        {
+          "Name": "opentelemetry-api",
+          "Identifier": {
+            "PURL": "pkg:pypi/opentelemetry-api@1.46.2",
+            "UID": "2260fcfa24067998"
+          },
+          "Version": "1.46.2",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 11,
+              "EndLine": 11
+            }
+          ],
+          "AnalyzedBy": "pip"
+        },
+        {
+          "Name": "opentelemetry-sdk",
+          "Identifier": {
+            "PURL": "pkg:pypi/opentelemetry-sdk@1.46.2",
+            "UID": "cac729e1500ef81b"
+          },
+          "Version": "1.46.2",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 12,
+              "EndLine": 12
+            }
+          ],
+          "AnalyzedBy": "pip"
+        },
+        {
+          "Name": "pillow",
+          "Identifier": {
+            "PURL": "pkg:pypi/pillow@13.0.0",
+            "UID": "18a3c2f0ee573bc6"
+          },
+          "Version": "13.0.0",
+          "Locations": [
+            {
+              "StartLine": 15,
+              "EndLine": 15
+            }
+          ],
+          "AnalyzedBy": "pip"
+        },
+        {
+          "Name": "pm4py",
+          "Identifier": {
+            "PURL": "pkg:pypi/pm4py@2.7.23.18",
+            "UID": "f5b8434f0822afd4"
+          },
+          "Version": "2.7.23.18",
+          "Locations": [
+            {
+              "StartLine": 18,
+              "EndLine": 18
+            }
+          ],
+          "AnalyzedBy": "pip"
+        },
+        {
+          "Name": "psycopg",
+          "Identifier": {
+            "PURL": "pkg:pypi/psycopg@3.2.3",
+            "UID": "75b9b8913c6fd0c2"
+          },
+          "Version": "3.2.3",
+          "Locations": [
+            {
+              "StartLine": 7,
+              "EndLine": 7
+            }
+          ],
+          "AnalyzedBy": "pip"
+        },
+        {
+          "Name": "psycopg-pool",
+          "Identifier": {
+            "PURL": "pkg:pypi/psycopg-pool@3.2.4",
+            "UID": "623edd0a3361e25b"
+          },
+          "Version": "3.2.4",
+          "Locations": [
+            {
+              "StartLine": 8,
+              "EndLine": 8
+            }
+          ],
+          "AnalyzedBy": "pip"
+        },
+        {
+          "Name": "pydantic",
+          "Identifier": {
+            "PURL": "pkg:pypi/pydantic@2.14.4",
+            "UID": "19ed869022ddae44"
+          },
+          "Version": "2.14.4",
+          "Locations": [
+            {
+              "StartLine": 5,
+              "EndLine": 5
+            }
+          ],
+          "AnalyzedBy": "pip"
+        },
+        {
+          "Name": "pyopenssl",
+          "Identifier": {
+            "PURL": "pkg:pypi/pyopenssl@26.5.1",
+            "UID": "1d6d166c576d5c5a"
+          },
+          "Version": "26.5.1",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 20,
+              "EndLine": 20
+            }
+          ],
+          "AnalyzedBy": "pip"
+        },
+        {
+          "Name": "pytest",
+          "Identifier": {
+            "PURL": "pkg:pypi/pytest@9.2.0",
+            "UID": "44b030653d42c5b0"
+          },
+          "Version": "9.2.0",
+          "Locations": [
+            {
+              "StartLine": 21,
+              "EndLine": 21
+            }
+          ],
+          "AnalyzedBy": "pip"
+        },
+        {
+          "Name": "pytest-asyncio",
+          "Identifier": {
+            "PURL": "pkg:pypi/pytest-asyncio@1.5.0",
+            "UID": "7b16bc04b0963b78"
+          },
+          "Version": "1.5.0",
+          "Locations": [
+            {
+              "StartLine": 22,
+              "EndLine": 22
+            }
+          ],
+          "AnalyzedBy": "pip"
+        },
+        {
+          "Name": "starlette",
+          "Identifier": {
+            "PURL": "pkg:pypi/starlette@1.11.2",
+            "UID": "2131d482a23392a3"
+          },
+          "Version": "1.11.2",
+          "Locations": [
+            {
+              "StartLine": 3,
+              "EndLine": 3
+            }
+          ],
+          "AnalyzedBy": "pip"
+        },
+        {
+          "Name": "uvicorn",
+          "Identifier": {
+            "PURL": "pkg:pypi/uvicorn@0.34.0",
+            "UID": "59fd73151f421d11"
+          },
+          "Version": "0.34.0",
+          "Locations": [
+            {
+              "StartLine": 4,
+              "EndLine": 4
+            }
+          ],
+          "AnalyzedBy": "pip"
+        }
+      ],
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2026-137940",
+          "VendorIDs": [
+            "GHSA-rr9w-vmjp-9cg9"
+          ],
+          "PkgName": "pillow",
+          "PkgIdentifier": {
+            "PURL": "pkg:pypi/pillow@13.0.0",
+            "UID": "18a3c2f0ee573bc6"
+          },
+          "InstalledVersion": "13.0.0",
+          "Status": "affected",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-137940",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory pip",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Apip"
+          },
+          "Fingerprint": "sha256:8687b54ea45e6c55a72a8ab3185979af02a50e97f2ad6e49444b760d5d3db447",
+          "Title": "pillow: pillow: Denial of Service via integer overflow in ImageMath division",
+          "Description": "Pillow before 13.1.0 contains an integer overflow in the ImageMath integer divide and modulo operators (DIV_I and MOD_I in src/_imagingmath.c), which guard only against a zero divisor, so dividing INT32_MIN by -1 raises a hardware divide exception. Attackers can supply a crafted TIFF that decodes to a mode I image containing INT32_MIN, crashing applications that run an ImageMath divide or modulo with a -1 operand on it.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-190"
+          ],
+          "VendorSeverity": {
+            "ghsa": 2,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V40Vector": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+              "V40Score": 5.7
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H",
+              "V3Score": 4.7
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-137940",
+            "https://github.com/python-pillow/Pillow",
+            "https://github.com/python-pillow/Pillow/commit/f1d7ae17507a9131ee5f7599dd045a6ef4d40e08",
+            "https://github.com/python-pillow/Pillow/pull/10641",
+            "https://github.com/python-pillow/Pillow/security/advisories/GHSA-rr9w-vmjp-9cg9",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-137940",
+            "https://www.cve.org/CVERecord?id=CVE-2026-137940"
+          ],
+          "PublishedDate": "2026-11-27T14:17:05.01Z",
+          "LastModifiedDate": "2026-12-01T20:18:55.787Z"
+        }
+      ]
+    },
+    {
+      "Target": "tools/services.Dockerfile",
+      "Class": "config",
+      "Type": "dockerfile",
+      "MisconfSummary": {
+        "Successes": 27,
+        "Failures": 0
+      }
+    }
+  ]
+}

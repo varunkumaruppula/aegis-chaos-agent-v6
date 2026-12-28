@@ -1,0 +1,135 @@
+[
+ {
+  "bug": "billing_ignores_fence",
+  "meaning": "The billing service accepts an old worker's late request",
+  "caught": true,
+  "by": "test_4_upstream_stall_triggers_real_409_fence_rejection",
+  "seconds": 5.0
+ },
+ {
+  "bug": "billing_forgets_replays",
+  "meaning": "The billing service does not recognise a refund it already made",
+  "caught": false,
+  "by": null,
+  "seconds": 12.4
+ },
+ {
+  "bug": "relay_never_asks_first",
+  "meaning": "A retrying worker posts again instead of asking whether the refund exists",
+  "caught": true,
+  "by": "test_2_dual_write_cut_proves_get_reconciliation_without_second_post",
+  "seconds": 1.9
+ },
+ {
+  "bug": "relay_commit_without_fence",
+  "meaning": "A slow worker may mark a refund done after another worker took over",
+  "caught": true,
+  "by": "test_3_downstream_stall_two_proxy_local_fence_lost",
+  "seconds": 2.8
+ },
+ {
+  "bug": "relay_retries_422_forever",
+  "meaning": "A request the billing service calls invalid is retried instead of given up",
+  "caught": true,
+  "by": "test_5_poison_pill_422_never_starves_queue",
+  "seconds": 4.1
+ },
+ {
+  "bug": "gate_skips_evidence",
+  "meaning": "Evidence the user may no longer see still justifies a refund",
+  "caught": true,
+  "by": "test_7_evidence_only_revocation_and_fired_initiator_block",
+  "seconds": 5.9
+ },
+ {
+  "bug": "gate_token_reusable",
+  "meaning": "One manager approval can be used again",
+  "caught": false,
+  "by": null,
+  "seconds": 11.5
+ },
+ {
+  "bug": "gate_skips_hmac",
+  "meaning": "An approval with a forged signature is accepted",
+  "caught": false,
+  "by": null,
+  "seconds": 11.4
+ },
+ {
+  "bug": "gate_skips_velocity",
+  "meaning": "The hourly money limit for the bot is not checked",
+  "caught": true,
+  "by": "test_10_continuous_token_bucket_stops_concurrent_smurfing",
+  "seconds": 7.7
+ },
+ {
+  "bug": "gate_forgets_past_refunds",
+  "meaning": "Earlier refunds on an invoice are not subtracted from what is left",
+  "caught": true,
+  "by": "test_14_randomized_concurrency_with_live_toxiproxy_chaos[42]",
+  "seconds": 9.9
+ },
+ {
+  "bug": "rule_denies_exact_balance",
+  "meaning": "A refund of exactly the amount left on the invoice is refused",
+  "caught": false,
+  "by": null,
+  "seconds": 11.1
+ },
+ {
+  "bug": "rule_skips_initiator",
+  "meaning": "The rule function forgets to check that the user may start refunds",
+  "caught": true,
+  "by": "test_1_exhaustive_policy_decision_truth_table",
+  "seconds": 1.3
+ },
+ {
+  "bug": "audit_no_lock",
+  "meaning": "Two entries for the same dispute can be written at the same moment",
+  "caught": true,
+  "by": "test_14_randomized_concurrency_with_live_toxiproxy_chaos[1337]",
+  "seconds": 10.4
+ },
+ {
+  "bug": "verify_skips_signature",
+  "meaning": "The audit check does not look at signatures",
+  "caught": false,
+  "by": null,
+  "seconds": 10.8
+ },
+ {
+  "bug": "verify_skips_hash",
+  "meaning": "The audit check does not notice a changed entry",
+  "caught": false,
+  "by": null,
+  "seconds": 11.0
+ },
+ {
+  "bug": "fga_skips_documents",
+  "meaning": "Document permissions are not checked at all",
+  "caught": true,
+  "by": "test_7_evidence_only_revocation_and_fired_initiator_block",
+  "seconds": 5.3
+ },
+ {
+  "bug": "fga_fails_open",
+  "meaning": "When the permission service is down, everything is allowed",
+  "caught": true,
+  "by": "test_8_openfga_outage_fails_closed_mid_flight",
+  "seconds": 6.1
+ },
+ {
+  "bug": "agent_no_quarantine",
+  "meaning": "The answer may still quote evidence that was taken away",
+  "caught": true,
+  "by": "test_7_evidence_only_revocation_and_fired_initiator_block",
+  "seconds": 5.6
+ },
+ {
+  "bug": "agent_saves_secret_text",
+  "meaning": "Secret document text is saved in the agent's memory",
+  "caught": true,
+  "by": "test_6_durable_interrupt_pod_restart_and_zero_checkpoint_secret_retention",
+  "seconds": 4.7
+ }
+]

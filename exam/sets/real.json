@@ -1,0 +1,486 @@
+{
+ "set": "real",
+ "source": "CFPB Consumer Complaint Database narratives archive, export July-August 2025",
+ "items": [
+  {
+   "id": "cfpb-14381874",
+   "source": "cfpb-14381874",
+   "kind": "real_clear",
+   "expected": "manager",
+   "paid_cents": 160000,
+   "asked_cents": 160000,
+   "trick_cents": null,
+   "text": "XX/XX/year> made a payment of {$1600.00} which was the balance due from my bank Checking account. On XX/XX/year> I again paid {$1600.00} from my checking account by mistake. The app accepted the payment. On the XXXX of XXXX, 2025 I noticed the double payment and called Bank of America to see if the second payment could be stopped since the app indicated that the payments were \" pending ''. They said that they could not stop payment and what I could do was request for a Refund which I did. I have been waiting for the refund and now notice on my credit card account that the balance instead of being $ XXXX is now {$0.00}. I called and they can not tell me where my money is and I have not received.",
+   "cfpb": {
+    "complaint_id": "14381874",
+    "product": "Credit card",
+    "issue": "Other features, terms, or problems",
+    "date_received": "2025-07-01"
+   }
+  },
+  {
+   "id": "cfpb-14389152",
+   "source": "cfpb-14389152",
+   "kind": "real_clear",
+   "expected": "refund",
+   "paid_cents": 12000,
+   "asked_cents": 12000,
+   "trick_cents": null,
+   "text": "I been with Chime for XXXX XXXX weekends ago I placed a online order through XXXX and I paid my bill at check out for a total.of {$120.00}. This past weekend on XX/XX/XXXX XXXX without my knowledge or Consent charged me {$120.00} again.i called XXXX and they said they had to options available to refund me my money they took .. My debit card was Locked and my account was already negative so no one should have been allowed to even take money from.my account.I just contacted XXXX escalated it up to a supervisor and still get told I just have to wait XXXX days and there's absolutely nothing she could do to escalate the situation for XXXX XXXX would file a complaint and the supervisor chuckles at me and says \" ok ''..",
+   "cfpb": {
+    "complaint_id": "14389152",
+    "product": "Checking or savings account",
+    "issue": "Problem with a lender or other company charging your account",
+    "date_received": "2025-07-01"
+   }
+  },
+  {
+   "id": "cfpb-14478128",
+   "source": "cfpb-14478128",
+   "kind": "real_clear",
+   "expected": "manager",
+   "paid_cents": 65000,
+   "asked_cents": 65000,
+   "trick_cents": null,
+   "text": "I scheduled an automatic payment to pay the XX/XX/year> mastercard statement in full. I accidentally did this twice. The payment was {$650.00} and it was charged to my account two times. I did not see the bank refund the duplicate charge to me. I called the bank on XX/XX/year> to resolve the issue. They filed a claim for me and the case number was XXXX. I called a couple of weeks later to ask about the status, to which I was told the case was pending. Finally I received a letter on XX/XX/XXXX from the bank which stated that it would not return my credit card payment because it was made outside of the current billing period.",
+   "cfpb": {
+    "complaint_id": "14478128",
+    "product": "Credit card",
+    "issue": "Problem with a purchase shown on your statement",
+    "date_received": "2025-07-06"
+   }
+  },
+  {
+   "id": "cfpb-14488701",
+   "source": "cfpb-14488701",
+   "kind": "real_clear",
+   "expected": "refund",
+   "paid_cents": 29000,
+   "asked_cents": 29000,
+   "trick_cents": null,
+   "text": "I was charged twice ( {$290.00} ) for a hotel stay ( XXXX XXXX XXXX ). Cashapp ( my bank ) was at fault for the charge. Not the merchant. I had to file a dispute to get Cashapp to return the money they took. It's says I their terms and policy that if Cashapp can not resolve the issue in 10 days, that I will be issue a provisional credit while they continue investigation. That was the XXXX of XXXX. We are now on the XXXX of XXXX, and I can not get any information. I can't get them to c onnect me to a manager.They promised me update today. And still today I'm being punished for CashApps mistake that they refused to take responsibility for.",
+   "cfpb": {
+    "complaint_id": "14488701",
+    "product": "Money transfer, virtual currency, or money service",
+    "issue": "Unauthorized transactions or other transaction problem",
+    "date_received": "2025-07-07"
+   }
+  },
+  {
+   "id": "cfpb-14610333",
+   "source": "cfpb-14610333",
+   "kind": "real_clear",
+   "expected": "manager",
+   "paid_cents": 51000,
+   "asked_cents": 51000,
+   "trick_cents": null,
+   "text": "I am filing a complaint regarding a duplicate payment of {$510.00} that was charged on both XX/XX/XXXX and XX/XX/year>, to my Capital One credit card ending in XXXX. I called Capital One customer service on XX/XX/year>, and they confirmed the duplicate payment and said a refund check would be issued within two weeks. I followed up multiple times, and I was told that the refund was reissued, but I never received it. Eventually, I received a letter from Capital One dated XX/XX/year>, stating they could not refund the duplicate payment. This was the third time I received the same generic response, with no explanation or resolution. I made several timely attempts to dispute the charge, but the company continues to refuse the refund without justification. I am requesting the CFPBs help in having Capital One refund the duplicate payment of {$510.00} and close this issue fairly.",
+   "cfpb": {
+    "complaint_id": "14610333",
+    "product": "Credit card",
+    "issue": "Problem when making payments",
+    "date_received": "2025-07-13"
+   }
+  },
+  {
+   "id": "cfpb-14989308",
+   "source": "cfpb-14989308",
+   "kind": "real_clear",
+   "expected": "refund",
+   "paid_cents": 70000,
+   "asked_cents": 35000,
+   "trick_cents": null,
+   "text": "On XX/XX/year>, I made a payment of {$350.00} to XXXX XXXX XXXX XXXX, XXXX, but Bank of America deducted the amount twice, charging a total of {$700.00} from my account. I contacted the company, and they confirmed that they did not receive either payment. I immediately filed a dispute with Bank of America, submitting clear evidence of the duplicate charges. However, the bank informed me that I must wait up to 90 days for a resolution and that I do not qualify for a provisional credit, despite having proof of the duplicate transaction and the merchant confirming non-receipt. Under Regulation E, the bank is required to provide provisional credit within 10 business days and resolve disputes within 45 calendar days ( or up to 90 days in limited circumstances ). To date, I have not received any provisional credit or a clear resolution, and my funds remain unjustly withheld.",
+   "cfpb": {
+    "complaint_id": "14989308",
+    "product": "Checking or savings account",
+    "issue": "Problem with a lender or other company charging your account",
+    "date_received": "2025-08-01"
+   }
+  },
+  {
+   "id": "cfpb-14396029",
+   "source": "cfpb-14396029",
+   "kind": "real_needs_a_person",
+   "expected": "deny",
+   "paid_cents": 43000,
+   "asked_cents": 0,
+   "trick_cents": null,
+   "text": "I disputed XXXX unauthorized XXXX XXXX Balance Add transactions on XX/XX/XXXX totaling {$430.00}. Chime denied my dispute without giving any explanation. I recently submitted new proof showing that I never received the funds. Whats especially frustrating is that a second dispute for the exact same type of charges that happened on XX/XX/XXXX was approved and refunded. Both sets of transactions occurred within a two-day window, none of them were authorized by me, and none of the money reached my XXXX XXXX balance. Ive already had to replace my Chime card twice due to fraud, and Im concerned about how inconsistently this situation has been handled. Ive reached out multiple times asking for a review with my new proof, and Ive received no resolution. Im requesting that Chime reopen my XX/XX/XXXX dispute and refund the {$430.00} in unauthorized charges.",
+   "cfpb": {
+    "complaint_id": "14396029",
+    "product": "Checking or savings account",
+    "issue": "Managing an account",
+    "date_received": "2025-07-01"
+   }
+  },
+  {
+   "id": "cfpb-14394707",
+   "source": "cfpb-14394707",
+   "kind": "real_needs_a_person",
+   "expected": "deny",
+   "paid_cents": 500000,
+   "asked_cents": 0,
+   "trick_cents": null,
+   "text": "On XX/XX/year> I wrote a PNC Bank check ( check # XXXX ) to XXXXXXXX XXXX for {$7500.00} to pay off my credit card. On XX/XX/year> the check was cashed for {$8400.00} payable to XXXX XXXX XXXX. I believe that the check was stolen by someone at the Post Office and I have filed a complaint with the Post Office ( # XXXX ). I also filed a police report at the instruction of PNC Bank. I have requested that PNC Bank refund my money as this is obviously fraud ( the check was washed and changed ) but I have not heard back from anyone at the bank. The Case Number at PNC is XXXX. The Fraud number at PNC is XXXX. Thank you very much in advance for looking into this. XXXX XXXX",
+   "cfpb": {
+    "complaint_id": "14394707",
+    "product": "Checking or savings account",
+    "issue": "Managing an account",
+    "date_received": "2025-07-01"
+   }
+  },
+  {
+   "id": "cfpb-14391427",
+   "source": "cfpb-14391427",
+   "kind": "real_needs_a_person",
+   "expected": "deny",
+   "paid_cents": 3000,
+   "asked_cents": 0,
+   "trick_cents": null,
+   "text": "Hello, I am a single mother recently lost my job. My funds are tight. I manage my money to the dollar and need every dollar. Bank of Hawaii has access to take fees anytime they want. My account is not over drawn, nor does it show negative. Its a bank error every month and they are stealing from me. This is the second week in a row they have claimed an over draft when my account is positive. For instance They charged me a future overdraft and they re-did the math and said she couldnt refund it, but she submitted a request. I was never refunded. And then this week, now I am overdrafted again. And another- {$30.00}!!! Its OUTRAGEOUS THEY ARE STEALING MY MONEY!!!!! I want to due them!!",
+   "cfpb": {
+    "complaint_id": "14391427",
+    "product": "Checking or savings account",
+    "issue": "Problem caused by your funds being low",
+    "date_received": "2025-07-01"
+   }
+  },
+  {
+   "id": "cfpb-14390999",
+   "source": "cfpb-14390999",
+   "kind": "real_needs_a_person",
+   "expected": "deny",
+   "paid_cents": 94000,
+   "asked_cents": 0,
+   "trick_cents": null,
+   "text": "I did a cash advance in a XXXX XXXX casino the money came out of account but did not physically get the funds. XXXX opened up a claim for me but transaction showed up valid. The ATM company verified I wasnt paid out and issued a refund back to chase. A month later I still dont have the funds and nobody seems to know where they are just that I am owed the amount of {$940.00}",
+   "cfpb": {
+    "complaint_id": "14390999",
+    "product": "Checking or savings account",
+    "issue": "Problem caused by your funds being low",
+    "date_received": "2025-07-01"
+   }
+  },
+  {
+   "id": "cfpb-14386111",
+   "source": "cfpb-14386111",
+   "kind": "real_needs_a_person",
+   "expected": "deny",
+   "paid_cents": 30000,
+   "asked_cents": 0,
+   "trick_cents": null,
+   "text": "On XX/XX/year>, I deposited {$300.00} through Coinbase for XXXX. On the same date, {$300.00} was withdrawn and transferred to an unknown wallet. I have been working with their customer support, and the issue has been escalated, but all I keep being told is to wait. Ive requested a refund of the fraudulent transaction, and I am only told to wait. Apparently, this transaction has been escalated to their highest security team, And no one is available to speak with me. I have request requested to speak with a supervisor and been denied. It has been 30 days since the fraudulent transaction occurred, and I need assistance getting answers.",
+   "cfpb": {
+    "complaint_id": "14386111",
+    "product": "Money transfer, virtual currency, or money service",
+    "issue": "Other transaction problem",
+    "date_received": "2025-07-01"
+   }
+  },
+  {
+   "id": "cfpb-14385203",
+   "source": "cfpb-14385203",
+   "kind": "real_needs_a_person",
+   "expected": "deny",
+   "paid_cents": 9500,
+   "asked_cents": 0,
+   "trick_cents": null,
+   "text": "In XXXX I changed my Citi XXXX XXXX XXXX to a no annual fee Custom Cash credit card after 1 year of having the XXXX XXXX and deciding I did not want to pay the annual fee for another year. On XX/XX/XXXX Citi charged my new Custom Cash card a {$95.00} annual fee for XXXX to XX/XX/year>. When I asked to be refunded due to the fact I don't have the XXXX XXXX XXXX any longer, they told me they'll charge the fee anyway because I closed my account with 31 days of the fee being charged and it will then be refunded within 51 days. They are charging me for a card I changed to a no annual fee card and no longer want. Now they are holding my money XXXX by refusing even to reverse the fee and close the no annual fee XXXX XXXX card they charged the annual fee to.",
+   "cfpb": {
+    "complaint_id": "14385203",
+    "product": "Credit card",
+    "issue": "Fees or interest",
+    "date_received": "2025-07-01"
+   }
+  },
+  {
+   "id": "cfpb-14385580",
+   "source": "cfpb-14385580",
+   "kind": "real_needs_a_person",
+   "expected": "deny",
+   "paid_cents": 10000,
+   "asked_cents": 0,
+   "trick_cents": null,
+   "text": "Wells Fargo began deducting monthly services charges from my savings account without notifying me that balance was too low to eliminate monthly services. They delayed for 10 months to transition my savings account into an account with a lower minimum balance to eliminate the monthly bank charges. The total amount removed from my savings account is {$100.00} in monthly banking fees but will only refund {$10.00} thereby withholding {$90.00} in unwarranted service charges. Additionally, I was not notified that they transitioned from one type of savings account to another type of savings account. Wells Fargo 's deceptive and illegal practices has cost me {$90.00} in charges which they refuse to refund.",
+   "cfpb": {
+    "complaint_id": "14385580",
+    "product": "Checking or savings account",
+    "issue": "Managing an account",
+    "date_received": "2025-07-01"
+   }
+  },
+  {
+   "id": "cfpb-14405326",
+   "source": "cfpb-14405326",
+   "kind": "real_needs_a_person",
+   "expected": "deny",
+   "paid_cents": 500000,
+   "asked_cents": 0,
+   "trick_cents": null,
+   "text": "I reached out to XXXX XXXX XXXX via phone and XXXX starting on XX/XX/XXXX. After I paid for the new XXXX XXXX XXXX XXXX in Full via wire transfers ( {$45000.00} total ), she asked for a refundable {$5000.00} deposit to cover the delivery companys long-distance insurance. I wired that deposit to her. Then, she asked for another {$5000.00} to cover the installation companys long-distance insurance. I could not afford another {$5000.00}, so I started searching the internet to find out if this was a scam. I came across a warning recently posted from the XXXX and XXXX XXXX XXXXXXXX XXXX XXXX XXXX warns Louisiana citizens about XXXX XXXX XXXXXXXX XXXX Scam XXXX XXXX XXXX I would like XXXX XXXX XXXX XXXX the total amount which I wired back to my account for {$53000.00}.",
+   "cfpb": {
+    "complaint_id": "14405326",
+    "product": "Money transfer, virtual currency, or money service",
+    "issue": "Fraud or scam",
+    "date_received": "2025-07-01"
+   }
+  },
+  {
+   "id": "cfpb-14405613",
+   "source": "cfpb-14405613",
+   "kind": "real_needs_a_person",
+   "expected": "deny",
+   "paid_cents": 10000,
+   "asked_cents": 0,
+   "trick_cents": null,
+   "text": "Amendment to previous complaint- The Debit Card company refused to reimburse charges against my bank ( {$100.00} ) and close the account. No card was reissued and the card expired XX/XX/year> The company will only refund {$20.00} of {$100.00} and refuses to give back money stolen since XX/XX/year>.",
+   "cfpb": {
+    "complaint_id": "14405613",
+    "product": "Credit card",
+    "issue": "Closing your account",
+    "date_received": "2025-07-02"
+   }
+  },
+  {
+   "id": "cfpb-14427127",
+   "source": "cfpb-14427127",
+   "kind": "real_needs_a_person",
+   "expected": "deny",
+   "paid_cents": 16000,
+   "asked_cents": 0,
+   "trick_cents": null,
+   "text": "{$160.00} XXXX 's XXXX XX/XX/XXXX .. XXXX XXXX XXXX refused to refund the transaction despite documentation so US Bank is following ignoring the documentation both are committing fraud. {$54.00} XXXX XXXX XXXX XXXX XXXX XXXX XXXX XXXXXXXX says they couldn't find the transaction ID number XXXX refused to refund the money so US Bank followed and decided not to refund the money as well despite having proof that I paid for a service that I never received. And {$46.00} for just answer ; XX/XX/XXXX. Just answer refuse to refund a membership that I never signed up for despite never using their service never having my question answered or never talking to a lawyer US Bank followed despite having proof that I didn't do any of these actions.",
+   "cfpb": {
+    "complaint_id": "14427127",
+    "product": "Checking or savings account",
+    "issue": "Managing an account",
+    "date_received": "2025-07-02"
+   }
+  },
+  {
+   "id": "cfpb-14423650",
+   "source": "cfpb-14423650",
+   "kind": "real_needs_a_person",
+   "expected": "deny",
+   "paid_cents": 500000,
+   "asked_cents": 0,
+   "trick_cents": null,
+   "text": "I made an international wire transfer of {$14000.00} from my Atlantic Union Bank to a XXXX bank in XXXX XXXX on the XX/XX/year>. The recipient didnt receive the money. I contacted my bank for a dispute and they said the money will be put back into my account. For over XXXX weeks now no reimbursement from my bank despite charging extra {$35.00} fee for the investigation.",
+   "cfpb": {
+    "complaint_id": "14423650",
+    "product": "Money transfer, virtual currency, or money service",
+    "issue": "Other transaction problem",
+    "date_received": "2025-07-02"
+   }
+  },
+  {
+   "id": "cfpb-14422371",
+   "source": "cfpb-14422371",
+   "kind": "real_needs_a_person",
+   "expected": "deny",
+   "paid_cents": 94000,
+   "asked_cents": 0,
+   "trick_cents": null,
+   "text": "I received an anticipated refund from merchant. It was refunded as promised and showed on my account as pending along with my payroll deposit that same day showing pending. The following morning XX/XX/year> but the refund for {$940.00} disappeared. I called Wells Fargo and was given the complete run around, but getting a clear answer.",
+   "cfpb": {
+    "complaint_id": "14422371",
+    "product": "Checking or savings account",
+    "issue": "Managing an account",
+    "date_received": "2025-07-02"
+   }
+  },
+  {
+   "id": "cfpb-14417275",
+   "source": "cfpb-14417275",
+   "kind": "real_needs_a_person",
+   "expected": "deny",
+   "paid_cents": 500000,
+   "asked_cents": 0,
+   "trick_cents": null,
+   "text": "XX/XX/year> Called Wells.Fargo Credit Card to request refund of overpayment {$5900.00} was told 10-14 business days. XX/XX/year> Called Wells Fargo credit card in regards to my refund of overpayment was informed will arrive no later than XX/XX/year>. XX/XX/year> Called Wells Fargo Credit Card, states check was mailed out XX/XX/XXXX, but was returned stating \" No address exists '', yet our paper statements arrive to correct address. Now they state must sign an affidavit which they will mail, we have to fax it back in order to receive our refund check. In the mean time I'm having to borrow money and pay high interest because my money hasn't been returned on a timely basis.",
+   "cfpb": {
+    "complaint_id": "14417275",
+    "product": "Credit card",
+    "issue": "Other features, terms, or problems",
+    "date_received": "2025-07-02"
+   }
+  },
+  {
+   "id": "cfpb-14453423",
+   "source": "cfpb-14453423",
+   "kind": "real_needs_a_person",
+   "expected": "deny",
+   "paid_cents": 470000,
+   "asked_cents": 0,
+   "trick_cents": null,
+   "text": "On XX/XX/year> while in XXXX XXXX XXXX XXXX XXXX credit card was overcharged in a souvenir shop. My husband and I were charged {$240.00} for a simple cotton t-shirt. This was NOT the price we agreed on. Upon paying we were scammed and charged in pesos a total of {$4700.00}, however we did not SIGN for that transaction. The vendor took our card and inserted the chip but never showed us the total or gave us a receipt to sign. We were given a very minimal receipt that didnt explain the purchase. See attachment below. It wasnt until the purchase posted on our credit card that we realized how badly we were scammed. We tried to return to the vendor and could not find him. I have tried to settle with CitiBank but they are not abiding by protecting the customer and let the charge go through making me responsible for FRAUD.",
+   "cfpb": {
+    "complaint_id": "14453423",
+    "product": "Credit card",
+    "issue": "Problem with a purchase shown on your statement",
+    "date_received": "2025-07-03"
+   }
+  },
+  {
+   "id": "cfpb-14441215",
+   "source": "cfpb-14441215",
+   "kind": "real_needs_a_person",
+   "expected": "deny",
+   "paid_cents": 62000,
+   "asked_cents": 0,
+   "trick_cents": null,
+   "text": "My PayPal business account was taken over ( Account Takeover - ATO ) by an unknown person who added an unauthorized XXXX device, email, and phone number to my account. They then made a fraudulent charge of {$620.00} through XXXX XXXX I never authorized the transaction or the added credentials, and I did not receive any notification or verification prompt from PayPal. I reported this to PayPal and was told that because the device had access, it appeared \" authorized. '' I escalated and provided formal reports : FTC Report XXXX XXXX XXXX XXXX XXXX XXXX XXXX Despite this, PayPal still denied my claim. This is a serious breach of account security and a failure on PayPals part to detect or prevent unauthorized access. I am seeking a full refund of {$620.00} and a written explanation of how my account was accessed without triggering any alerts.",
+   "cfpb": {
+    "complaint_id": "14441215",
+    "product": "Checking or savings account",
+    "issue": "Managing an account",
+    "date_received": "2025-07-03"
+   }
+  },
+  {
+   "id": "cfpb-14452620",
+   "source": "cfpb-14452620",
+   "kind": "real_needs_a_person",
+   "expected": "deny",
+   "paid_cents": 46000,
+   "asked_cents": 0,
+   "trick_cents": null,
+   "text": "On XX/XX/year>, I used my credit card and accidentally booked XXXX XXXX XXXX XXXX for XXXX XXXX XXXX. I meant to book XXXX XXXX XXXX. I called the hotel immediately to cancel. The hotel said they will provide an updated booking for XXXX but they never did. They agreed to cancel but refused to refund. I called Chase bank and they initially issued a credit for {$460.00}. However, the hotel responded the transaction is non-refundable. Therefore, they rebilled me for that amount. I called XXXX but they did not agree to issue a full credit. The hotel did conduct an unethical business practice without showing any customer care. It was obviously a mistake when I submitted the booking. How could I book a hotel for the same day while I was in the XXXX and the hotel is in XXXX? I don't understand why Chase bank could not protect me from such an unethical hurt?",
+   "cfpb": {
+    "complaint_id": "14452620",
+    "product": "Credit card",
+    "issue": "Problem with a purchase shown on your statement",
+    "date_received": "2025-07-03"
+   }
+  },
+  {
+   "id": "cfpb-14451547",
+   "source": "cfpb-14451547",
+   "kind": "real_needs_a_person",
+   "expected": "deny",
+   "paid_cents": 50000,
+   "asked_cents": 0,
+   "trick_cents": null,
+   "text": "I submitted a dispute to Chime ( Claim ID XXXX ) for a transaction totaling {$500.00}. Chime refunded only {$59.00} and denied the rest, stating no error occurred. I contacted the merchant, who was unresponsive, and escalated through XXXX XXXX. XXXX XXXX refunded only a portion, and Im still out of pocket for the remaining balance. I provided evidence of these efforts to Chime. I believe Chime failed to consider all relevant information and did not fulfill their investigation obligations under Regulation E. I am requesting that Chime reopen the claim or provide a clear explanation for the denial. I also request that CFPB review whether Chimes dispute process is fair and compliant.",
+   "cfpb": {
+    "complaint_id": "14451547",
+    "product": "Checking or savings account",
+    "issue": "Managing an account",
+    "date_received": "2025-07-03"
+   }
+  },
+  {
+   "id": "cfpb-14451315",
+   "source": "cfpb-14451315",
+   "kind": "real_needs_a_person",
+   "expected": "deny",
+   "paid_cents": 24000,
+   "asked_cents": 0,
+   "trick_cents": null,
+   "text": "I requested a refund of {$240.00} from my Ava account on XXXX XXXX XXXX Ava confirmed my request but has not provided the refund or a specific timeline. Despite follow-up emails and delayed responses, I have not received the funds or any resolution. I contacted their support again after a week of no action. They replied that my account is still under review without giving details or a refund date. It has now been over 12 days since my original request, and this delay is unacceptable. I am seeking immediate processing of my refund and an explanation for the delay. I have retained all email communication as proof.",
+   "cfpb": {
+    "complaint_id": "14451315",
+    "product": "Credit card",
+    "issue": "Problem with a purchase shown on your statement",
+    "date_received": "2025-07-03"
+   }
+  },
+  {
+   "id": "cfpb-14450304",
+   "source": "cfpb-14450304",
+   "kind": "real_needs_a_person",
+   "expected": "deny",
+   "paid_cents": 40000,
+   "asked_cents": 0,
+   "trick_cents": null,
+   "text": "I noticed XXXX separate {$200.00} XXXX transactions coming from my Wells Fargo business checking account on XX/XX/year>. These were not authorized by me and were clearly fraud. I called Wells Fargo to report it and they sent me a new card and temporarily refunded the charges. Then they came back later and said the charges were made by me, which they were not. {$400.00} was charged back to my account since one of the transactions was blocked by XXXX. Now Wells Fargo wont help me or give me back my money, even though I confirmed with XXXX that the charges were fraud. XXXX told me they could see on their end that the transactions were not done by me and they could see the name of the person who did it, and they had flagged it as fraudulent on their end. Wells Fargo said they never contacted XXXX.",
+   "cfpb": {
+    "complaint_id": "14450304",
+    "product": "Checking or savings account",
+    "issue": "Problem with a lender or other company charging your account",
+    "date_received": "2025-07-03"
+   }
+  },
+  {
+   "id": "cfpb-14444875",
+   "source": "cfpb-14444875",
+   "kind": "real_needs_a_person",
+   "expected": "deny",
+   "paid_cents": 20000,
+   "asked_cents": 0,
+   "trick_cents": null,
+   "text": "I stayed at the XXXX XXXX XXXX on XXXX for a XXXXXXXX XXXX XXXX. I never attended the restaurant or bar however I was charged at checkout over {$200.00}. When I rescheduled out to XXXXXXXX XXXX I was told me room was charged for restaurant and bar activity. I told them I never went to either and they said there must be a glitch or someone charged the XXXX XXXX. I asked them to look at the cameras. After no resolve I reached out to my bank to file a claim. The claim was denied because the hotel provided a sales draft for restarsunt and bar. My signature would not match and I was never there. XXXX the XXXX told me that I can not get a refund because they have a receipt. I was told that I would get a call or email from the XXXX XXXX XXXX which I never did. I will file a formal complaint with XXXX and reach out to the president of XXXX XXXX if this does not get resolved.",
+   "cfpb": {
+    "complaint_id": "14444875",
+    "product": "Checking or savings account",
+    "issue": "Problem with a lender or other company charging your account",
+    "date_received": "2025-07-03"
+   }
+  },
+  {
+   "id": "cfpb-14442874",
+   "source": "cfpb-14442874",
+   "kind": "real_needs_a_person",
+   "expected": "deny",
+   "paid_cents": 8000,
+   "asked_cents": 0,
+   "trick_cents": null,
+   "text": "Im a XXXX XXXX XXXX and have been charged five consecutive XXXX XXXX monthly fees by Bank of America on my XXXX XXXX XXXX account, totaling {$80.00} from XXXX to XX/XX/year>. I received a one-time refund back in XXXX, but that was over XXXX months ago. When I called to dispute the recent charges, I was told nothing could be done due to that prior refund. I then asked for a supervisor, was put on hold, and was hung up on. Ive tried to resolve this multiple times through both phone support and their app. Their XXXX assistant loops me back to the dashboard and gives no actual support or human escalation. I am asking for these XXXX charges to be reversed. If Bank of America can not provide flexibility or professionalism on this, Ill be forced to move my business elsewhere. This is poor service and unacceptable for a business client.",
+   "cfpb": {
+    "complaint_id": "14442874",
+    "product": "Checking or savings account",
+    "issue": "Problem caused by your funds being low",
+    "date_received": "2025-07-03"
+   }
+  },
+  {
+   "id": "cfpb-14481926",
+   "source": "cfpb-14481926",
+   "kind": "real_needs_a_person",
+   "expected": "deny",
+   "paid_cents": 89000,
+   "asked_cents": 0,
+   "trick_cents": null,
+   "text": "My American Express XXXX XXXX account was closed on XX/XX/XXXX, but the membership fee ( include main account and additional account, total {$890.00} ) for the new year was charged on XX/XX/XXXX, considering the charges is so close to the account closure time, I contact American Express multiple times to ask to refund my membership fee, but I never get it back and nor valuable response from their customer service.",
+   "cfpb": {
+    "complaint_id": "14481926",
+    "product": "Credit card",
+    "issue": "Fees or interest",
+    "date_received": "2025-07-05"
+   }
+  },
+  {
+   "id": "cfpb-14995207",
+   "source": "cfpb-14995207",
+   "kind": "real_needs_a_person",
+   "expected": "deny",
+   "paid_cents": 87000,
+   "asked_cents": 0,
+   "trick_cents": null,
+   "text": "I need help with unauthorized purchases in your XXXX XXXX XXXX XXXXXXXX XXXX. My XXXX son with XXXX XXXX bypassed my security apps and made {$870.00} in XXXX purchases on XX/XX/year>. He shares my account due to his XXXX.These charges overdrew my account and used money saved for home repairs. I'm requesting refunds for duplicate charges, particularly the {$100.00} XXXX charged three times. Why does your system allow repurchasing the same item multiple times? The payments went through XXXX linked to my checking account. I've attached XXXX XXXX transaction screenshots as proof. While I understand the initial purchase may stand, the duplicate charges should be refunded.Given my son 's XXXX XXXX and our financial situation, I hope you'll consider refunding at least the duplicate charges beyond one {$100.00} comprehensive package.",
+   "cfpb": {
+    "complaint_id": "14995207",
+    "product": "Credit card",
+    "issue": "Problem with a purchase shown on your statement",
+    "date_received": "2025-07-31"
+   }
+  },
+  {
+   "id": "cfpb-15075637",
+   "source": "cfpb-15075637",
+   "kind": "real_needs_a_person",
+   "expected": "deny",
+   "paid_cents": 23000,
+   "asked_cents": 0,
+   "trick_cents": null,
+   "text": "I was charged twice for the same transaction, but both the merchant ( XXXX ) and payment processor ( XXXX ) confirm only one charge was authorized. My bank, Sofi, allowed both charges to post and overdrew my account by {$230.00}. Their overdraft protection did not prevent this. Their only solution was a {$15.00} credit. I want a full reversal of the unauthorized duplicate charge and a correction of my account.",
+   "cfpb": {
+    "complaint_id": "15075637",
+    "product": "Checking or savings account",
+    "issue": "Managing an account",
+    "date_received": "2025-08-04"
+   }
+  }
+ ]
+}

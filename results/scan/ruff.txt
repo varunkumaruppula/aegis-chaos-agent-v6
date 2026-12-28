@@ -1,0 +1,78 @@
+approvals.py:26:11: RUF022 [*] `__all__` is not sorted
+approvals.py:68:5: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+audit_ledger.py:52:11: UP012 [*] Unnecessary UTF-8 `encoding` argument to `encode`
+audit_ledger.py:79:5: SIM117 [*] Use a single `with` statement with multiple contexts instead of nested `with` statements
+billing_service/app.py:126:5: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+billing_service/app.py:152:9: SIM117 [*] Use a single `with` statement with multiple contexts instead of nested `with` statements
+billing_service/app.py:160:9: SIM117 [*] Use a single `with` statement with multiple contexts instead of nested `with` statements
+billing_service/app.py:165:5: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+billing_service/app.py:280:5: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+billing_service/app.py:303:5: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+billing_service/app.py:323:5: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+billing_service/app.py:361:5: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+exam/adaptive_attack.py:127:45: RUF100 [*] Unused `noqa` directive (non-enabled: `A002`)
+exam/sets/build_real.py:40:45: RUF005 Consider `[*found, owed, 100]` instead of concatenation
+intake/photos.py:55:24: RUF100 [*] Unused `noqa` directive (non-enabled: `BLE001`)
+intake/photos.py:71:24: RUF100 [*] Unused `noqa` directive (non-enabled: `BLE001`)
+intake/store.py:22:5: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+money/bank_events.py:172:9: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+money/brake.py:53:5: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+money/brake.py:60:5: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+money/incidents.py:35:32: RUF007 Prefer `itertools.pairwise()` over `zip()` when iterating over successive pairs
+money/reconcile.py:28:5: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+openfga_client.py:249:9: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+ops/control_room.py:72:31: UP017 [*] Use `datetime.UTC` alias
+ops/replay.py:69:34: UP017 [*] Use `datetime.UTC` alias
+ops/replay.py:69:60: UP017 [*] Use `datetime.UTC` alias
+ops/replay.py:90:65: UP017 [*] Use `datetime.UTC` alias
+ops/scheduler.py:77:39: RUF100 [*] Unused `noqa` directive (non-enabled: `BLE001`)
+ops/signed_models.py:31:31: RUF100 [*] Unused `noqa` directive (non-enabled: `BLE001`)
+outbox_relay.py:125:5: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+outbox_relay.py:146:5: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+outbox_relay.py:246:9: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+outbox_relay.py:256:5: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+people/oversight.py:41:5: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+people/review_queue.py:70:5: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+policy_gate.py:107:27: UP012 [*] Unnecessary UTF-8 `encoding` argument to `encode`
+policy_gate.py:344:9: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+tests/c2pa_helpers.py:17:33: UP017 [*] Use `datetime.UTC` alias
+tests/conftest.py:27:69: RUF100 [*] Unused `noqa` directive (unused: `E402`)
+tests/conftest.py:28:48: RUF100 [*] Unused `noqa` directive (unused: `E402`)
+tests/conftest.py:29:58: RUF100 [*] Unused `noqa` directive (unused: `E402`)
+tests/conftest.py:30:46: RUF100 [*] Unused `noqa` directive (unused: `E402`)
+tests/conftest.py:136:5: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+tests/conftest.py:316:5: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+tests/test_chaos.py:527:9: SIM105 Use `contextlib.suppress(PolicyViolationError)` instead of `try`-`except`-`pass`
+tests/test_chaos.py:693:33: S608 Possible SQL injection vector through string-based query construction
+tests/test_chaos.py:694:20: S608 Possible SQL injection vector through string-based query construction
+tests/test_chaos.py:697:20: S608 Possible SQL injection vector through string-based query construction
+tests/test_exam.py:88:5: E731 Do not assign a `lambda` expression, use a `def`
+tests/test_v6_agent.py:146:5: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+tests/test_v6_agent.py:149:5: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+tests/test_v6_exam.py:117:9: RUF059 Unpacked variable `body` is never used
+tests/test_v6_money.py:126:8: RUF059 Unpacked variable `key1` is never used
+tests/test_v6_money.py:181:24: UP017 [*] Use `datetime.UTC` alias
+tests/test_v6_money.py:336:30: RUF005 Consider iterable unpacking instead of concatenation
+tests/test_v6_ops.py:83:60: S106 Possible hardcoded password assigned to argument: "secret_key"
+tests/test_v6_ops.py:136:14: RUF005 Consider iterable unpacking instead of concatenation
+tests/test_v6_ops.py:174:12: S603 `subprocess` call: check for execution of untrusted input
+tests/test_v6_ops.py:180:15: S603 `subprocess` call: check for execution of untrusted input
+tests/test_v6_ops.py:272:92: UP017 [*] Use `datetime.UTC` alias
+tests/test_v6_proofs.py:38:9: S603 `subprocess` call: check for execution of untrusted input
+tests/test_v6_proofs.py:47:25: RUF100 [*] Unused `noqa` directive (non-enabled: `PLC0415`)
+tests/test_v6_proofs.py:62:9: S603 `subprocess` call: check for execution of untrusted input
+tests/test_v6_proofs.py:62:24: S607 Starting a process with a partial executable path
+tools/healthcheck.py:8:79: RUF100 [*] Unused `noqa` directive (unused: `S310`)
+tools/plant_bugs.py:277:9: S603 `subprocess` call: check for execution of untrusted input
+tools/plant_bugs.py:279:5: S603 `subprocess` call: check for execution of untrusted input
+tools/plant_bugs.py:285:24: S310 Audit URL open for permitted schemes. Allowing use of `file:` or custom schemes is often unexpected.
+tools/plant_bugs.py:288:13: S110 `try`-`except`-`pass` detected, consider logging the exception
+tools/plant_bugs.py:305:13: S603 `subprocess` call: check for execution of untrusted input
+trust/merkle.py:49:16: RUF005 Consider iterable unpacking instead of concatenation
+trust/merkle.py:50:12: RUF005 Consider iterable unpacking instead of concatenation
+trust/merkle.py:80:16: RUF005 Consider iterable unpacking instead of concatenation
+trust/merkle.py:81:12: RUF005 Consider iterable unpacking instead of concatenation
+vault_service/app.py:59:15: S310 Audit URL open for permitted schemes. Allowing use of `file:` or custom schemes is often unexpected.
+vault_service/app.py:213:5: SIM117 Use a single `with` statement with multiple contexts instead of nested `with` statements
+Found 76 errors.
+[*] 24 fixable with `--fix` (12 unsafe fixes available with `--fix --unsafe-fixes`).

@@ -1,0 +1,9 @@
+# gitleaks configuration: the default rules, plus one narrow exception.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Exam recordings key each answer by the SHA-256 of the exact AI request (field \"key\"): a fingerprint, not a secret"
+paths = ['''results/recordings/.*\.jsonl$''', '''results/exam_recording\.jsonl$''']
+regexTarget = "match"
+regexes = ['''key": "[0-9a-f]{64}"''']

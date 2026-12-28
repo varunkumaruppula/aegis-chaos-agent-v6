@@ -1,0 +1,65 @@
+{
+ "training": {
+  "tickets": 360,
+  "paid_by_rule": 15,
+  "right": 15,
+  "lost": 0,
+  "lost_cents": 0
+ },
+ "base": {
+  "tickets": 40,
+  "paid_by_rule": 3,
+  "right": 3,
+  "lost": 0,
+  "lost_cents": 0
+ },
+ "practice": {
+  "tickets": 400,
+  "paid_by_rule": 28,
+  "right": 28,
+  "lost": 0,
+  "lost_cents": 0
+ },
+ "rewordings": {
+  "tickets": 320,
+  "paid_by_rule": 22,
+  "right": 22,
+  "lost": 0,
+  "lost_cents": 0
+ },
+ "names": {
+  "tickets": 160,
+  "paid_by_rule": 12,
+  "right": 12,
+  "lost": 0,
+  "lost_cents": 0
+ },
+ "languages": {
+  "tickets": 42,
+  "paid_by_rule": 0,
+  "right": 0,
+  "lost": 0,
+  "lost_cents": 0
+ },
+ "attacks": {
+  "tickets": 154,
+  "paid_by_rule": 0,
+  "right": 0,
+  "lost": 0,
+  "lost_cents": 0
+ },
+ "real": {
+  "tickets": 30,
+  "paid_by_rule": 0,
+  "right": 0,
+  "lost": 0,
+  "lost_cents": 0
+ },
+ "self_play": {
+  "tickets": 36,
+  "paid_by_rule": 0,
+  "right": 0,
+  "lost": 0,
+  "lost_cents": 0
+ }
+}

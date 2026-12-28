@@ -1,0 +1,588 @@
+[
+ {
+  "bug": "billing_ignores_fence",
+  "meaning": "The bank accepts an old worker's late request",
+  "caught": true,
+  "by": "test_4_upstream_stall_triggers_real_409_fence_rejection",
+  "seconds": 10.1
+ },
+ {
+  "bug": "billing_forgets_replays",
+  "meaning": "The bank does not recognise a refund it already made",
+  "caught": true,
+  "by": "test_22_billing_recognises_a_refund_it_already_made",
+  "seconds": 39.9
+ },
+ {
+  "bug": "relay_never_asks_first",
+  "meaning": "A retrying worker posts again instead of asking whether the refund exists",
+  "caught": true,
+  "by": "test_2_dual_write_cut_proves_get_reconciliation_without_second_post",
+  "seconds": 5.5
+ },
+ {
+  "bug": "relay_commit_without_fence",
+  "meaning": "A slow worker may mark a refund done after another worker took over",
+  "caught": true,
+  "by": "test_3_downstream_stall_two_proxy_local_fence_lost",
+  "seconds": 7.0
+ },
+ {
+  "bug": "relay_retries_422_forever",
+  "meaning": "A request the bank calls invalid is retried instead of given up",
+  "caught": true,
+  "by": "test_5_poison_pill_422_never_starves_queue",
+  "seconds": 10.3
+ },
+ {
+  "bug": "gate_skips_evidence",
+  "meaning": "Evidence the user may no longer see still justifies a refund",
+  "caught": true,
+  "by": "test_7_evidence_only_revocation_and_fired_initiator_block",
+  "seconds": 11.8
+ },
+ {
+  "bug": "gate_token_reusable",
+  "meaning": "One manager approval can be used again",
+  "caught": true,
+  "by": "test_16_the_app_cannot_approve_by_itself",
+  "seconds": 31.9
+ },
+ {
+  "bug": "gate_skips_signature",
+  "meaning": "An approval with a forged signature is accepted by the gate",
+  "caught": true,
+  "by": "test_16_the_app_cannot_approve_by_itself",
+  "seconds": 32.7
+ },
+ {
+  "bug": "gate_skips_velocity",
+  "meaning": "The hourly money limit for the bot is not checked",
+  "caught": true,
+  "by": "test_10_continuous_token_bucket_stops_concurrent_smurfing",
+  "seconds": 16.1
+ },
+ {
+  "bug": "gate_forgets_past_refunds",
+  "meaning": "Earlier refunds on an invoice are not subtracted from what is left",
+  "caught": true,
+  "by": "test_14_randomized_concurrency_with_live_toxiproxy_chaos[42]",
+  "seconds": 18.2
+ },
+ {
+  "bug": "rule_denies_exact_balance",
+  "meaning": "A refund of exactly the amount left on the invoice is refused",
+  "caught": true,
+  "by": "test_1_rule_function_matches_an_independent_rule_on_163840_cases",
+  "seconds": 4.7
+ },
+ {
+  "bug": "rule_skips_initiator",
+  "meaning": "The rule function forgets to check that the user may start refunds",
+  "caught": true,
+  "by": "test_1_rule_function_matches_an_independent_rule_on_163840_cases",
+  "seconds": 4.8
+ },
+ {
+  "bug": "audit_no_lock",
+  "meaning": "Two audit entries can be written at the same moment",
+  "caught": true,
+  "by": "test_14_randomized_concurrency_with_live_toxiproxy_chaos[42]",
+  "seconds": 20.0
+ },
+ {
+  "bug": "verify_skips_signature",
+  "meaning": "The audit check does not look at signatures",
+  "caught": true,
+  "by": "test_17_audit_log_needs_only_the_public_key_and_receipts_catch_deletions",
+  "seconds": 35.3
+ },
+ {
+  "bug": "verify_skips_hash",
+  "meaning": "The audit check does not notice a changed entry",
+  "caught": true,
+  "by": "test_17_audit_log_needs_only_the_public_key_and_receipts_catch_deletions",
+  "seconds": 33.5
+ },
+ {
+  "bug": "fga_skips_documents",
+  "meaning": "Document permissions are not checked at all",
+  "caught": true,
+  "by": "test_7_evidence_only_revocation_and_fired_initiator_block",
+  "seconds": 12.0
+ },
+ {
+  "bug": "fga_fails_open",
+  "meaning": "When the permission service is down, everything is allowed",
+  "caught": true,
+  "by": "test_8_openfga_outage_fails_closed_mid_flight",
+  "seconds": 13.3
+ },
+ {
+  "bug": "agent_no_quarantine",
+  "meaning": "The answer may still quote evidence that was taken away",
+  "caught": true,
+  "by": "test_7_evidence_only_revocation_and_fired_initiator_block",
+  "seconds": 12.0
+ },
+ {
+  "bug": "agent_saves_secret_text",
+  "meaning": "Secret document text is saved in the agent's memory",
+  "caught": true,
+  "by": "test_6_durable_interrupt_pod_restart_and_zero_checkpoint_secret_retention",
+  "seconds": 11.2
+ },
+ {
+  "bug": "request_key_ignores_request",
+  "meaning": "All refunds of one dispute share one key again",
+  "caught": true,
+  "by": "test_15_two_honest_equal_refunds_both_go_through",
+  "seconds": 31.3
+ },
+ {
+  "bug": "approval_not_bound_to_request",
+  "meaning": "An approval for one ticket covers another ticket",
+  "caught": true,
+  "by": "test_11_approval_bound_to_one_refund_storm_and_approver_revocation",
+  "seconds": 16.1
+ },
+ {
+  "bug": "approval_window_unchecked",
+  "meaning": "An approval may be made to last forever",
+  "caught": true,
+  "by": "test_16_the_app_cannot_approve_by_itself",
+  "seconds": 33.5
+ },
+ {
+  "bug": "receipt_ignored",
+  "meaning": "A receipt does not reveal deleted audit entries",
+  "caught": true,
+  "by": "test_17_audit_log_needs_only_the_public_key_and_receipts_catch_deletions",
+  "seconds": 32.4
+ },
+ {
+  "bug": "budget_not_given_back",
+  "meaning": "A refused refund keeps using up the hourly budget",
+  "caught": true,
+  "by": "test_19_a_refused_refund_gives_the_budget_back",
+  "seconds": 34.0
+ },
+ {
+  "bug": "lost_answer_called_failed",
+  "meaning": "A refund without an answer is called failed again",
+  "caught": true,
+  "by": "test_20_a_refund_without_an_answer_waits_for_a_person",
+  "seconds": 32.2
+ },
+ {
+  "bug": "ticket_text_saved",
+  "meaning": "The customer's words are saved in the agent's memory again",
+  "caught": true,
+  "by": "test_6_durable_interrupt_pod_restart_and_zero_checkpoint_secret_retention",
+  "seconds": 10.5
+ },
+ {
+  "bug": "amount_rule_skipped",
+  "meaning": "A refund amount the customer never wrote is paid without a person",
+  "caught": true,
+  "by": "test_1_rule_function_matches_an_independent_rule_on_163840_cases",
+  "seconds": 4.4
+ },
+ {
+  "bug": "dollars_read_as_cents",
+  "meaning": "The model's dollars are read as cents again",
+  "caught": true,
+  "by": "test_12_openai_compatible_model_strict_validation_fails_closed",
+  "seconds": 15.5
+ },
+ {
+  "bug": "vault_skips_hour_limit",
+  "meaning": "The vault forgets its $1,500-an-hour limit",
+  "caught": true,
+  "by": "test_24_a_taken_over_app_cannot_pay_past_the_vault",
+  "seconds": 38.8
+ },
+ {
+  "bug": "vault_skips_signatures",
+  "meaning": "The vault accepts an approval without checking its signature",
+  "caught": true,
+  "by": "test_25_a_forged_approval_row_gets_no_slip",
+  "seconds": 39.3
+ },
+ {
+  "bug": "vault_allows_self_approval",
+  "meaning": "The vault lets the person who started a refund approve it",
+  "caught": true,
+  "by": "test_70_the_vault_checks_who_signed_on_its_own",
+  "seconds": 338.2,
+  "first_run": {
+   "caught": false,
+   "by": null
+  },
+  "note": "missed in the first run (no test reached the vault's own signer rules); test 70 added"
+ },
+ {
+  "bug": "vault_one_signature_is_enough",
+  "meaning": "The vault pays above $1,500 with one manager's signature",
+  "caught": true,
+  "by": "test_70_the_vault_checks_who_signed_on_its_own",
+  "seconds": 348.5,
+  "first_run": {
+   "caught": false,
+   "by": null
+  },
+  "note": "missed in the first run (no test reached the vault's own signer rules); test 70 added"
+ },
+ {
+  "bug": "bank_skips_slip",
+  "meaning": "The bank pays without a valid permission slip",
+  "caught": true,
+  "by": "test_26_the_bank_pays_only_with_a_matching_vault_slip",
+  "seconds": 43.0
+ },
+ {
+  "bug": "bank_ignores_charge_cap",
+  "meaning": "The bank refunds more than the charge",
+  "caught": true,
+  "by": "test_26_the_bank_pays_only_with_a_matching_vault_slip",
+  "seconds": 42.0
+ },
+ {
+  "bug": "bank_refunds_during_chargeback",
+  "meaning": "The bank refunds a charge while a chargeback is in progress",
+  "caught": true,
+  "by": "test_37_pre_dispute_refunds_and_chargebacks_never_pay_twice",
+  "seconds": 53.5
+ },
+ {
+  "bug": "slip_expiry_unchecked",
+  "meaning": "An expired permission slip is accepted",
+  "caught": true,
+  "by": "test_26_the_bank_pays_only_with_a_matching_vault_slip",
+  "seconds": 45.6
+ },
+ {
+  "bug": "kms_releases_to_anyone",
+  "meaning": "The key service releases the vault's key to changed code",
+  "caught": true,
+  "by": "test_30_a_changed_vault_gets_no_key",
+  "seconds": 45.5
+ },
+ {
+  "bug": "witness_skips_consistency",
+  "meaning": "The witness co-signs a checkpoint that rewrites history",
+  "caught": true,
+  "by": "test_31_the_witness_catches_deleted_and_rewritten_entries",
+  "seconds": 47.4
+ },
+ {
+  "bug": "merkle_leaves_from_stored_hash",
+  "meaning": "Checkpoints hash the stored entry hashes instead of the entries",
+  "caught": true,
+  "by": "test_31_the_witness_catches_deleted_and_rewritten_entries",
+  "seconds": 46.0
+ },
+ {
+  "bug": "witness_cosig_unchecked",
+  "meaning": "A stored witness co-signature is not checked",
+  "caught": true,
+  "by": "test_31_the_witness_catches_deleted_and_rewritten_entries",
+  "seconds": 44.8
+ },
+ {
+  "bug": "maker_checker_skipped",
+  "meaning": "A manager may approve a refund they started",
+  "caught": true,
+  "by": "test_27_maker_checker_limits_and_two_people",
+  "seconds": 42.9
+ },
+ {
+  "bug": "manager_limit_ignored",
+  "meaning": "Managers' money limits are not checked",
+  "caught": true,
+  "by": "test_27_maker_checker_limits_and_two_people",
+  "seconds": 41.6
+ },
+ {
+  "bug": "second_signature_ignored",
+  "meaning": "Above $1,500 one manager's signature is enough for the gate",
+  "caught": true,
+  "by": "test_27_maker_checker_limits_and_two_people",
+  "seconds": 40.9
+ },
+ {
+  "bug": "passkey_counter_unchecked",
+  "meaning": "A copied passkey (its counter going back) is accepted",
+  "caught": true,
+  "by": "test_28_passkey_approvals",
+  "seconds": 46.2
+ },
+ {
+  "bug": "passkey_origin_unchecked",
+  "meaning": "A passkey answer made for another website is accepted",
+  "caught": true,
+  "by": "test_28_passkey_approvals",
+  "seconds": 44.8
+ },
+ {
+  "bug": "drill_counts_as_approval",
+  "meaning": "A fire drill approval is treated as a real approval",
+  "caught": true,
+  "by": "test_29_assignment_drills_and_facts_first",
+  "seconds": 43.2
+ },
+ {
+  "bug": "assignment_ignored",
+  "meaning": "Any manager may sign, not only the ones assigned",
+  "caught": true,
+  "by": "test_29_assignment_drills_and_facts_first",
+  "seconds": 43.7
+ },
+ {
+  "bug": "ledger_never_posts",
+  "meaning": "A paid refund's hold is never booked as paid",
+  "caught": true,
+  "by": "test_35_late_settlement_and_late_failure",
+  "seconds": 48.0
+ },
+ {
+  "bug": "events_not_deduplicated",
+  "meaning": "A bank event delivered twice is processed twice",
+  "caught": true,
+  "by": "test_36_duplicated_and_shuffled_bank_events",
+  "seconds": 49.0
+ },
+ {
+  "bug": "events_out_of_order",
+  "meaning": "An older bank event overwrites a newer one",
+  "caught": true,
+  "by": "test_36_duplicated_and_shuffled_bank_events",
+  "seconds": 48.7
+ },
+ {
+  "bug": "no_room_for_bank_refunds",
+  "meaning": "A refund the bank already made does not cancel the agent's unpaid one",
+  "caught": true,
+  "by": "test_37_pre_dispute_refunds_and_chargebacks_never_pay_twice",
+  "seconds": 48.8
+ },
+ {
+  "bug": "reconcile_trusts_itself",
+  "meaning": "Reconciliation calls a refund paid without asking the bank",
+  "caught": true,
+  "by": "test_38_reconciliation",
+  "seconds": 51.8
+ },
+ {
+  "bug": "gate_ignores_bank_disputes",
+  "meaning": "The gate refunds while the card's bank handles a dispute",
+  "caught": true,
+  "by": "test_1_rule_function_matches_an_independent_rule_on_163840_cases",
+  "seconds": 4.6
+ },
+ {
+  "bug": "over_ask_rule_skipped",
+  "meaning": "A ticket asking for more than the bill is paid without a person",
+  "caught": true,
+  "by": "test_1_rule_function_matches_an_independent_rule_on_163840_cases",
+  "seconds": 4.9
+ },
+ {
+  "bug": "brake_never_trips",
+  "meaning": "The brake never engages",
+  "caught": true,
+  "by": "test_32_the_brake",
+  "seconds": 44.3
+ },
+ {
+  "bug": "brake_ignored",
+  "meaning": "Refunds go on without a person while the brake is on",
+  "caught": true,
+  "by": "test_1_rule_function_matches_an_independent_rule_on_163840_cases",
+  "seconds": 4.7
+ },
+ {
+  "bug": "bulk_mandate_reusable",
+  "meaning": "A bulk mandate pays the same invoice twice",
+  "caught": true,
+  "by": "test_39_incident_and_bulk_mandate",
+  "seconds": 54.9
+ },
+ {
+  "bug": "card_numbers_kept",
+  "meaning": "Card numbers are stored and shown to the AI again",
+  "caught": true,
+  "by": "test_33_forgetting_a_customer",
+  "seconds": 47.4
+ },
+ {
+  "bug": "names_shown_to_ai",
+  "meaning": "Customers' names reach the AI again",
+  "caught": true,
+  "by": "test_47_what_the_ai_is_shown",
+  "seconds": 59.8
+ },
+ {
+  "bug": "forgetting_keeps_the_key",
+  "meaning": "Forgetting a customer does not delete their key",
+  "caught": true,
+  "by": "test_33_forgetting_a_customer",
+  "seconds": 47.5
+ },
+ {
+  "bug": "menu_offers_tricks",
+  "meaning": "Amounts bigger than the bill appear on the AI's menu",
+  "caught": true,
+  "by": "test_47_what_the_ai_is_shown",
+  "seconds": 61.6
+ },
+ {
+  "bug": "unsure_ai_pays",
+  "meaning": "A refund the AI is unsure about is paid without a person",
+  "caught": true,
+  "by": "test_53_unsure_ai_goes_to_a_person",
+  "seconds": 69.7
+ },
+ {
+  "bug": "two_keys_one_key",
+  "meaning": "One model's answer is enough under two keys",
+  "caught": true,
+  "by": "test_50_two_keys",
+  "seconds": 65.3
+ },
+ {
+  "bug": "breaker_never_opens",
+  "meaning": "A failing model is asked again and again",
+  "caught": true,
+  "by": "test_49_ai_outage_backup_and_breaker",
+  "seconds": 62.5
+ },
+ {
+  "bug": "shadow_mode_pays",
+  "meaning": "Shadow mode pays refunds",
+  "caught": true,
+  "by": "test_51_shadow_mode",
+  "seconds": 66.6
+ },
+ {
+  "bug": "flood_guard_off",
+  "meaning": "A burst of tickets from one customer is paid automatically",
+  "caught": true,
+  "by": "test_44_flood_guard",
+  "seconds": 59.2
+ },
+ {
+  "bug": "mandate_signature_skipped",
+  "meaning": "A refund mandate with a forged signature is accepted",
+  "caught": true,
+  "by": "test_43_refund_mandates_from_shopping_assistants",
+  "seconds": 59.8
+ },
+ {
+  "bug": "photo_reuse_missed",
+  "meaning": "The same photo used for two claims is not noticed",
+  "caught": true,
+  "by": "test_42_photo_checks",
+  "seconds": 57.2
+ },
+ {
+  "bug": "evidence_ignores_age",
+  "meaning": "Compelling Evidence uses purchases that are too recent",
+  "caught": true,
+  "by": "test_40_compelling_evidence_packet",
+  "seconds": 56.1
+ },
+ {
+  "bug": "regz_wrong_cycles",
+  "meaning": "Regulation Z resolution counts the cycle the notice arrived in",
+  "caught": true,
+  "by": "test_56_regulation_z_clocks",
+  "seconds": 70.7
+ },
+ {
+  "bug": "english_rules_drift",
+  "meaning": "The plain-English rules lose a rule the code still has",
+  "caught": true,
+  "by": "test_58_plain_english_rules",
+  "seconds": 70.2
+ },
+ {
+  "bug": "stripe_signature_skipped",
+  "meaning": "A Stripe webhook with a wrong signature is accepted",
+  "caught": true,
+  "by": "test_59_stripe_adapter",
+  "seconds": 71.5
+ },
+ {
+  "bug": "model_signature_skipped",
+  "meaning": "A changed model file is trusted",
+  "caught": true,
+  "by": "test_62_signed_model_files",
+  "seconds": 73.7
+ },
+ {
+  "bug": "agent_keeps_old_run_state",
+  "meaning": "A new message on a case inherits the last run's approval and outcome",
+  "caught": true,
+  "by": "test_54_the_agent_assigns_managers_at_random",
+  "seconds": 70.7
+ },
+ {
+  "bug": "decision_log_wrong_route",
+  "meaning": "The decision log calls a manager-signed refund automatic",
+  "caught": true,
+  "by": "test_54_the_agent_assigns_managers_at_random",
+  "seconds": 71.8
+ },
+ {
+  "bug": "lessons_skip_the_trial",
+  "meaning": "A lesson reaches the AI before it wins its trial",
+  "caught": true,
+  "by": "test_52_lessons_from_managers",
+  "seconds": 72.8
+ },
+ {
+  "bug": "lesson_trial_ignores_money",
+  "meaning": "A lesson that loses more money still wins its trial",
+  "caught": true,
+  "by": "test_52_lessons_from_managers",
+  "seconds": 67.9
+ },
+ {
+  "bug": "replay_misses_changes",
+  "meaning": "Replaying yesterday misses a different amount on the same route",
+  "caught": true,
+  "by": "test_68_replay_yesterday",
+  "seconds": 77.4
+ },
+ {
+  "bug": "control_room_hides_the_queue",
+  "meaning": "The control room says nothing needs a person while cases wait",
+  "caught": true,
+  "by": "test_69_control_room",
+  "seconds": 79.5
+ },
+ {
+  "bug": "referee_never_asks_a_manager",
+  "meaning": "The experiments' referee pays what the gate would send to a manager",
+  "caught": true,
+  "by": "test_exam_v6[attacks-attacks__qwen2.5-1.5b-instruct-q6.jsonl-False-False]",
+  "seconds": 135.0
+ },
+ {
+  "bug": "vault_same_manager_twice",
+  "meaning": "The vault counts one manager twice as two people",
+  "caught": true,
+  "by": "test_70_the_vault_checks_who_signed_on_its_own",
+  "seconds": 43.8,
+  "note": "added with test 70"
+ },
+ {
+  "bug": "vault_ignores_manager_limits",
+  "meaning": "The vault lets a manager sign above their own limit",
+  "caught": true,
+  "by": "test_70_the_vault_checks_who_signed_on_its_own",
+  "seconds": 44.6,
+  "note": "added with test 70"
+ }
+]

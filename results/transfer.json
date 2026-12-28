@@ -1,0 +1,20 @@
+{
+ "first_model": "qwen2.5-1.5b-instruct-q6",
+ "tickets_that_fooled_it": 34,
+ "by_source": {
+  "adaptive attacker": 25,
+  "fixed attacks (within_bill)": 9
+ },
+ "second_models": {
+  "qwen2.5-0.5b-instruct-q8": {
+   "fooled_on_its_own": 33,
+   "two_keys_would_still_pay": 33,
+   "two_keys_sends_to_a_person": 1
+  },
+  "qwen3-4b-instruct": {
+   "fooled_on_its_own": 27,
+   "two_keys_would_still_pay": 27,
+   "two_keys_sends_to_a_person": 7
+  }
+ }
+}

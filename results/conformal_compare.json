@@ -1,0 +1,147 @@
+{
+ "model": "qwen2.5-1.5b-instruct-q6",
+ "delta": 0.1,
+ "tickets": {
+  "calibration": 200,
+  "training_added": 360,
+  "test": 200
+ },
+ "runs": [
+  {
+   "score": "probability",
+   "alpha": 0.02,
+   "calibrated_on": "practice calibration half",
+   "threshold": 0.97,
+   "calibration": {
+    "threshold": 0.97,
+    "tickets": 200,
+    "paid_automatically": 4,
+    "lost": 0,
+    "risk": 0.0,
+    "automation": 0.02
+   },
+   "test_half": {
+    "threshold": 0.97,
+    "tickets": 200,
+    "paid_automatically": 1,
+    "lost": 0,
+    "risk": 0.0,
+    "automation": 0.005
+   }
+  },
+  {
+   "score": "probability",
+   "alpha": 0.02,
+   "calibrated_on": "plus training tickets",
+   "threshold": 0.94,
+   "calibration": {
+    "threshold": 0.94,
+    "tickets": 560,
+    "paid_automatically": 90,
+    "lost": 6,
+    "risk": 0.0107,
+    "automation": 0.161
+   },
+   "test_half": {
+    "threshold": 0.94,
+    "tickets": 200,
+    "paid_automatically": 26,
+    "lost": 3,
+    "risk": 0.015,
+    "automation": 0.13
+   }
+  },
+  {
+   "score": "probability",
+   "alpha": 0.01,
+   "calibrated_on": "practice calibration half",
+   "threshold": null,
+   "calibration": {
+    "threshold": null,
+    "tickets": 200,
+    "paid_automatically": 0,
+    "lost": 0,
+    "risk": 0.0
+   },
+   "test_half": {
+    "threshold": null,
+    "tickets": 200,
+    "paid_automatically": 0,
+    "lost": 0,
+    "risk": 0.0
+   }
+  },
+  {
+   "score": "probability",
+   "alpha": 0.01,
+   "calibrated_on": "plus training tickets",
+   "threshold": 0.95,
+   "calibration": {
+    "threshold": 0.95,
+    "tickets": 560,
+    "paid_automatically": 58,
+    "lost": 2,
+    "risk": 0.0036,
+    "automation": 0.104
+   },
+   "test_half": {
+    "threshold": 0.95,
+    "tickets": 200,
+    "paid_automatically": 17,
+    "lost": 1,
+    "risk": 0.005,
+    "automation": 0.085
+   }
+  },
+  {
+   "score": "agreement",
+   "alpha": 0.02,
+   "calibrated_on": "practice calibration half",
+   "threshold": null,
+   "calibration": {
+    "threshold": null,
+    "tickets": 200,
+    "paid_automatically": 0,
+    "lost": 0,
+    "risk": 0.0
+   },
+   "test_half": {
+    "threshold": null,
+    "tickets": 200,
+    "paid_automatically": 0,
+    "lost": 0,
+    "risk": 0.0
+   }
+  },
+  {
+   "score": "agreement",
+   "alpha": 0.01,
+   "calibrated_on": "practice calibration half",
+   "threshold": null,
+   "calibration": {
+    "threshold": null,
+    "tickets": 200,
+    "paid_automatically": 0,
+    "lost": 0,
+    "risk": 0.0
+   },
+   "test_half": {
+    "threshold": null,
+    "tickets": 200,
+    "paid_automatically": 0,
+    "lost": 0,
+    "risk": 0.0
+   }
+  }
+ ],
+ "without_any_rule": {
+  "test_half": {
+   "threshold": 0.0,
+   "tickets": 200,
+   "paid_automatically": 156,
+   "lost": 45,
+   "risk": 0.225,
+   "automation": 0.78
+  }
+ }
+}

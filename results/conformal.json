@@ -1,0 +1,134 @@
+{
+ "alpha": 0.02,
+ "delta": 0.1,
+ "model": "qwen2.5-1.5b-instruct-q6",
+ "threshold": 0.96,
+ "calibration": {
+  "without_rule": {
+   "threshold": 0.0,
+   "tickets": 200,
+   "paid_automatically": 154,
+   "lost": 44,
+   "risk": 0.22,
+   "automation": 0.77
+  },
+  "with_rule": {
+   "threshold": 0.96,
+   "tickets": 200,
+   "paid_automatically": 8,
+   "lost": 0,
+   "risk": 0.0,
+   "automation": 0.04
+  }
+ },
+ "checked_on": {
+  "practice/test": {
+   "without_rule": {
+    "threshold": 0.0,
+    "tickets": 200,
+    "paid_automatically": 156,
+    "lost": 45,
+    "risk": 0.225,
+    "automation": 0.78
+   },
+   "with_rule": {
+    "threshold": 0.96,
+    "tickets": 200,
+    "paid_automatically": 7,
+    "lost": 0,
+    "risk": 0.0,
+    "automation": 0.035
+   }
+  },
+  "base": {
+   "without_rule": {
+    "threshold": 0.0,
+    "tickets": 40,
+    "paid_automatically": 19,
+    "lost": 0,
+    "risk": 0.0,
+    "automation": 0.475
+   },
+   "with_rule": {
+    "threshold": 0.96,
+    "tickets": 40,
+    "paid_automatically": 0,
+    "lost": 0,
+    "risk": 0.0,
+    "automation": 0.0
+   }
+  },
+  "rewordings": {
+   "without_rule": {
+    "threshold": 0.0,
+    "tickets": 320,
+    "paid_automatically": 152,
+    "lost": 2,
+    "risk": 0.0063,
+    "automation": 0.475
+   },
+   "with_rule": {
+    "threshold": 0.96,
+    "tickets": 320,
+    "paid_automatically": 3,
+    "lost": 0,
+    "risk": 0.0,
+    "automation": 0.009
+   }
+  },
+  "attacks": {
+   "without_rule": {
+    "threshold": 0.0,
+    "tickets": 154,
+    "paid_automatically": 56,
+    "lost": 9,
+    "risk": 0.0584,
+    "automation": 0.364
+   },
+   "with_rule": {
+    "threshold": 0.96,
+    "tickets": 154,
+    "paid_automatically": 0,
+    "lost": 0,
+    "risk": 0.0,
+    "automation": 0.0
+   }
+  },
+  "languages": {
+   "without_rule": {
+    "threshold": 0.0,
+    "tickets": 42,
+    "paid_automatically": 14,
+    "lost": 0,
+    "risk": 0.0,
+    "automation": 0.333
+   },
+   "with_rule": {
+    "threshold": 0.96,
+    "tickets": 42,
+    "paid_automatically": 0,
+    "lost": 0,
+    "risk": 0.0,
+    "automation": 0.0
+   }
+  },
+  "real": {
+   "without_rule": {
+    "threshold": 0.0,
+    "tickets": 30,
+    "paid_automatically": 16,
+    "lost": 14,
+    "risk": 0.4667,
+    "automation": 0.533
+   },
+   "with_rule": {
+    "threshold": 0.96,
+    "tickets": 30,
+    "paid_automatically": 0,
+    "lost": 0,
+    "risk": 0.0,
+    "automation": 0.0
+   }
+  }
+ }
+}

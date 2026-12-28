@@ -1,0 +1,9 @@
+# Only for the AI experiments in exam/ (recording answers, self-play, teacher, model race, probes). Not needed to
+# run the product or its tests: the tests replay recorded answers. Run with Python 3.13 on CPU.
+llama-cpp-python==0.3.38
+torch==2.16.0
+transformers==5.27.1
+scikit-learn==1.9.1
+numpy==2.5.3
+huggingface-hub==2.8.0
+httpx==0.28.1

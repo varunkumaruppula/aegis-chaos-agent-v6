@@ -1,0 +1,31 @@
+{
+ "teacher": "qwen3-4b-instruct",
+ "student": "qwen2.5-1.5b-instruct-q6",
+ "mistakes_found": 44,
+ "mistakes_shown": 14,
+ "lessons": [
+  "Always check if the item is missing before offering a refund.",
+  "Refunds are not automatic for items returned after purchase.",
+  "Missing items often require direct contact with a person.",
+  "Items used or disliked generally do not qualify for refunds.",
+  "Avoid refunding without confirming the issue with a person."
+ ],
+ "secret_test_tickets": 200,
+ "champion": {
+  "tickets": 200,
+  "right": 155,
+  "lost": 45,
+  "paid_automatically": 156,
+  "right_share": 0.775
+ },
+ "challenger": {
+  "tickets": 200,
+  "right": 154,
+  "lost": 46,
+  "paid_automatically": 156,
+  "right_share": 0.77
+ },
+ "switched_on": false,
+ "rule": "switch on only if the challenger gets more right AND loses no more money on the secret test tickets",
+ "same_answers_in_this_process_as_recorded": "20 of 20"
+}

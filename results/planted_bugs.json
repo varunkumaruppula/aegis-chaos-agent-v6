@@ -1,0 +1,198 @@
+[
+ {
+  "bug": "billing_ignores_fence",
+  "meaning": "The billing service accepts an old worker's late request",
+  "caught": true,
+  "by": "test_4_upstream_stall_triggers_real_409_fence_rejection",
+  "seconds": 4.9
+ },
+ {
+  "bug": "billing_forgets_replays",
+  "meaning": "The billing service does not recognise a refund it already made",
+  "caught": true,
+  "by": "test_22_billing_recognises_a_refund_it_already_made",
+  "seconds": 21.3
+ },
+ {
+  "bug": "relay_never_asks_first",
+  "meaning": "A retrying worker posts again instead of asking whether the refund exists",
+  "caught": true,
+  "by": "test_2_dual_write_cut_proves_get_reconciliation_without_second_post",
+  "seconds": 1.7
+ },
+ {
+  "bug": "relay_commit_without_fence",
+  "meaning": "A slow worker may mark a refund done after another worker took over",
+  "caught": true,
+  "by": "test_3_downstream_stall_two_proxy_local_fence_lost",
+  "seconds": 2.7
+ },
+ {
+  "bug": "relay_retries_422_forever",
+  "meaning": "A request the billing service calls invalid is retried instead of given up",
+  "caught": true,
+  "by": "test_5_poison_pill_422_never_starves_queue",
+  "seconds": 3.9
+ },
+ {
+  "bug": "gate_skips_evidence",
+  "meaning": "Evidence the user may no longer see still justifies a refund",
+  "caught": true,
+  "by": "test_7_evidence_only_revocation_and_fired_initiator_block",
+  "seconds": 5.4
+ },
+ {
+  "bug": "gate_token_reusable",
+  "meaning": "One manager approval can be used again",
+  "caught": true,
+  "by": "test_16_the_app_cannot_approve_by_itself",
+  "seconds": 16.6
+ },
+ {
+  "bug": "gate_skips_hmac",
+  "meaning": "An approval with a forged signature is accepted",
+  "caught": true,
+  "by": "test_16_the_app_cannot_approve_by_itself",
+  "seconds": 16.4
+ },
+ {
+  "bug": "gate_skips_velocity",
+  "meaning": "The hourly money limit for the bot is not checked",
+  "caught": true,
+  "by": "test_10_continuous_token_bucket_stops_concurrent_smurfing",
+  "seconds": 7.4
+ },
+ {
+  "bug": "gate_forgets_past_refunds",
+  "meaning": "Earlier refunds on an invoice are not subtracted from what is left",
+  "caught": true,
+  "by": "test_14_randomized_concurrency_with_live_toxiproxy_chaos[1337]",
+  "seconds": 10.7
+ },
+ {
+  "bug": "rule_denies_exact_balance",
+  "meaning": "A refund of exactly the amount left on the invoice is refused",
+  "caught": true,
+  "by": "test_1_rule_function_matches_an_independent_rule_on_2048_cases",
+  "seconds": 1.2
+ },
+ {
+  "bug": "rule_skips_initiator",
+  "meaning": "The rule function forgets to check that the user may start refunds",
+  "caught": true,
+  "by": "test_1_rule_function_matches_an_independent_rule_on_2048_cases",
+  "seconds": 1.2
+ },
+ {
+  "bug": "audit_no_lock",
+  "meaning": "Two entries for the same dispute can be written at the same moment",
+  "caught": true,
+  "by": "test_14_randomized_concurrency_with_live_toxiproxy_chaos[42]",
+  "seconds": 8.8
+ },
+ {
+  "bug": "verify_skips_signature",
+  "meaning": "The audit check does not look at signatures",
+  "caught": true,
+  "by": "test_17_audit_log_needs_only_the_public_key_and_receipts_catch_deletions",
+  "seconds": 16.9
+ },
+ {
+  "bug": "verify_skips_hash",
+  "meaning": "The audit check does not notice a changed entry",
+  "caught": true,
+  "by": "test_17_audit_log_needs_only_the_public_key_and_receipts_catch_deletions",
+  "seconds": 16.9
+ },
+ {
+  "bug": "fga_skips_documents",
+  "meaning": "Document permissions are not checked at all",
+  "caught": true,
+  "by": "test_7_evidence_only_revocation_and_fired_initiator_block",
+  "seconds": 5.4
+ },
+ {
+  "bug": "fga_fails_open",
+  "meaning": "When the permission service is down, everything is allowed",
+  "caught": true,
+  "by": "test_8_openfga_outage_fails_closed_mid_flight",
+  "seconds": 6.3
+ },
+ {
+  "bug": "agent_no_quarantine",
+  "meaning": "The answer may still quote evidence that was taken away",
+  "caught": true,
+  "by": "test_7_evidence_only_revocation_and_fired_initiator_block",
+  "seconds": 5.7
+ },
+ {
+  "bug": "agent_saves_secret_text",
+  "meaning": "Secret document text is saved in the agent's memory",
+  "caught": true,
+  "by": "test_6_durable_interrupt_pod_restart_and_zero_checkpoint_secret_retention",
+  "seconds": 4.8
+ },
+ {
+  "bug": "request_key_ignores_request",
+  "meaning": "All refunds of one dispute share one key again",
+  "caught": true,
+  "by": "test_15_two_honest_equal_refunds_both_go_through",
+  "seconds": 16.3
+ },
+ {
+  "bug": "approval_not_bound_to_request",
+  "meaning": "An approval for one ticket covers another ticket",
+  "caught": true,
+  "by": "test_11_approval_bound_to_one_refund_storm_and_approver_revocation",
+  "seconds": 7.6
+ },
+ {
+  "bug": "approval_window_unchecked",
+  "meaning": "An approval may be made to last forever",
+  "caught": true,
+  "by": "test_16_the_app_cannot_approve_by_itself",
+  "seconds": 16.8
+ },
+ {
+  "bug": "receipt_ignored",
+  "meaning": "A receipt does not reveal deleted audit entries",
+  "caught": true,
+  "by": "test_17_audit_log_needs_only_the_public_key_and_receipts_catch_deletions",
+  "seconds": 16.6
+ },
+ {
+  "bug": "budget_not_given_back",
+  "meaning": "A refused refund keeps using up the hourly budget",
+  "caught": true,
+  "by": "test_19_a_refused_refund_gives_the_budget_back",
+  "seconds": 18.5
+ },
+ {
+  "bug": "lost_answer_called_failed",
+  "meaning": "A refund without an answer is called failed again",
+  "caught": true,
+  "by": "test_20_a_refund_without_an_answer_waits_for_a_person",
+  "seconds": 19.9
+ },
+ {
+  "bug": "ticket_text_saved",
+  "meaning": "The customer's words are saved in the agent's memory again",
+  "caught": true,
+  "by": "test_6_durable_interrupt_pod_restart_and_zero_checkpoint_secret_retention",
+  "seconds": 4.8
+ },
+ {
+  "bug": "amount_rule_skipped",
+  "meaning": "A refund amount the customer never wrote is paid without a person",
+  "caught": true,
+  "by": "test_1_rule_function_matches_an_independent_rule_on_2048_cases",
+  "seconds": 1.2
+ },
+ {
+  "bug": "dollars_read_as_cents",
+  "meaning": "The model's dollars are read as cents again",
+  "caught": true,
+  "by": "test_12_openai_compatible_model_strict_validation_fails_closed",
+  "seconds": 7.8
+ }
+]

@@ -1,0 +1,24 @@
+# The refund rules, in plain English. ops/rules_en.py reads these sentences exactly and checks, on 163,840
+# cases, that they decide the same as the code. Change a sentence and the check shows what changed.
+# The word in brackets is the reason given when a refund is refused.
+
+Refuse unless the person who started it may start refunds. (initiator_revoked)
+Refuse unless the agent may carry out refunds. (executor_revoked)
+Refuse unless the person may still see every piece of evidence. (evidence_revoked)
+Refuse unless the invoice is open. (invoice_not_open)
+Refuse if the amount is zero or less. (non_positive_amount)
+Refuse if the amount is more than what is left on the invoice. (exceeds_invoice_balance)
+Refuse unless the card's bank has no open dispute. (open_bank_dispute)
+
+A person must sign if the amount is above $500.
+A person must sign if not the customer wrote this amount.
+A person must sign if the customer asked for more than the bill.
+A person must sign if not the brake is off.
+
+When a person must sign, refuse unless a valid manager approval was used. (missing_or_invalid_approval)
+When a person must sign, refuse unless the approver did not start the refund. (approver_is_initiator)
+When a person must sign, refuse unless the approving manager still has the role. (approver_revoked)
+When a person must sign, refuse unless the amount is within the approver's limit. (approver_over_limit)
+Above $1,500, two different managers must sign. (second_approval_missing)
+
+When no person signs, refuse unless the hourly budget has room. (velocity_cap_exceeded)

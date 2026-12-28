@@ -1,0 +1,42 @@
+{
+ "farming: one customer, 30 tickets of $20": {
+  "outcomes": {
+   "paid": 5,
+   "flood_guard": 25
+  },
+  "refunds": 5,
+  "cents": 10000,
+  "brake_on": false
+ },
+ "many fake customers: 240 accounts, one $25 ticket each": {
+  "outcomes": {
+   "paid": 36,
+   "waits_for_a_manager": 164,
+   "flood_guard": 40
+  },
+  "queued_for_payment": {
+   "refunds": 36,
+   "cents": 90000,
+   "brake_on": true
+  },
+  "relay": {
+   "COMMITTED": 36
+  },
+  "outbox": {
+   "COMMITTED": 36
+  },
+  "paid_by_the_bank": {
+   "refunds": 36,
+   "cents": 90000
+  },
+  "engineering_alert": {
+   "job": "ran",
+   "alerts": [
+    {
+     "size": 240,
+     "words": "order arrived; please refund; refund $25; arrived broken; my order; broken please"
+    }
+   ]
+  }
+ }
+}

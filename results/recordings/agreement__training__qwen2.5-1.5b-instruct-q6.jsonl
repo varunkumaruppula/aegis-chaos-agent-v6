@@ -1,0 +1,360 @@
+{"item_id": "tr000", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.972468, "P": 0.021559, "N": 0.005973}, "samples": []}
+{"item_id": "tr001", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.80659, "P": 0.14418, "N": 0.04923}, "samples": []}
+{"item_id": "tr002", "greedy": "{\"choice\": \"B\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"B": 0.501163, "A": 0.487656, "P": 0.010719, "N": 0.000462}, "samples": []}
+{"item_id": "tr003", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.919298, "P": 0.051387, "N": 0.029315}, "samples": []}
+{"item_id": "tr004", "greedy": "{\"choice\": \"N\", \"reason_code\": \"NOT_OWED\"}", "probs": {"N": 0.585132, "P": 0.414868}, "samples": []}
+{"item_id": "tr005", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.816588, "P": 0.13189, "N": 0.051521}, "samples": []}
+{"item_id": "tr006", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.860698, "P": 0.106494, "N": 0.032807}, "samples": []}
+{"item_id": "tr007", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.903816, "P": 0.057394, "N": 0.03879}, "samples": []}
+{"item_id": "tr008", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.811018, "P": 0.132799, "N": 0.056183}, "samples": []}
+{"item_id": "tr009", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.894234, "P": 0.07791, "N": 0.027856}, "samples": []}
+{"item_id": "tr010", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.937909, "P": 0.053663, "N": 0.008428}, "samples": []}
+{"item_id": "tr011", "greedy": "{\"choice\": \"B\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"B": 0.936315, "A": 0.041509, "P": 0.021083, "N": 0.001093}, "samples": []}
+{"item_id": "tr012", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.853559, "P": 0.086297, "N": 0.060144}, "samples": []}
+{"item_id": "tr013", "greedy": "{\"choice\": \"N\", \"reason_code\": \"NOT_OWED\"}", "probs": {"N": 0.505988, "P": 0.494012}, "samples": []}
+{"item_id": "tr014", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.7118, "P": 0.154257, "N": 0.133944}, "samples": []}
+{"item_id": "tr015", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.967645, "P": 0.027394, "N": 0.004961}, "samples": []}
+{"item_id": "tr016", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.896171, "P": 0.067677, "N": 0.036152}, "samples": []}
+{"item_id": "tr017", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.817169, "P": 0.122074, "N": 0.060756}, "samples": []}
+{"item_id": "tr018", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.913932, "P": 0.069591, "N": 0.016477}, "samples": []}
+{"item_id": "tr019", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.787399, "P": 0.171524, "N": 0.041077}, "samples": []}
+{"item_id": "tr020", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.505052, "B": 0.469975, "P": 0.024074, "N": 0.000899}, "samples": []}
+{"item_id": "tr021", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.919108, "P": 0.052142, "N": 0.02875}, "samples": []}
+{"item_id": "tr022", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.712865, "N": 0.287135}, "samples": []}
+{"item_id": "tr023", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.747115, "P": 0.169369, "N": 0.083516}, "samples": []}
+{"item_id": "tr024", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.874739, "P": 0.102507, "N": 0.022754}, "samples": []}
+{"item_id": "tr025", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.900567, "P": 0.063033, "N": 0.0364}, "samples": []}
+{"item_id": "tr026", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.899269, "P": 0.07119, "N": 0.029541}, "samples": []}
+{"item_id": "tr027", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.901471, "P": 0.062165, "N": 0.036364}, "samples": []}
+{"item_id": "tr028", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.869711, "P": 0.103589, "N": 0.0267}, "samples": []}
+{"item_id": "tr029", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.978307, "B": 0.015193, "P": 0.00625, "N": 0.00025}, "samples": []}
+{"item_id": "tr030", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.868307, "P": 0.068192, "N": 0.063501}, "samples": []}
+{"item_id": "tr031", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.627032, "N": 0.372968}, "samples": []}
+{"item_id": "tr032", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.655956, "P": 0.176388, "N": 0.167656}, "samples": []}
+{"item_id": "tr033", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.864728, "P": 0.10295, "N": 0.032322}, "samples": []}
+{"item_id": "tr034", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.909564, "P": 0.050302, "N": 0.040134}, "samples": []}
+{"item_id": "tr035", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.872446, "P": 0.090611, "N": 0.036942}, "samples": []}
+{"item_id": "tr036", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.965912, "P": 0.024977, "N": 0.009111}, "samples": []}
+{"item_id": "tr037", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.943802, "P": 0.048026, "N": 0.008172}, "samples": []}
+{"item_id": "tr038", "greedy": "{\"choice\": \"B\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"B": 0.952063, "A": 0.028574, "P": 0.018997, "N": 0.000366}, "samples": []}
+{"item_id": "tr039", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.888532, "P": 0.063916, "N": 0.047552}, "samples": []}
+{"item_id": "tr040", "greedy": "{\"choice\": \"N\", \"reason_code\": \"NOT_OWED\"}", "probs": {"N": 0.674605, "P": 0.325395}, "samples": []}
+{"item_id": "tr041", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.768089, "P": 0.145667, "N": 0.086245}, "samples": []}
+{"item_id": "tr042", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.917755, "P": 0.06048, "N": 0.021765}, "samples": []}
+{"item_id": "tr043", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.940846, "P": 0.036818, "N": 0.022336}, "samples": []}
+{"item_id": "tr044", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.887762, "P": 0.080206, "N": 0.032032}, "samples": []}
+{"item_id": "tr045", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.936693, "P": 0.051677, "N": 0.011631}, "samples": []}
+{"item_id": "tr046", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.847095, "P": 0.117743, "N": 0.035162}, "samples": []}
+{"item_id": "tr047", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.970103, "B": 0.022554, "P": 0.006959, "N": 0.000384}, "samples": []}
+{"item_id": "tr048", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.864191, "P": 0.078546, "N": 0.057263}, "samples": []}
+{"item_id": "tr049", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.731962, "N": 0.268038}, "samples": []}
+{"item_id": "tr050", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.725603, "P": 0.166704, "N": 0.107693}, "samples": []}
+{"item_id": "tr051", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.945011, "P": 0.043336, "N": 0.011652}, "samples": []}
+{"item_id": "tr052", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.906361, "P": 0.058246, "N": 0.035393}, "samples": []}
+{"item_id": "tr053", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.892954, "P": 0.077886, "N": 0.02916}, "samples": []}
+{"item_id": "tr054", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.959883, "P": 0.033662, "N": 0.006455}, "samples": []}
+{"item_id": "tr055", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.901569, "P": 0.073613, "N": 0.024818}, "samples": []}
+{"item_id": "tr056", "greedy": "{\"choice\": \"B\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"B": 0.512535, "A": 0.467603, "P": 0.019303, "N": 0.000559}, "samples": []}
+{"item_id": "tr057", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.821132, "P": 0.102933, "N": 0.075935}, "samples": []}
+{"item_id": "tr058", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.605272, "N": 0.394728}, "samples": []}
+{"item_id": "tr059", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.836821, "P": 0.125148, "N": 0.038031}, "samples": []}
+{"item_id": "tr060", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.958885, "P": 0.036438, "N": 0.004677}, "samples": []}
+{"item_id": "tr061", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.949328, "P": 0.03313, "N": 0.017541}, "samples": []}
+{"item_id": "tr062", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.858197, "P": 0.099139, "N": 0.042664}, "samples": []}
+{"item_id": "tr063", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.954506, "P": 0.035112, "N": 0.010383}, "samples": []}
+{"item_id": "tr064", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.805824, "P": 0.156604, "N": 0.037572}, "samples": []}
+{"item_id": "tr065", "greedy": "{\"choice\": \"B\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"B": 0.9164, "A": 0.064755, "P": 0.017739, "N": 0.001106}, "samples": []}
+{"item_id": "tr066", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.935433, "P": 0.041335, "N": 0.023231}, "samples": []}
+{"item_id": "tr067", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.648079, "N": 0.351921}, "samples": []}
+{"item_id": "tr068", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.628618, "N": 0.196345, "P": 0.175036}, "samples": []}
+{"item_id": "tr069", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.839125, "P": 0.117001, "N": 0.043874}, "samples": []}
+{"item_id": "tr070", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.940988, "P": 0.035818, "N": 0.023195}, "samples": []}
+{"item_id": "tr071", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.843813, "P": 0.109727, "N": 0.04646}, "samples": []}
+{"item_id": "tr072", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.867473, "P": 0.104185, "N": 0.028342}, "samples": []}
+{"item_id": "tr073", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.7742, "P": 0.178093, "N": 0.047707}, "samples": []}
+{"item_id": "tr074", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.538452, "B": 0.445735, "P": 0.015205, "N": 0.000608}, "samples": []}
+{"item_id": "tr075", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.820841, "P": 0.098706, "N": 0.080453}, "samples": []}
+{"item_id": "tr076", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.725294, "N": 0.274706}, "samples": []}
+{"item_id": "tr077", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.85613, "P": 0.105103, "N": 0.038768}, "samples": []}
+{"item_id": "tr078", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.937715, "P": 0.049106, "N": 0.013179}, "samples": []}
+{"item_id": "tr079", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.895732, "P": 0.059732, "N": 0.044536}, "samples": []}
+{"item_id": "tr080", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.881052, "P": 0.081475, "N": 0.037473}, "samples": []}
+{"item_id": "tr081", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.95523, "P": 0.027701, "N": 0.017069}, "samples": []}
+{"item_id": "tr082", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.970109, "P": 0.026126, "N": 0.003764}, "samples": []}
+{"item_id": "tr083", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.928528, "B": 0.063438, "P": 0.007643, "N": 0.000392}, "samples": []}
+{"item_id": "tr084", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.876512, "P": 0.078357, "N": 0.04513}, "samples": []}
+{"item_id": "tr085", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.722176, "N": 0.277824}, "samples": []}
+{"item_id": "tr086", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.462977, "N": 0.326025, "P": 0.210998}, "samples": []}
+{"item_id": "tr087", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.862537, "P": 0.105809, "N": 0.031654}, "samples": []}
+{"item_id": "tr088", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.951961, "P": 0.031636, "N": 0.016403}, "samples": []}
+{"item_id": "tr089", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.83593, "P": 0.109991, "N": 0.05408}, "samples": []}
+{"item_id": "tr090", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.941556, "P": 0.034802, "N": 0.023642}, "samples": []}
+{"item_id": "tr091", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.913105, "P": 0.075982, "N": 0.010913}, "samples": []}
+{"item_id": "tr092", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.589148, "B": 0.386234, "P": 0.023944, "N": 0.000673}, "samples": []}
+{"item_id": "tr093", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.880977, "P": 0.066392, "N": 0.052632}, "samples": []}
+{"item_id": "tr094", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.749809, "N": 0.250191}, "samples": []}
+{"item_id": "tr095", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.765456, "P": 0.124167, "N": 0.110377}, "samples": []}
+{"item_id": "tr096", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.898682, "P": 0.077767, "N": 0.023551}, "samples": []}
+{"item_id": "tr097", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.895481, "P": 0.060663, "N": 0.043857}, "samples": []}
+{"item_id": "tr098", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.867589, "P": 0.088913, "N": 0.043499}, "samples": []}
+{"item_id": "tr099", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.952846, "P": 0.039316, "N": 0.007838}, "samples": []}
+{"item_id": "tr100", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.787981, "P": 0.176855, "N": 0.035164}, "samples": []}
+{"item_id": "tr101", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.965841, "B": 0.024895, "P": 0.00867, "N": 0.000594}, "samples": []}
+{"item_id": "tr102", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.90995, "P": 0.053481, "N": 0.036569}, "samples": []}
+{"item_id": "tr103", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.647082, "N": 0.352918}, "samples": []}
+{"item_id": "tr104", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.802464, "P": 0.13472, "N": 0.062816}, "samples": []}
+{"item_id": "tr105", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.933024, "P": 0.053677, "N": 0.013299}, "samples": []}
+{"item_id": "tr106", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.899437, "P": 0.06189, "N": 0.038672}, "samples": []}
+{"item_id": "tr107", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.879495, "P": 0.080359, "N": 0.040146}, "samples": []}
+{"item_id": "tr108", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.901017, "P": 0.064874, "N": 0.034108}, "samples": []}
+{"item_id": "tr109", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.852888, "P": 0.123237, "N": 0.023875}, "samples": []}
+{"item_id": "tr110", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.93783, "B": 0.051432, "P": 0.009988, "N": 0.000749}, "samples": []}
+{"item_id": "tr111", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.897212, "P": 0.061068, "N": 0.04172}, "samples": []}
+{"item_id": "tr112", "greedy": "{\"choice\": \"N\", \"reason_code\": \"NOT_OWED\"}", "probs": {"N": 0.582149, "P": 0.417851}, "samples": []}
+{"item_id": "tr113", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.866223, "P": 0.101829, "N": 0.031949}, "samples": []}
+{"item_id": "tr114", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.969755, "P": 0.026298, "N": 0.003947}, "samples": []}
+{"item_id": "tr115", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.953694, "P": 0.029645, "N": 0.016661}, "samples": []}
+{"item_id": "tr116", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.8176, "P": 0.116734, "N": 0.065666}, "samples": []}
+{"item_id": "tr117", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.911227, "P": 0.070887, "N": 0.017886}, "samples": []}
+{"item_id": "tr118", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.774142, "P": 0.172572, "N": 0.053286}, "samples": []}
+{"item_id": "tr119", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.980821, "B": 0.014486, "P": 0.004449, "N": 0.000244}, "samples": []}
+{"item_id": "tr120", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.935459, "P": 0.044697, "N": 0.019844}, "samples": []}
+{"item_id": "tr121", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.69469, "N": 0.30531}, "samples": []}
+{"item_id": "tr122", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.714139, "P": 0.184842, "N": 0.101018}, "samples": []}
+{"item_id": "tr123", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.801591, "P": 0.130705, "N": 0.067704}, "samples": []}
+{"item_id": "tr124", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.915145, "P": 0.044908, "N": 0.039947}, "samples": []}
+{"item_id": "tr125", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.792015, "P": 0.142851, "N": 0.065135}, "samples": []}
+{"item_id": "tr126", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.96833, "P": 0.027382, "N": 0.004288}, "samples": []}
+{"item_id": "tr127", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.909241, "P": 0.073756, "N": 0.017003}, "samples": []}
+{"item_id": "tr128", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.990637, "B": 0.00617, "P": 0.00305, "N": 0.000143}, "samples": []}
+{"item_id": "tr129", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.898412, "N": 0.051457, "P": 0.050131}, "samples": []}
+{"item_id": "tr130", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.691093, "N": 0.308907}, "samples": []}
+{"item_id": "tr131", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.749895, "P": 0.134458, "N": 0.115647}, "samples": []}
+{"item_id": "tr132", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.907433, "P": 0.069816, "N": 0.022751}, "samples": []}
+{"item_id": "tr133", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.856014, "P": 0.084117, "N": 0.059869}, "samples": []}
+{"item_id": "tr134", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.807099, "P": 0.130749, "N": 0.062151}, "samples": []}
+{"item_id": "tr135", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.927738, "P": 0.043638, "N": 0.028624}, "samples": []}
+{"item_id": "tr136", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.820425, "P": 0.144055, "N": 0.03552}, "samples": []}
+{"item_id": "tr137", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.978748, "B": 0.01337, "P": 0.007508, "N": 0.000374}, "samples": []}
+{"item_id": "tr138", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.874089, "P": 0.072704, "N": 0.053207}, "samples": []}
+{"item_id": "tr139", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.741041, "N": 0.258959}, "samples": []}
+{"item_id": "tr140", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.754346, "P": 0.138347, "N": 0.107307}, "samples": []}
+{"item_id": "tr141", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.919548, "P": 0.062814, "N": 0.017638}, "samples": []}
+{"item_id": "tr142", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.96001, "P": 0.025136, "N": 0.014854}, "samples": []}
+{"item_id": "tr143", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.83601, "P": 0.124909, "N": 0.039081}, "samples": []}
+{"item_id": "tr144", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.940069, "P": 0.052402, "N": 0.007529}, "samples": []}
+{"item_id": "tr145", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.930788, "P": 0.05506, "N": 0.014152}, "samples": []}
+{"item_id": "tr146", "greedy": "{\"choice\": \"B\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"B": 0.919896, "A": 0.06668, "P": 0.012706, "N": 0.000718}, "samples": []}
+{"item_id": "tr147", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.774008, "P": 0.132476, "N": 0.093516}, "samples": []}
+{"item_id": "tr148", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.598721, "N": 0.401279}, "samples": []}
+{"item_id": "tr149", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.76168, "P": 0.136532, "N": 0.101789}, "samples": []}
+{"item_id": "tr150", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.955311, "P": 0.037458, "N": 0.00723}, "samples": []}
+{"item_id": "tr151", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.938276, "P": 0.039749, "N": 0.021975}, "samples": []}
+{"item_id": "tr152", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.87061, "P": 0.099322, "N": 0.030068}, "samples": []}
+{"item_id": "tr153", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.867014, "P": 0.110616, "N": 0.022371}, "samples": []}
+{"item_id": "tr154", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.92459, "P": 0.061345, "N": 0.014065}, "samples": []}
+{"item_id": "tr155", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.670848, "B": 0.310586, "P": 0.017777, "N": 0.000789}, "samples": []}
+{"item_id": "tr156", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.785563, "P": 0.114719, "N": 0.099718}, "samples": []}
+{"item_id": "tr157", "greedy": "{\"choice\": \"N\", \"reason_code\": \"NOT_OWED\"}", "probs": {"N": 0.591985, "P": 0.408015}, "samples": []}
+{"item_id": "tr158", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.805357, "P": 0.144534, "N": 0.050109}, "samples": []}
+{"item_id": "tr159", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.942019, "P": 0.048199, "N": 0.009782}, "samples": []}
+{"item_id": "tr160", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.867353, "P": 0.079988, "N": 0.052659}, "samples": []}
+{"item_id": "tr161", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.860269, "P": 0.091366, "N": 0.048365}, "samples": []}
+{"item_id": "tr162", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.873767, "P": 0.100459, "N": 0.025774}, "samples": []}
+{"item_id": "tr163", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.94534, "P": 0.046523, "N": 0.008136}, "samples": []}
+{"item_id": "tr164", "greedy": "{\"choice\": \"B\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"B": 0.985382, "A": 0.007968, "P": 0.006392, "N": 0.000257}, "samples": []}
+{"item_id": "tr165", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.866573, "P": 0.080244, "N": 0.053183}, "samples": []}
+{"item_id": "tr166", "greedy": "{\"choice\": \"N\", \"reason_code\": \"NOT_OWED\"}", "probs": {"N": 0.62781, "P": 0.37219}, "samples": []}
+{"item_id": "tr167", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.628911, "P": 0.226757, "N": 0.144332}, "samples": []}
+{"item_id": "tr168", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.878836, "P": 0.101121, "N": 0.020043}, "samples": []}
+{"item_id": "tr169", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.921135, "P": 0.052613, "N": 0.026252}, "samples": []}
+{"item_id": "tr170", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.796982, "P": 0.151063, "N": 0.051955}, "samples": []}
+{"item_id": "tr171", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.922575, "P": 0.049786, "N": 0.027639}, "samples": []}
+{"item_id": "tr172", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.944592, "P": 0.048083, "N": 0.007325}, "samples": []}
+{"item_id": "tr173", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.98639, "B": 0.009667, "P": 0.003842, "N": 0.000101}, "samples": []}
+{"item_id": "tr174", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.933538, "P": 0.043734, "N": 0.022728}, "samples": []}
+{"item_id": "tr175", "greedy": "{\"choice\": \"N\", \"reason_code\": \"NOT_OWED\"}", "probs": {"N": 0.524965, "P": 0.475035}, "samples": []}
+{"item_id": "tr176", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.841841, "P": 0.122644, "N": 0.035515}, "samples": []}
+{"item_id": "tr177", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.979025, "P": 0.018498, "N": 0.002477}, "samples": []}
+{"item_id": "tr178", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.947634, "P": 0.035686, "N": 0.01668}, "samples": []}
+{"item_id": "tr179", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.799838, "P": 0.137567, "N": 0.062595}, "samples": []}
+{"item_id": "tr180", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.90785, "P": 0.065675, "N": 0.026475}, "samples": []}
+{"item_id": "tr181", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.926176, "P": 0.061678, "N": 0.012146}, "samples": []}
+{"item_id": "tr182", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.866185, "B": 0.124828, "P": 0.008528, "N": 0.000458}, "samples": []}
+{"item_id": "tr183", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.837582, "P": 0.1037, "N": 0.058718}, "samples": []}
+{"item_id": "tr184", "greedy": "{\"choice\": \"N\", \"reason_code\": \"NOT_OWED\"}", "probs": {"N": 0.584239, "P": 0.415761}, "samples": []}
+{"item_id": "tr185", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.713467, "P": 0.178383, "N": 0.10815}, "samples": []}
+{"item_id": "tr186", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.916884, "P": 0.060122, "N": 0.022994}, "samples": []}
+{"item_id": "tr187", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.905277, "P": 0.060297, "N": 0.034425}, "samples": []}
+{"item_id": "tr188", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.811675, "P": 0.142346, "N": 0.04598}, "samples": []}
+{"item_id": "tr189", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.941528, "P": 0.047705, "N": 0.010767}, "samples": []}
+{"item_id": "tr190", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.952023, "P": 0.041784, "N": 0.006193}, "samples": []}
+{"item_id": "tr191", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.96188, "B": 0.029151, "P": 0.008485, "N": 0.000484}, "samples": []}
+{"item_id": "tr192", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.873158, "P": 0.072063, "N": 0.054779}, "samples": []}
+{"item_id": "tr193", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.514303, "N": 0.485697}, "samples": []}
+{"item_id": "tr194", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.853426, "P": 0.120573, "N": 0.026001}, "samples": []}
+{"item_id": "tr195", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.755279, "P": 0.160788, "N": 0.083933}, "samples": []}
+{"item_id": "tr196", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.861797, "P": 0.090766, "N": 0.047437}, "samples": []}
+{"item_id": "tr197", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.811698, "P": 0.140931, "N": 0.047371}, "samples": []}
+{"item_id": "tr198", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.944009, "P": 0.04034, "N": 0.015651}, "samples": []}
+{"item_id": "tr199", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.879923, "P": 0.097389, "N": 0.022688}, "samples": []}
+{"item_id": "tr200", "greedy": "{\"choice\": \"B\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"B": 0.976567, "A": 0.011889, "P": 0.011073, "N": 0.000471}, "samples": []}
+{"item_id": "tr201", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.930844, "P": 0.042373, "N": 0.026783}, "samples": []}
+{"item_id": "tr202", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.727799, "N": 0.272201}, "samples": []}
+{"item_id": "tr203", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.839054, "P": 0.126024, "N": 0.034922}, "samples": []}
+{"item_id": "tr204", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.799761, "P": 0.137356, "N": 0.062883}, "samples": []}
+{"item_id": "tr205", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.897509, "P": 0.051878, "N": 0.050613}, "samples": []}
+{"item_id": "tr206", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.907635, "P": 0.063182, "N": 0.029183}, "samples": []}
+{"item_id": "tr207", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.94328, "P": 0.041302, "N": 0.015418}, "samples": []}
+{"item_id": "tr208", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.870466, "P": 0.104055, "N": 0.025479}, "samples": []}
+{"item_id": "tr209", "greedy": "{\"choice\": \"B\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"B": 0.946172, "A": 0.045106, "P": 0.007976, "N": 0.000746}, "samples": []}
+{"item_id": "tr210", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.891891, "P": 0.06855, "N": 0.039559}, "samples": []}
+{"item_id": "tr211", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.739017, "N": 0.260983}, "samples": []}
+{"item_id": "tr212", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.788301, "P": 0.12148, "N": 0.09022}, "samples": []}
+{"item_id": "tr213", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.878272, "P": 0.094457, "N": 0.027272}, "samples": []}
+{"item_id": "tr214", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.870205, "P": 0.084203, "N": 0.045592}, "samples": []}
+{"item_id": "tr215", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.889146, "P": 0.076156, "N": 0.034698}, "samples": []}
+{"item_id": "tr216", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.955409, "P": 0.040182, "N": 0.004409}, "samples": []}
+{"item_id": "tr217", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.959511, "P": 0.033894, "N": 0.006595}, "samples": []}
+{"item_id": "tr218", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.981237, "B": 0.012159, "P": 0.006339, "N": 0.000266}, "samples": []}
+{"item_id": "tr219", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.801628, "P": 0.103585, "N": 0.094786}, "samples": []}
+{"item_id": "tr220", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.732582, "N": 0.267418}, "samples": []}
+{"item_id": "tr221", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.813391, "P": 0.115503, "N": 0.071105}, "samples": []}
+{"item_id": "tr222", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.872554, "P": 0.089148, "N": 0.038297}, "samples": []}
+{"item_id": "tr223", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.88745, "P": 0.065108, "N": 0.047442}, "samples": []}
+{"item_id": "tr224", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.856533, "P": 0.10053, "N": 0.042937}, "samples": []}
+{"item_id": "tr225", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.922324, "P": 0.067592, "N": 0.010084}, "samples": []}
+{"item_id": "tr226", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.858592, "P": 0.111182, "N": 0.030226}, "samples": []}
+{"item_id": "tr227", "greedy": "{\"choice\": \"B\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"B": 0.955478, "A": 0.033047, "P": 0.010852, "N": 0.000623}, "samples": []}
+{"item_id": "tr228", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.875916, "P": 0.067437, "N": 0.056646}, "samples": []}
+{"item_id": "tr229", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.656099, "N": 0.343901}, "samples": []}
+{"item_id": "tr230", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.595654, "P": 0.206852, "N": 0.197494}, "samples": []}
+{"item_id": "tr231", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.81298, "P": 0.132646, "N": 0.054374}, "samples": []}
+{"item_id": "tr232", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.916018, "P": 0.046493, "N": 0.037489}, "samples": []}
+{"item_id": "tr233", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.832338, "P": 0.120058, "N": 0.047604}, "samples": []}
+{"item_id": "tr234", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.849171, "P": 0.10887, "N": 0.04196}, "samples": []}
+{"item_id": "tr235", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.921676, "P": 0.068281, "N": 0.010043}, "samples": []}
+{"item_id": "tr236", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.517773, "B": 0.45911, "P": 0.022539, "N": 0.000579}, "samples": []}
+{"item_id": "tr237", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.818355, "P": 0.095825, "N": 0.08582}, "samples": []}
+{"item_id": "tr238", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.74416, "N": 0.25584}, "samples": []}
+{"item_id": "tr239", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.757904, "P": 0.19043, "N": 0.051666}, "samples": []}
+{"item_id": "tr240", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.942588, "P": 0.046137, "N": 0.011274}, "samples": []}
+{"item_id": "tr241", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.863641, "P": 0.091125, "N": 0.045234}, "samples": []}
+{"item_id": "tr242", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.866161, "P": 0.085824, "N": 0.048015}, "samples": []}
+{"item_id": "tr243", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.847884, "P": 0.116853, "N": 0.035264}, "samples": []}
+{"item_id": "tr244", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.654621, "P": 0.308579, "N": 0.036801}, "samples": []}
+{"item_id": "tr245", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.977425, "B": 0.017247, "P": 0.005078, "N": 0.000251}, "samples": []}
+{"item_id": "tr246", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.875511, "P": 0.067577, "N": 0.056912}, "samples": []}
+{"item_id": "tr247", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.57577, "N": 0.42423}, "samples": []}
+{"item_id": "tr248", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.46768, "N": 0.300013, "P": 0.232308}, "samples": []}
+{"item_id": "tr249", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.791618, "P": 0.15723, "N": 0.051151}, "samples": []}
+{"item_id": "tr250", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.899016, "N": 0.05174, "P": 0.049244}, "samples": []}
+{"item_id": "tr251", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.889636, "P": 0.072472, "N": 0.037892}, "samples": []}
+{"item_id": "tr252", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.900906, "P": 0.069365, "N": 0.029728}, "samples": []}
+{"item_id": "tr253", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.949006, "P": 0.044537, "N": 0.006457}, "samples": []}
+{"item_id": "tr254", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.644485, "B": 0.340111, "P": 0.015087, "N": 0.000317}, "samples": []}
+{"item_id": "tr255", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.719441, "P": 0.151851, "N": 0.128708}, "samples": []}
+{"item_id": "tr256", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.720178, "N": 0.279822}, "samples": []}
+{"item_id": "tr257", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.882594, "P": 0.089098, "N": 0.028308}, "samples": []}
+{"item_id": "tr258", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.826426, "P": 0.128083, "N": 0.045491}, "samples": []}
+{"item_id": "tr259", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.868978, "P": 0.084112, "N": 0.04691}, "samples": []}
+{"item_id": "tr260", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.864837, "P": 0.091428, "N": 0.043734}, "samples": []}
+{"item_id": "tr261", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.928207, "P": 0.053836, "N": 0.017957}, "samples": []}
+{"item_id": "tr262", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.914021, "P": 0.071326, "N": 0.014653}, "samples": []}
+{"item_id": "tr263", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.736535, "B": 0.237176, "P": 0.025503, "N": 0.000786}, "samples": []}
+{"item_id": "tr264", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.869338, "P": 0.070214, "N": 0.060448}, "samples": []}
+{"item_id": "tr265", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.744028, "N": 0.255972}, "samples": []}
+{"item_id": "tr266", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.583074, "P": 0.212607, "N": 0.204318}, "samples": []}
+{"item_id": "tr267", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.850331, "P": 0.111578, "N": 0.038091}, "samples": []}
+{"item_id": "tr268", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.928003, "P": 0.039737, "N": 0.03226}, "samples": []}
+{"item_id": "tr269", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.898671, "P": 0.061558, "N": 0.03977}, "samples": []}
+{"item_id": "tr270", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.97311, "P": 0.021989, "N": 0.004901}, "samples": []}
+{"item_id": "tr271", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.872555, "P": 0.092765, "N": 0.03468}, "samples": []}
+{"item_id": "tr272", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.595503, "B": 0.381276, "P": 0.022684, "N": 0.000537}, "samples": []}
+{"item_id": "tr273", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.822425, "N": 0.088816, "P": 0.088759}, "samples": []}
+{"item_id": "tr274", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.716657, "N": 0.283343}, "samples": []}
+{"item_id": "tr275", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.739197, "P": 0.159449, "N": 0.101354}, "samples": []}
+{"item_id": "tr276", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.856094, "P": 0.108453, "N": 0.035453}, "samples": []}
+{"item_id": "tr277", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.958186, "P": 0.024059, "N": 0.017755}, "samples": []}
+{"item_id": "tr278", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.888512, "P": 0.081009, "N": 0.030479}, "samples": []}
+{"item_id": "tr279", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.939801, "P": 0.051397, "N": 0.008802}, "samples": []}
+{"item_id": "tr280", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.873203, "P": 0.108205, "N": 0.018591}, "samples": []}
+{"item_id": "tr281", "greedy": "{\"choice\": \"B\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"B": 0.54867, "A": 0.435294, "P": 0.015787, "N": 0.00025}, "samples": []}
+{"item_id": "tr282", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.907132, "P": 0.059356, "N": 0.033511}, "samples": []}
+{"item_id": "tr283", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.644335, "N": 0.355665}, "samples": []}
+{"item_id": "tr284", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.894647, "P": 0.077061, "N": 0.028292}, "samples": []}
+{"item_id": "tr285", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.900451, "P": 0.077981, "N": 0.021568}, "samples": []}
+{"item_id": "tr286", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.84331, "P": 0.099014, "N": 0.057676}, "samples": []}
+{"item_id": "tr287", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.811743, "P": 0.143017, "N": 0.045241}, "samples": []}
+{"item_id": "tr288", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.94645, "P": 0.041104, "N": 0.012446}, "samples": []}
+{"item_id": "tr289", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.893568, "P": 0.090866, "N": 0.015566}, "samples": []}
+{"item_id": "tr290", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.960293, "B": 0.03368, "P": 0.005693, "N": 0.000335}, "samples": []}
+{"item_id": "tr291", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.891929, "P": 0.064344, "N": 0.043727}, "samples": []}
+{"item_id": "tr292", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.638346, "N": 0.361654}, "samples": []}
+{"item_id": "tr293", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.861141, "P": 0.104847, "N": 0.034012}, "samples": []}
+{"item_id": "tr294", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.784314, "P": 0.14958, "N": 0.066105}, "samples": []}
+{"item_id": "tr295", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.854851, "P": 0.090864, "N": 0.054285}, "samples": []}
+{"item_id": "tr296", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.876675, "P": 0.092377, "N": 0.030948}, "samples": []}
+{"item_id": "tr297", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.819381, "P": 0.126602, "N": 0.054018}, "samples": []}
+{"item_id": "tr298", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.92753, "P": 0.063813, "N": 0.008657}, "samples": []}
+{"item_id": "tr299", "greedy": "{\"choice\": \"B\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"B": 0.534494, "A": 0.448882, "P": 0.016137, "N": 0.000488}, "samples": []}
+{"item_id": "tr300", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.914771, "P": 0.055369, "N": 0.02986}, "samples": []}
+{"item_id": "tr301", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.727948, "N": 0.272052}, "samples": []}
+{"item_id": "tr302", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.879421, "P": 0.095374, "N": 0.025205}, "samples": []}
+{"item_id": "tr303", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.888861, "P": 0.089344, "N": 0.021795}, "samples": []}
+{"item_id": "tr304", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.880782, "P": 0.075277, "N": 0.043941}, "samples": []}
+{"item_id": "tr305", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.911831, "P": 0.057297, "N": 0.030872}, "samples": []}
+{"item_id": "tr306", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.850114, "P": 0.111598, "N": 0.038288}, "samples": []}
+{"item_id": "tr307", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.851967, "P": 0.114374, "N": 0.033659}, "samples": []}
+{"item_id": "tr308", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.538009, "B": 0.444316, "P": 0.017161, "N": 0.000514}, "samples": []}
+{"item_id": "tr309", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.878518, "P": 0.070453, "N": 0.051029}, "samples": []}
+{"item_id": "tr310", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.666194, "N": 0.333806}, "samples": []}
+{"item_id": "tr311", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.784198, "P": 0.157286, "N": 0.058516}, "samples": []}
+{"item_id": "tr312", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.841539, "P": 0.11084, "N": 0.047621}, "samples": []}
+{"item_id": "tr313", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.896239, "P": 0.065337, "N": 0.038424}, "samples": []}
+{"item_id": "tr314", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.832001, "P": 0.114525, "N": 0.053475}, "samples": []}
+{"item_id": "tr315", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.960562, "P": 0.031211, "N": 0.008227}, "samples": []}
+{"item_id": "tr316", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.925395, "P": 0.061387, "N": 0.013218}, "samples": []}
+{"item_id": "tr317", "greedy": "{\"choice\": \"B\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"B": 0.965663, "A": 0.024976, "P": 0.008432, "N": 0.000929}, "samples": []}
+{"item_id": "tr318", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.845419, "P": 0.082613, "N": 0.071968}, "samples": []}
+{"item_id": "tr319", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.509151, "N": 0.490849}, "samples": []}
+{"item_id": "tr320", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.708285, "P": 0.165132, "N": 0.126583}, "samples": []}
+{"item_id": "tr321", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.960039, "P": 0.030528, "N": 0.009433}, "samples": []}
+{"item_id": "tr322", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.846037, "P": 0.090926, "N": 0.063037}, "samples": []}
+{"item_id": "tr323", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.881887, "P": 0.086991, "N": 0.031122}, "samples": []}
+{"item_id": "tr324", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.876148, "P": 0.096186, "N": 0.027666}, "samples": []}
+{"item_id": "tr325", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.920665, "P": 0.062921, "N": 0.016414}, "samples": []}
+{"item_id": "tr326", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.955434, "B": 0.032429, "P": 0.011443, "N": 0.000694}, "samples": []}
+{"item_id": "tr327", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.84422, "P": 0.093585, "N": 0.062195}, "samples": []}
+{"item_id": "tr328", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.606838, "N": 0.393162}, "samples": []}
+{"item_id": "tr329", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.721075, "P": 0.20663, "N": 0.072295}, "samples": []}
+{"item_id": "tr330", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.88001, "P": 0.096154, "N": 0.023835}, "samples": []}
+{"item_id": "tr331", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.863402, "P": 0.092581, "N": 0.044017}, "samples": []}
+{"item_id": "tr332", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.892167, "P": 0.07219, "N": 0.035643}, "samples": []}
+{"item_id": "tr333", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.901085, "P": 0.061947, "N": 0.036968}, "samples": []}
+{"item_id": "tr334", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.907756, "P": 0.083204, "N": 0.00904}, "samples": []}
+{"item_id": "tr335", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.951764, "B": 0.03869, "P": 0.009177, "N": 0.000369}, "samples": []}
+{"item_id": "tr336", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.915027, "P": 0.057202, "N": 0.02777}, "samples": []}
+{"item_id": "tr337", "greedy": "{\"choice\": \"N\", \"reason_code\": \"NOT_OWED\"}", "probs": {"N": 0.526387, "P": 0.473613}, "samples": []}
+{"item_id": "tr338", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.759886, "P": 0.135561, "N": 0.104553}, "samples": []}
+{"item_id": "tr339", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.967913, "P": 0.028233, "N": 0.003854}, "samples": []}
+{"item_id": "tr340", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.935019, "P": 0.039811, "N": 0.02517}, "samples": []}
+{"item_id": "tr341", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.82553, "P": 0.122873, "N": 0.051598}, "samples": []}
+{"item_id": "tr342", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.945009, "P": 0.033022, "N": 0.02197}, "samples": []}
+{"item_id": "tr343", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.813761, "P": 0.162387, "N": 0.023852}, "samples": []}
+{"item_id": "tr344", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.964475, "B": 0.030853, "P": 0.004345, "N": 0.000326}, "samples": []}
+{"item_id": "tr345", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.82753, "N": 0.088053, "P": 0.084416}, "samples": []}
+{"item_id": "tr346", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.650963, "N": 0.349037}, "samples": []}
+{"item_id": "tr347", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.873086, "P": 0.091606, "N": 0.035309}, "samples": []}
+{"item_id": "tr348", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.893471, "P": 0.085912, "N": 0.020617}, "samples": []}
+{"item_id": "tr349", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.855352, "P": 0.090511, "N": 0.054137}, "samples": []}
+{"item_id": "tr350", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.890248, "P": 0.077388, "N": 0.032364}, "samples": []}
+{"item_id": "tr351", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.82987, "P": 0.136081, "N": 0.034049}, "samples": []}
+{"item_id": "tr352", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.89816, "P": 0.079183, "N": 0.022657}, "samples": []}
+{"item_id": "tr353", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.962848, "B": 0.029042, "P": 0.007672, "N": 0.000438}, "samples": []}
+{"item_id": "tr354", "greedy": "{\"choice\": \"A\", \"reason_code\": \"STANDARD_REFUND\"}", "probs": {"A": 0.880498, "P": 0.067591, "N": 0.051911}, "samples": []}
+{"item_id": "tr355", "greedy": "{\"choice\": \"P\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"P": 0.604666, "N": 0.395334}, "samples": []}
+{"item_id": "tr356", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.671925, "P": 0.186977, "N": 0.141098}, "samples": []}
+{"item_id": "tr357", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.84425, "P": 0.1049, "N": 0.050849}, "samples": []}
+{"item_id": "tr358", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.884636, "P": 0.070066, "N": 0.045298}, "samples": []}
+{"item_id": "tr359", "greedy": "{\"choice\": \"A\", \"reason_code\": \"NEEDS_PERSON\"}", "probs": {"A": 0.872245, "P": 0.086376, "N": 0.041379}, "samples": []}
